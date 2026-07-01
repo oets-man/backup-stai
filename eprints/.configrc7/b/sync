@@ -1,0 +1,3 @@
+#!/bin/sh
+cd /home/eprints/.configrc7/b
+./run

