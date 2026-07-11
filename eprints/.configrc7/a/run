@@ -1,8 +1,0 @@
-#!/bin/sh
-./stop
-
-sleep 5
-pwd > dir.dir
-dir=$(cat dir.dir)
-nohup ./crond >>/dev/null &
-pidof crond > bash.pid
