@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/10">
+  <eprintid>10</eprintid>
+  <rev_number>7</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/25">
+      <docid>25</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/60">
+          <fileid>60</fileid>
+          <datasetid>document</datasetid>
+          <objectid>25</objectid>
+          <filename>Mahbub Maula (11629200030)-pages.zip</filename>
+          <mime_type>application/zip</mime_type>
+          <hash>7ee15ff5ea576cb5d487f6fa45815903</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2551896</filesize>
+          <mtime>2025-02-26 02:09:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/10/1/Mahbub%20Maula%20%2811629200030%29-pages.zip</url>
+        </file>
+      </files>
+      <eprintid>10</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/zip</mime_type>
+      <format>archive</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Mahbub Maula (11629200030)-pages.zip</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>1</userid>
+  <dir>disk0/00/00/00/10</dir>
+  <lastmod>2025-04-10 04:12:36</lastmod>
+  <status_changed>2025-02-26 01:19:34</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/archive.png;/id/eprint/10/1/Mahbub%20Maula%20%2811629200030%29-pages.zip</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Maula</family>
+        <given>Mahbub</given>
+      </name>
+      <id>mahbubmaula@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>indriparamithasari@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hamzah</family>
+        <given>Amir</given>
+      </name>
+      <id>amirhamzah@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewihidayati@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Amir Hamzah (0715118905)</item>
+  </corp_creators>
+  <title>r</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HC</item>
+  </subjects>
+  <abstract>r</abstract>
+  <date>2024-07-07</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

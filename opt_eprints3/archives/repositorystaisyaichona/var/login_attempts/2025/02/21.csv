@@ -1,0 +1,8 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-02-21T07:12:54Z","admin","","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","success","1","5ee0037c5d2f0601e2c6fe38b81e96ff"
+"2025-02-21T07:14:11Z","admin","7","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","invalid","",""
+"2025-02-21T07:14:29Z","admin","12","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","invalid","",""
+"2025-02-21T07:15:06Z","admin","","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","success","1","207544ee560584726d27455682a69af3"
+"2025-02-21T07:15:20Z","admin","12","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","invalid","",""
+"2025-02-21T07:23:29Z","admin","","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","","success","1","8e0fc60a92d19e4c77806321802ef845"
+"2025-02-21T07:24:28Z","admin","","36.79.113.242","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://103.157.96.22:9543/cgi/users/home","success","1","69af6c1c568e45ca4142ded6b64944ab"

@@ -1,0 +1,4 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-05-16T12:48:58Z","admin","","120.188.79.234","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","23e69e5a1fc21de6cdf7fd5621be6bbd"
+"2025-05-16T13:06:42Z","admin","","120.188.79.234","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","32d8cef68f5760b7ee3394a8afb590da"
+"2025-05-16T14:26:50Z","admin","","120.188.75.228","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:138.0) Gecko/20100101 Firefox/138.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","bf1c08314141ebc39b9cd39a19368a26"

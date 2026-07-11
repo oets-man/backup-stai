@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/129">
+  <eprintid>129</eprintid>
+  <rev_number>25</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2549">
+      <docid>2549</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3662">
+          <fileid>3662</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2549</objectid>
+          <filename>bab 4 (2).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>25a63ab03a289da9777c5f9b6a8a76cd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>567392</filesize>
+          <mtime>2025-06-10 09:22:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/129/6/bab%204%20%282%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>129</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4 (2).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2550">
+      <docid>2550</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3664">
+          <fileid>3664</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2550</objectid>
+          <filename>bab 5 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9c9ce2924317436dbea662eb62a7e520</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>219236</filesize>
+          <mtime>2025-06-10 09:23:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/129/7/bab%205%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>129</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2551">
+      <docid>2551</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3668">
+          <fileid>3668</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2551</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c750a2f1f8b96c83eea472fd0ddb6740</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4003999</filesize>
+          <mtime>2025-06-10 09:23:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/129/8/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>129</eprintid>
+      <pos>8</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4378">
+      <docid>4378</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6220">
+          <fileid>6220</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4378</objectid>
+          <filename>bab 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b52185b1c928958f8bc64ff7d4f09eda</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>424201</filesize>
+          <mtime>2025-06-12 01:33:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/129/45/bab%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>129</eprintid>
+      <pos>45</pos>
+      <placement>45</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>65</userid>
+  <dir>disk0/00/00/01/29</dir>
+  <lastmod>2025-06-12 03:20:42</lastmod>
+  <status_changed>2025-06-12 02:22:54</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/129/6/bab%204%20%282%29.pdf|/style/images/fileicons/text.png;/id/eprint/129/7/bab%205%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/129/8/lampiran.pdf|/style/images/fileicons/text.png;/id/eprint/129/45/bab%203.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>istianah</family>
+        <given>istianah</given>
+      </name>
+      <id>istianapesek081@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>moh. ali ghafir</family>
+        <given>ghafir</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>qomaruzzaman</family>
+        <given>qomar</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>nur fauzi</family>
+        <given>fauzi</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>moh. ali ghofir(2104027201)</item>
+  </corp_creators>
+  <title>pengaruh pembelajaran scrambler terhadap keterampilan berbicara siswa kelas XII di madrasah aliyah nurul karomah galis bangkalan</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+    <item>LA</item>
+    <item>LB1603</item>
+    <item>LC</item>
+  </subjects>
+  <keywords>metode pembelajaran scrambler, keterampilan berbicara</keywords>
+  <abstract>إستعانة11602210023. تأثير طريقة تعليم "srambler" في تنمية مهارة الكلام لدى طلبة الصف الثاني عشر في المدرسة العالية نور الكرامة غاليس بنكلان سنة الدراسة 2024-2025&#13;
+المشرف: محمد علي غافر الماجستير&#13;
+الكلمات الأساسية: طريقة تعليم “scrambler”، مهارة الكلام&#13;
+يهدف هذا البحث إلى معرفة تأثر إستخدام طريقة "scrambler" في تنمية مهارة الكلام لدى طلبة الصف الثاني عشر في المدرسة العالية نور الكرامة غاليس بنكلان خلال سنة الدارسة٢٠٢٤–٢٠٢٥م. وتستند خلفية البحث إلى ملاحظة ضعف الطالبات في الكلام باللغة العربية نتيجة الاعتماد على أساليب تقليدية لا تعزز المشاركة الفاعلة في الصف.&#13;
+اعتمدت الباحثة المنهج الكمي بإستخدام تصميم شبه تجريبي، وذلك من خلال اختبار لقياس الفرق بين نتائج الاختبار القبلي والبعدي. وتكونت عينة البحث من أربعٍ وعشرين طالبة، فيما جُمعت البيانات بإستخدام أدوات الملاحظة، والمقابلة، والتوثيق، واختبار مهارة الكلام.&#13;
+	أظهرت نتائج تحليل البيانات بإستخدام اختبار t أن قيمة t المحسوبة أكبر من قيمة t الجدولية، مما يعني رفض الفرضية الصفرية (H₀) وقبول الفرضية البديلة (Hₐ). نظرًا لأن قيمة t المحسوبة (-4.65) أكبر من القيمة الجدولية لـ t (والتي تكون 2.069 عند مستوى دلالة 0.05 مع df = 23)، يمكننا أن نستنتج أن هناك فرقًا ذا دلالة إحصائية بين نتائج الاختبار القبلي والاختبار البعدي. وبالتالي، يمكن الاستنتاج أن هناك تأثيرًا كبيرًا لطريقة تعليم Scrambler في تنمية مهارة  الكلام لدى طلبة الصف الثاني عشر في مدرسة العالية نور الكرامة غاليس بنكلان.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>55</pages>
+  <institution>institut agama islam syaichona mohammad cholil</institution>
+  <department>S1-pendidikan bahasa arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

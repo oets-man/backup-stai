@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/63">
+  <eprintid>63</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/786">
+      <docid>786</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1209">
+          <fileid>1209</fileid>
+          <datasetid>document</datasetid>
+          <objectid>786</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>97441d5c70f2b1d2c640a41f1551dca9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1817252</filesize>
+          <mtime>2025-06-03 15:43:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/787">
+      <docid>787</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1211">
+          <fileid>1211</fileid>
+          <datasetid>document</datasetid>
+          <objectid>787</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a781c19a7f0b82c9b52e1ebebee74204</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>354321</filesize>
+          <mtime>2025-06-03 15:43:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/788">
+      <docid>788</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1213">
+          <fileid>1213</fileid>
+          <datasetid>document</datasetid>
+          <objectid>788</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3c484a6701e941bb0a6c982293482c78</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>696530</filesize>
+          <mtime>2025-06-03 15:43:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/789">
+      <docid>789</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1215">
+          <fileid>1215</fileid>
+          <datasetid>document</datasetid>
+          <objectid>789</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4245ded68e582ef84f99895aacbd99d2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>466080</filesize>
+          <mtime>2025-06-03 15:43:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/790">
+      <docid>790</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1217">
+          <fileid>1217</fileid>
+          <datasetid>document</datasetid>
+          <objectid>790</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>72474124d35c4a7246c93d85b6dd1633</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>738203</filesize>
+          <mtime>2025-06-03 15:43:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/791">
+      <docid>791</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1219">
+          <fileid>1219</fileid>
+          <datasetid>document</datasetid>
+          <objectid>791</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>25c8b84ba4854c5d1722d60cf3187197</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>243145</filesize>
+          <mtime>2025-06-03 15:44:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/792">
+      <docid>792</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1221">
+          <fileid>1221</fileid>
+          <datasetid>document</datasetid>
+          <objectid>792</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7c5bc1311e8b0b865631ef2fc29d4ac5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1625890</filesize>
+          <mtime>2025-06-03 15:44:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/63/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>63</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>42</userid>
+  <dir>disk0/00/00/00/63</dir>
+  <lastmod>2025-06-03 16:41:18</lastmod>
+  <status_changed>2025-06-03 15:41:03</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/63/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/63/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/63/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/63/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/63/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/63/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/63/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Romadon</family>
+        <given>Mohammad</given>
+      </name>
+      <id>bagindaeror99@gmil.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Rofi'i</family>
+        <given>Mohammad</given>
+      </name>
+      <id>rofi@iaisyaichona.ac.id</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Humaidi(2104099004)</item>
+  </corp_creators>
+  <title>Pengaruh Model Pembelajaran Kooperatif Terhadap Hasil Belajar Siswa Sanggar Bimbingan Kubu Gajah, Malaysia. Tahun Pelajaran 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>Cooperative Learning Model, Learning Outcomes, Arabic Language</keywords>
+  <abstract>Metode pengajaran bahasa Arab yang diterapkan di Sanggar Bimbingan Kubu Gajah, Malaysia kurang efektif karena beberapa faktor. Pertama, guru lebih mendominasi pengajaran, sedangkan siswa hanya sebagai penerima informasi tanpa adanya interaksi antara guru dan siswa sehingga tidak ada kegiatan diskusi atau pemecahan masalah yang melibatkan pemikiran kritis siswa. Kedua, metode ceramah yang digunakan sehingga siswa merasa bosan dengan proses pembelajaran dan sulit untuk memahami apa yang diajarkan, dan ketiga, guru tidak terlatih untuk mengajar sehingga ketika mengajar, guru hanya bisa menggunakan model tradisional yang membuat siswa merasa bosan dengan cara mengajar tersebut. Penelitian ini bertujuan untuk mengetahui bagaimana aktivitas dan perbedaan prestasi belajar serta respon siswa setelah menggunakan metode pembelajaran kooperatif pada mata pelajaran bahasa Arab di Sanggar Bimbingan Kubu Gajah, Malaysia.&#13;
+Metode penelitian yang digunakan dalam penelitian ini adalah metode penelitian deskriptif kuantitatif yang berfokus pada penggambaran dan karakterisasi data kuantitatif. Populasi dalam penelitian ini adalah seluruh siswa di Sanggar Bimbingan Kubu Gajah, Malaysia karena jumlah populasi kurang dari 100 orang. Dalam penelitian ini dilakukan pre-test dan post-test. Bentuk soal yang diberikan berupa soal pilihan ganda. Tes ini dilakukan untuk mengetahui apakah ada pengaruh metode pembelajaran kooperatif terhadap prestasi belajar bahasa Arab di kalangan Sanggar Bimbingan Kubu Gajah, Malaysia.&#13;
+Hasil dalam penelitian ini, terdapat perbedaan yang signifikan terhadap prestasi belajar bahasa Arab. t hitung lebih besar dari t tabel, yang berarti Ha diterima dan Ho ditolak dengan nilai t hitung lebih besar dari t tabel, yaitu 19,783 &gt; 1,76131 dan Sig. (2 tailed) = 0,000 &lt; 0,05. Berdasarkan hasil uji tersebut, maka pengaruh metode pembelajaran kooperatif terhadap prestasi belajar bahasa Arab siswa Sanggar Bimbingan Kubu Gajah, Malaysia memiliki pengaruh yang signifikan.Nilai rata-rata N-Gain sebesar 0,8837 termasuk dalam kategori tinggi. Dengan demikian, dapat disimpulkan bahwa terdapat peningkatan hasil belajar yang signifikan secara kuantitatif setelah menerapkan metode pembelajaran kooperatif di Sanggar Bimbingan Kubu Gajah, Malaysia. Hal ini menunjukkan bahwa metode ini sangat efektif dalam meningkatkan pemahaman peserta dari pre-test ke post-test.</abstract>
+  <date>2025</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>دليل الكتابة البحث العلمي، جامعة شيخنا محمد خليل بنكلان :2024  &#13;
+Aditya Wardhana. (2024). Operasionalisasi Variabel , Skala Pengukuran &amp; Instrumen, 1, https://www.researchgate.net/publication/381613023%0D.&#13;
+Amalia, L., Astuti, D. A., Istiqomah, N. H., Hapsari, B., &amp; Daniar, A. S. (2023). Model Pembelajaran Kooperatif. Cahya Ghani Recovery.&#13;
+Angga Pranata. (2013). “Pengaruh Model Pembelajaran Kooperatif Tipe Jigsaw Terhadap Hasil Belajar IPA Siswa Pada Konsep Cahaya”, Skripsi, (Jakarta: Universitas Islam Negeri Syarif Hidayatullah).&#13;
+Asiva Noor Rachmayani. Buku Ajar Pengembangan Model Pembelajaran. “Who Am I,” 2015.&#13;
+Baso, Sarah Mutia Mutmainnah. "Bahasa Arab Bahasa Al-Qur’an." Artikel https://www.researchgate.net/publication/337730355_BAHASA_ARAB_BAhasa_al-qur% 27an (2019).&#13;
+Eviliyanida. “Model Pembelajaran Kooperatif.” Visipena Journal 2, no. 1 (2011): 21–27. https://doi.org/10.46244/visipena.v2i1.36.&#13;
+Fathurrohman, Muhammad. "Model-model pembelajaran." Jogjakarta: Ar-ruzz media (2015)&#13;
+Gammal Thabroni, Model Pembelajaran: Pemgertian, Ciri, Jenis &amp;  Macam Contoh. Diakses pada tanggal 19 Oktober 202.  https:// https://serupa.id/model-pembelajaran-pengertian-ciri-jenis-macam-contoh/&#13;
+Hasan, Iqbal. "Analisis data penelitian dengan statistik." (2004).&#13;
+Hidayat, Nandang Sarip. "Problematika Pembelajaran Bahasa Arab. An-Nida’: Jurnal Pemikiran Islam, 37 (1), 82–88." 2012,&#13;
+Iba, Zainuddin, and Aditya Wardhana. "Operasionalisasi Variabel, Skala Pengukuran &amp; Instrumen Penelitian Kuantitatif." (2024).&#13;
+Ibrahim, M. dkk. Pembelajaran Kooperatif. Surabaya: University Press.( 2000)&#13;
+Ida Hosmila. )20 Oktober 2024 (kepala sanggar bimbingan kubu gajah, wawancara tentang profil Sanggar Bimbingan kubu Gajah, Malaysia. [Wawancara Pribadi].&#13;
+Johnson. (1991). David W. Cooperative Learning: Increasing College Faculty Instructional Productivity. ASHE-ERIC Higher Education Report No. 4, 1991. ASHE-ERIC Higher Education Reports, George Washington University, One Dupont Circle, Suite 630, Washington, DC 20036-1183.&#13;
+Joyce, Bruce, Marsha Weil, and Emily Calhoun. "Models ofteaching." New Jersey (1980).&#13;
+Kooperatif, Model Pembelajaran. Model-Pembelajaran-Kooperatif-Ebook Aprido Dkk, n.d.&#13;
+Kunandar, Guru Profesional Implementasi KTSP, and Implementasi Kurikulum KTSP. "sukses dalam Sertifikasi Guru." Jakarta: Raja Wali Pers, Raja Grafindo Persada (2007).&#13;
+Lie, A. (2002). Cooperative Learning: Mempraktikkan Cooperative Learning di Ruang-Ruang Kelas. Jakarta: Grasindo.&#13;
+M. Nafiur Rofiq.(2010). Pembelajaran Kooperatif (Cooperative Learning) Dalam Pengajaran Pendidikan Agama Islam, (Jember: Jurnal Falasifa. Vol. 1 No. 1,).&#13;
+Muhid, A. (2012). Analisis Statistik 5 Langkah Praktis Analisis dengan SPSS For Windows. Sidoarjo: Zifatama, LEMLIT IAIN Sunan Ampel Surabaya.&#13;
+Nurhadi. (2004). Pembelajaran Kontekstual dan Penerapannya dalam KBK. Malang: Universitas Negeri Malang.&#13;
+Pranata, Angga. Pengeruh model pembelajaran kooperatif tipe jigsaw terhadap hasil belajar ipa siswa pada konsep cahaya (kuasi eksperimen di sdn cirendeu iii, tangerang selatan). 2013.&#13;
+Riski,A. 2017. Pengaruh Model Pembelajaran Kooperatif Laerning Terhadap Hasil Belajar Siswa Pada Materi Tatanama Senyawa(Skripsi, Fakultas Tarbiyah Dan Keguruan Universitas Islam Negeri Ar-Raniry Darussalam, Banda Aceh).&#13;
+Rusman, Model-model Pembelajaran. "Mengembangkan Profesional Guru, Jakarta: PT." Raja Grafindo Persada (2012).&#13;
+Rochman, C. (2017). Efektivitas Model Pembelajaran Kooperatif Tipe Jigsaw terhadap Hasil Belajar IPA. Jurnal Pendidikan dan Pembelajaran IPA, 7(2), 56–63.&#13;
+Rohmani , Buku Ajar Pengembangan Model Pembelajaran : Who Am I, KotaBumi: Universitas Muhammadiyah Kotabumi, (2020).&#13;
+Sanjaya, Dr H. Wina. "Strategi pembelajaran berorentasi standar proses pendidikan." (2006).&#13;
+Suprijono,Cooperative Learning: Teori dan Aplikasi Paikem (Yogyakarta : Pustaka Pelajar 2014 )&#13;
+Syahrizal, Hasan, and M. Syahran Jailani. "Jenis-jenis penelitian dalam penelitian kuantitatif dan kualitatif." QOSIM: Jurnal Pendidikan, Sosial &amp; Humaniora 1.1 (2023): 13-23.&#13;
+Slavin, R. E. “Cooperative Learning.” International Encyclopedia of Education, Third Edition, 2009, 177–83. https://doi.org/10.1016/B978-0-08-044894-7.00494-2.&#13;
+Trianto, M. Pd. "Mendesain model pembelajaran inovatif-progresif." Jakarta: Kencana (2009).&#13;
+Wardhana, Aditya. Operasionalisasi Variabel , Skala Pengukuran &amp; Instrumen, 2024. https://www.researchgate.net/publication/381613023%0D.&#13;
+Wina Sanjaya. (2008). Strategi Pembelajaran Berorientasi Standar Proses Pendidikan, (Jakarta: Kencana Prenada Media Group).</referencetext>
+</eprint>

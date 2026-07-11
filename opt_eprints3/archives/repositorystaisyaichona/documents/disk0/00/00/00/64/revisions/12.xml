@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/64">
+  <eprintid>64</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/863">
+      <docid>863</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1299">
+          <fileid>1299</fileid>
+          <datasetid>document</datasetid>
+          <objectid>863</objectid>
+          <filename>PENDAHULUAN.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7da9712bca7afba47a7682feeab97ca6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1413264</filesize>
+          <mtime>2025-06-03 17:00:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/1/PENDAHULUAN.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/864">
+      <docid>864</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1301">
+          <fileid>1301</fileid>
+          <datasetid>document</datasetid>
+          <objectid>864</objectid>
+          <filename>BAB I.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5b241c2dd8fb7e30a355ff06dae4e8a6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>211934</filesize>
+          <mtime>2025-06-03 17:00:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/2/BAB%20I.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/865">
+      <docid>865</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1303">
+          <fileid>1303</fileid>
+          <datasetid>document</datasetid>
+          <objectid>865</objectid>
+          <filename>BAB II.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>859e165a5a9b7e86bc5163bc952ca852</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>356845</filesize>
+          <mtime>2025-06-03 17:00:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/3/BAB%20II.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/866">
+      <docid>866</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1305">
+          <fileid>1305</fileid>
+          <datasetid>document</datasetid>
+          <objectid>866</objectid>
+          <filename>BAB III.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e6fd8c32943fbb45a579592cc9525602</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>184491</filesize>
+          <mtime>2025-06-03 17:01:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/4/BAB%20III.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/867">
+      <docid>867</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1307">
+          <fileid>1307</fileid>
+          <datasetid>document</datasetid>
+          <objectid>867</objectid>
+          <filename>BAB IV.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fd41932894f792cac42dae3209014b6a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>402671</filesize>
+          <mtime>2025-06-03 17:01:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/5/BAB%20IV.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/868">
+      <docid>868</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1309">
+          <fileid>1309</fileid>
+          <datasetid>document</datasetid>
+          <objectid>868</objectid>
+          <filename>BAB V.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2ac0163694b0a69a4053ee9dcb21f1bb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>137519</filesize>
+          <mtime>2025-06-03 17:01:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/6/BAB%20V.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/869">
+      <docid>869</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1311">
+          <fileid>1311</fileid>
+          <datasetid>document</datasetid>
+          <objectid>869</objectid>
+          <filename>LAMPIRAN.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8ce155da3c7574fea735699ba019020e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>786575</filesize>
+          <mtime>2025-06-03 17:02:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/64/7/LAMPIRAN.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>64</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>15</userid>
+  <dir>disk0/00/00/00/64</dir>
+  <lastmod>2025-06-03 17:18:58</lastmod>
+  <status_changed>2025-06-03 16:59:38</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/64/1/PENDAHULUAN.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/2/BAB%20I.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/3/BAB%20II.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/4/BAB%20III.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/5/BAB%20IV.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/6/BAB%20V.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/64/7/LAMPIRAN.pdf.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Farhan</family>
+        <given>Moh</given>
+      </name>
+      <id>mohfarhan830@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Ismail</family>
+        <given>Mohammad</given>
+      </name>
+      <id>ismailkhanmj01@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Mustika</family>
+        <given>Galuh</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Rahmat</family>
+        <given>Rahmat</given>
+      </name>
+      <id>rahmatullah.albaweany@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Rahmat (2105068808)</item>
+  </corp_creators>
+  <title>STRATEGI ANGKUTAN UMUM DALAM MENGHADAPI PERSAINGAN TAKSI ONLINE DI KOTA BANGKALAN PERSPEKTIF EKONOMI SYARI'AH</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>AC</item>
+    <item>H1</item>
+  </subjects>
+  <keywords>Keywords: Public transportation, Online taxi, Sharia economics</keywords>
+  <abstract>Perkembangan teknologi yang pesat telah mengubah pola hidup masyarakat, termasuk dalam sektor transportasi, di mana layanan berbasis digital seperti Gojek dan Grab menjadi pilihan utama karena kemudahan akses, kenyamanan, dan harga kompetitif. Di Kota Bangkalan, fenomena ini berdampak langsung pada menurunnya jumlah penumpang angkutan umum dan pendapatan para sopir, yang sebelumnya menjadi tulang punggung angkutan  umum. Aangkutan umum kini menghadapi tantangan besar untuk tetap bertahan di tengah dominasi layanan online dan hadirnya alternatif transportasi lain seperti bus antar kota. Situasi ini menuntut adanya inovasi dan adaptasi, termasuk integrasi teknologi dan pendekatan ekonomi syari’ah yang menekankan prinsip keadilan, keseimbangan, dan kepedulian sosial, guna menciptakan persaingan yang sehat dan menjaga keberlangsungan usaha transportasi tradisional serta kesejahteraan para pelakunya di era digital.&#13;
+Desain penelitian ini adalah penelitian kualitatif dengan pendekatan studi kasus. Subjek penelitian adalah supir angkutan umum, supir taksi online, dan dan penumpang keduanya. Metode pengumpulan datanya dilakukan dengan wawancara, observasi, dan dokumentasi. Analisis datanya menggunakan Analisis isi.&#13;
+Hasil penelitian menunjukkan bagaimana para sopir angkutan umum di Kabupaten Bangkalan menghadapi persaingan dengan taksi online tanpa meninggalkan nilai-nilai yang mereka pegang teguh. Di tengah tantangan, mereka tetap menjaga hubungan baik dengan penumpang, bersikap ramah, fleksibel dalam waktu kerja, hingga memberi kelonggaran dalam pembayaran. Mereka saling mendukung, menjunjung kejujuran, kerja sama, dan keadilan, serta percaya bahwa rezeki datang bersama ikhtiar yang halal. Persaingan bukan dijawab dengan cara curang, tapi dengan memperbaiki pelayanan dan menjaga loyalitas penumpang secara etis. Semua ini mencerminkan bahwa cara mereka bekerja dan bertahan bukan hanya soal ekonomi, tapi juga cerminan nilai-nilai Islam yang hidup dalam keseharian mereka.</abstract>
+  <date>2025-04-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>78</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Kholil</institution>
+  <department>S - 1 Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Al-Farabi, Abdul. “Penerapan Prinsip Syariah dalam Teknologi Finansial: Tantangan dan Peluang.” Jurnal Ekonomi Islam Global,8,, no. 3 (2023): 112–125.&#13;
+Al-Ghazali, Abu Hamid. Al-Mustasfa fi 'Ilm al-Usul. Beirut: Dar al-Kutub al-'Ilmiyyah, 1993.&#13;
+Amriadi, Fatma, dan Muh. Resa Yuldianto Suldani,“Strategi Komunikasi Pemasaran PT Bluebird Dalam Menghadapi Persaingan dengan Taksi Online di Makassar.” Journal of Communication Research 1, no. 1 (2023): 11–19.&#13;
+Antonio, Muhammad Syafi'i. Bank Syariah: Dari Teori ke Praktik. Jakarta: Gema Insani, 2001.&#13;
+Basrowi. Memahami Penelitian Kualitatif. Jakarta: Rineka Cipta, 2014.&#13;
+Chapra, M. Umer. Islam and the Economic Challenge. Leicester: The Islamic Foundation, 1992.&#13;
+Chapra, M. Umer. The Future of Economics: An Islamic Perspective. Leicester: The Islamic Foundation, 2000.&#13;
+Creswell, John W., dan Cheryl N. Poth. Qualitative Inquiry and Research Design: Choosing Among Five Approaches. 4th ed. Los Angeles: SAGE Publications, 2018.&#13;
+Hasan, Ahmad. “Digitalisasi Dampaknya terhadap Ekonomi Syariah di Indonesia.” Jurnal Ekonomi dan Sosial Islam 10, no. 1 (2024): 67–82.&#13;
+ &#13;
+Hermansyah. Pokok-Pokok Hukum Persaingan Usaha di Indonesia. Jakarta: Penerbit Kencana, 2009.&#13;
+Hidayat, Anwar. “Teknik Sampling Dalam Penelitian (Penjelasan Lengkap Serta Jenisnya).” Diakses dari https://www.statistikian.com/2017/06/teknik-sampling-dalam-penelitian.html pada tanggal 20 Januari 2024.&#13;
+Ibn Ashur, Muhammad al-Tahir. Treatise on Maqasid Al-Shariah. London: International Institute of Islamic Thought, 2006.&#13;
+Indriastuti, Rini. Penyajian Data Statistik. Yogyakarta: PT Citra Aji Parama, 2013.&#13;
+Jinca, M.Y. Dasar-Dasar Transportasi. Bahan Ajar Diklat Teknis Perhubungan Tingkat Staf, Departemen Perhubungan. Makassar: 2007.&#13;
+ Kamali, Mohammad Hashim. Principles of Islamic Jurisprudence. Cambridge: Islamic Texts Society, 2003.&#13;
+Krippendorff, Klaus. Content Analysis: An Introduction to Its Methodology. 3rd ed. Los Angeles: SAGE Publications, 2018.&#13;
+Maulana, Iqbal. “Inovasi Teknologi dalam Ekonomi Syariah: Studi Kasus Fintech Syariah.” Jurnal Keuangan Syariah ,15, no. 4 (2024): 35–48.&#13;
+Mawahib, Dwitia Masdarul, dan Didik Hariyanto, “Strategi PT. Bluebird Tbk Dalam Menghadapi Persaingan Taksi Online Melalui Marketing Public Relations.” Syntax Literate: Jurnal Ilmiah Indonesia 8, no. 7 (2023): 4966–77. https://doi.org/10.36418/syntax-literate.v8i7.12914.&#13;
+ Muhammad. Ekonomi Mikro dalam Perspektif Islam. Yogyakarta: BPFE, 2004.&#13;
+Nawatmi, Sri. “Etika Bisnis Dalam Perspektif Islam.” Jurnal Ekonomi dan Bisnis Islam 9, no. 1 (2010): 52.&#13;
+Nurhalimahtussyahrani. Analisis Pengaruh Kehadiran Transportasi Online terhadap Pendapatan Angkutan Umum di Kota Medan. Medan: Universitas Medan Area, 2019.&#13;
+Nyazee, Imran Ahsan Khan. Theories of Islamic Law. Islamabad: Islamic Research Institute, 1994.&#13;
+Prabowho, T. H, Strategi Sopir Angkot Dalam Menghadapi Persaingan Taksi Online Di Kota Bengkulu Dilihat Dari Sudut Ekonomi Islam. Bengkulu: Doctoral dissertation, UIN Fatmawati Sukarno, 2024.&#13;
+Prabowho, Trimuji Hendro, Romi Adetio Setiawan, dan Yetti Afrida Indra,“Strategi Supir Angkot Bertahan Dalam Menghadapi Persaingan Taksi Online Dalam Perspektif Ekonomi Syariah”. Indonesian Journal of Islamic Economics and Business, vol 9. no.1(2024): 127–39. https://doi.org/10.30631/ijoieb.v9i1.2264.&#13;
+Rahayu, Siti. “Transformasi Digital dalam Ekonomi Syariah: Menyongsong Era Baru.” Jurnal Ekonomi dan Bisnis Islam 12, no. 2 (2023): 75–89.&#13;
+Siddiqi, Muhammad Nejatullah. Riba,”Bank Interest and the Rationale of Its Prohibition. Jeddah”: Islamic Research and Training Institute, 2004.&#13;
+Sirait, Ningrum Natasya. “Hukum Persaingan di Indonesia”. Medan: Pustaka Bangsa Press, 2004.&#13;
+Sugiyono, Metode Penelitian Kuantitatif Kualitatif dan R&amp;D. Bandung: Alfabeta, 2015.&#13;
+Sugiyono. “Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan R&amp;D”. Bandung: Alfabeta, 2016.&#13;
+Sulaiman, Muhammad. “Persaingan Taksi Online dan Angkutan Umum: Implikasi untuk Ekonomi Syariah.” Jurnal Transportasi dan Teknologi 17, no. 1 (2024): 45–57.&#13;
+Tidak ada penulis. “Pengertian Strategi, Tujuan, Jenisnya.” Diakses dari https://bakai.uma.ac.id/2022/02/05/pengertian-strategi-tujuan-jenisnya pada tanggal 10 Januari 2023.&#13;
+Tim Penyusun Pedoman Penulisan Skripsi Ekonomi Syariah, IAI Syachona Moh. Cholil Bangkalan. Pedoman Penulisan Skripsi Ekonomi Syariah. Bangkalan: PPKI LP2M IAIS, 2024.&#13;
+ Umum, Abdul Halim. Manajemen Strategik Syariah. Jakarta: Zikrul Hakim, 2015.&#13;
+Wardayana. Analisis Dampak Transportasi Online. Makassar: Universitas Muhammadiyah, 2014.&#13;
+Yin, Robert K. Case Study Research and Applications: Design and Methods. 6th ed. Los Angeles: SAGE Publications, 2018.</referencetext>
+</eprint>

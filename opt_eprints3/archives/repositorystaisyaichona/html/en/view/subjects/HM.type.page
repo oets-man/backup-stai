@@ -1,0 +1,46 @@
+<div class="no_link_decor"><a alt="[up]" href="./"><img alt="[up]" src="/style/images/multi_up.png"> Up a level</img></a></div><form action="/cgi/exportview" accept-charset="utf-8" method="get">
+<div>
+  <div class="ep_export_bar">
+    <div><label for="export-format">Export as</label> <select id="export-format" name="format"><option value="Text">ASCII Citation</option><option value="BibTeX">BibTeX</option><option value="DC">Dublin Core</option><option value="EndNote">EndNote</option><option value="HTML">HTML Citation</option><option value="METS">METS</option><option value="Ids">Object IDs</option><option value="ContextObject">OpenURL ContextObject</option><option value="Refer">Refer</option><option value="RIS">Reference Manager</option></select><input role="button" value="Export" type="submit" name="_action_export_redir" class="ep_form_action_button" /><input id="view" value="subjects" type="hidden" name="view" /><input id="values" value="HM" type="hidden" name="values" /></div>
+    <div> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/HM/Atom/HM.xml"><img alt="[Atom feed]" border="0" src="/style/images/feed-icon-14x14.png" /> Atom</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/HM/RSS/HM.rss"><img alt="[RSS feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 1.0</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/HM/RSS2/HM.xml"><img alt="[RSS2 feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 2.0</a></span></div>
+  </div>
+  <div>
+    <span>
+      
+    </span>
+  </div>
+</div>
+
+</form><div class="ep_toolbox"><div class="ep_toolbox_content"><ul><li><a href="subjects.html">Library of Congress Subject Areas</a> (131)<ul><li><a href="H.html">H Social Sciences</a> (65)<ul><li><strong>HM Sociology</strong> (2)</li></ul></li></ul></li></ul></div></div><div class="ep_view_page ep_view_page_view_subjects"><div class="ep_view_group_by">Group by: <a href="HM.html">Creators</a> | <span class="ep_view_group_by_current">Item Type</span></div><div class="ep_view_jump ep_view_subjects_type_jump"><div class="ep_view_jump_to">Jump to: <a href="#group_thesis">Thesis</a></div></div><div class="ep_view_blurb">Number of items at this level: <strong>2</strong>.</div><a name="group_thesis"></a><h2>Thesis</h2><p>
+
+
+    <span class="person_name">Aftina, Nuril</span>
+  
+
+(2025)
+
+<a href="http://repository.iaisyaichona.ac.id/id/eprint/46/"><em>Pengaruh Fear of Missing Out (FOMO)terhadap Impulse Buying pada mahasiswa Fakultas Keguruan dan Ilmu Pendidikan Universitas Trunojoyo Madura.</em></a>
+
+
+    Other thesis, Institut Agama Islam Syaichona Mohammad Cholil.
+  
+
+
+
+</p><p>
+
+
+    <span class="person_name">Maimuna, Maimuna</span>
+  
+
+(2025)
+
+<a href="http://repository.iaisyaichona.ac.id/id/eprint/256/"><em>Strategi Menggunakan Analisis SWOT Dalam Menghadapi Persaingan Toko 24 Perspektif Ekonomi Islam Pada Toko Mellak Malem Demangan Bangkalan.</em></a>
+
+
+    Other thesis, Institut Agama Islam Syaichona Mohammad Cholil.
+  
+
+
+
+</p><div class="ep_view_timestamp">This list was generated on <strong>Fri Jul 10 07:44:29 2026 WIB</strong>.</div></div>

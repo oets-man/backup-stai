@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/105">
+  <eprintid>105</eprintid>
+  <rev_number>4</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2017">
+      <docid>2017</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2914">
+          <fileid>2914</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2017</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>13a96ffe0169c4ce88e8824ed71cc414</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1169185</filesize>
+          <mtime>2025-06-09 08:07:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2018">
+      <docid>2018</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2916">
+          <fileid>2916</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2018</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d43e3912b2789c355f8b6d9b6447dd3b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>255794</filesize>
+          <mtime>2025-06-09 08:07:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>43</userid>
+  <dir>disk0/00/00/01/05</dir>
+  <lastmod>2025-06-09 08:07:25</lastmod>
+  <status_changed>2025-06-09 08:06:46</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/105/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/105/2/BAB%20I.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

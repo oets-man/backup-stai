@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/116">
+  <eprintid>116</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2228">
+      <docid>2228</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3219">
+          <fileid>3219</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2228</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>837ef7b07d1940785541d8cef97ce200</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>557034</filesize>
+          <mtime>2025-06-10 05:41:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2229">
+      <docid>2229</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3221">
+          <fileid>3221</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2229</objectid>
+          <filename>BAB 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7ed3ecdc247e191636f82c3349abc05d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>341835</filesize>
+          <mtime>2025-06-10 05:41:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/2/BAB%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2230">
+      <docid>2230</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3223">
+          <fileid>3223</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2230</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>20e49cc9765155be6790886a5f03c7c1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>502742</filesize>
+          <mtime>2025-06-10 05:41:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2231">
+      <docid>2231</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3225">
+          <fileid>3225</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2231</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ddbba3982334b0d84447c7bb0de5aa3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>301886</filesize>
+          <mtime>2025-06-10 05:42:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2232">
+      <docid>2232</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3227">
+          <fileid>3227</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2232</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ece0ebefa047dfc348cd8a8ff9a709c8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>464899</filesize>
+          <mtime>2025-06-10 05:42:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2233">
+      <docid>2233</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3229">
+          <fileid>3229</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2233</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>90bd5d7635b0b1ad4424191748da79e3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>317079</filesize>
+          <mtime>2025-06-10 05:42:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2235">
+      <docid>2235</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3235">
+          <fileid>3235</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2235</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>364f7812ed73e5cc57233c8c54aa1b28</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1882852</filesize>
+          <mtime>2025-06-10 06:01:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/116/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>116</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>56</userid>
+  <dir>disk0/00/00/01/16</dir>
+  <lastmod>2025-06-10 06:17:40</lastmod>
+  <status_changed>2025-06-10 05:28:18</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/116/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/116/2/BAB%201.pdf|/style/images/fileicons/text.png;/id/eprint/116/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/116/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/116/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/116/6/BAB%205.pdf|/style/images/fileicons/text.png;/id/eprint/116/7/lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Wardani</family>
+        <given>Maulidiya</given>
+      </name>
+      <id>maulidiyawardani.id@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hindun</family>
+        <given>Hindun</given>
+      </name>
+      <id>hindun.elhuseiny@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Hindun (2107078907)</item>
+  </corp_creators>
+  <title>PERAN MEDIA KARTU BERGAMBAR UNTUK MENINGKATKAN MUFRODAT SISWA KELAS VII DI MTS AL HAFIZH SURABAYA TAHUN AJARAN 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+    <item>LA</item>
+  </subjects>
+  <keywords>Flashards, vocabulary, teaching media</keywords>
+  <abstract>The researcher selected this research topic to include seventh-grade students at Al-Hafizh Islamic Junior High School in Surabaya. The study aims to examine the role of flashcard media in improving students’ vocabulary acquisition (Arabic vocabulary), as well as to identify the problems and solutions related to using this medium. The researcher employed a qualitative approach using a descriptive method, with data collected through documents, observations, and interviews.&#13;
+The research findings revealed that flashcards were an effective tool in facilitating students’ understanding of vocabulary, increasing their engagement, and enhancing their active participation and confidence in using the vocabulary, thereby creating an enjoyable learning environment. However, several issues were identified, such as students' excessive reliance on the images, the limited relevance of some images to their surrounding environment, and restricted learning time. The solutions proposed by teachers included contextual exercises, modifying the flashcards to match the students’ environment, and flexible time management. Thus, the use of flashcards has been shown to significantly impact the improvement of students’ vocabulary skills.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>86</pages>
+  <institution>Institut Agama Islam Syaichona Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>المراجع&#13;
+نور الاناية, 2019, ترقية أتقان المفردات لفهم نص اللغة العربية بواسطة بطاقة الصورة لطلاب الفصل الحاد عشر المدرسة الثناوية الحكومية 2 غووا, البحث العلمي لشعبة تعليم اللغة الأجنبية كلية اللغات والأداب الجامعة الحكومية مكسر,1-15, 2019&#13;
+Asyhar, R. (2012). Kreatif Mengembangkan Media Pembelajaran. Jakarta: Referensi. .&#13;
+Afandi, Idris, and Nur Hasanah. “Permainan Kartu Kata Bergambar Dalam Meningkatkan Kemampuan Awal Belajar Membaca Di Kelompok B Di Tk Tarbiyatul Athfal Bragang Klampis.” Al-Ibrah : Jurnal Pendidikan Dan Keilmuan Islam 7, no. 2 (2022): 1–26. https://doi.org/10.61815/alibrah.v7i2.197.&#13;
+Ahmadi, Maswan. “Teknik Pembelajaran Mufradat Dalam Perspektif Teori Belajar Edward Lee Thorndike.” AL-WARAQAH Jurnal Pendidikan Bahasa Arab 4, no. 2 (2024): 32–41. https://doi.org/10.30863/awrq.v4i2.5547.&#13;
+Akasahtia, Lukman Taufik, Dwi Indriyani, Institut Ummul, Quro Al, and Islami Bogor. “PERAN GURU DALAM PEMBELAJARAN KOSAKATA BAHASA ARAB TERHADAP HASIL BELAJAR MAHARAH KALAM SISWA KELAS VII PUTRI DI PESANTREN MODERN UMMUL QURO AL-ISLAMI BOGOR” 4 (2024): 34–45.&#13;
+Ani Daniyati, Ismy Bulqis Saputri, Ricken Wijaya, Siti Aqila Septiyani, and Usep Setiawan. “Konsep Dasar Media Pembelajaran.” Journal of Student Research 1, no. 1 (2023): 282–94. https://doi.org/10.55606/jsr.v1i1.993.&#13;
+Azizah, Hanifah Nur. “Peningkatan Penguasaan Kosakata Bahasa Arab Melalui Penggunaan Media Word Wall.” Alsuniyat 1, no. 1 (2020): 1–16. https://doi.org/10.17509/alsuniyat.v1i1.24212.&#13;
+Chika Pratama, Bunga. “Model Pembelajaran Two Stay Two Stray Berbantu Media Puzzle Terhadap Hasil Belajar Ditinjau Dari Gaya Belajar Siswa.” Jurnal Penelitian Dan Pengembangan Pendidikan 3, no. 2 (April 25, 2019): 84. https://doi.org/10.23887/jppp.v3i2.17382.&#13;
+Fadilah, Aisyah, Kiki Rizki Nurzakiyah, Nasywa Atha Kanya, Sulis Putri Hidayat, and Usep Setiawan. “Pengertian Media, Tujuan, Fungsi, Manfaat Dan Urgensi Media Pembelajaran.” Journal of Student Research (JSR) 1, no. 2 (2023): 1–17.&#13;
+Furoidah, Asni. “Media Pembelajaran Dan Peran Pentingnya Dalam Pengajaran Dan Pembelajaran Bahasa Arab.” Al-Fusha : Arabic Language Education Journal 2, no. 2 (2020): 63–77. https://doi.org/10.36835/alfusha.v2i2.358.&#13;
+Gunawan, Riski, Okta Novianti, and Mohammad Zainal Hamdy. “Efektivitas Penggunaan Media Kartu Bergambar Untuk Pembelajaran Mufradat Di MI.” Qismul Arab: Journal of Arabic Education 1, no. 02 (2024): 1–15. https://doi.org/10.62730/qismularab.v1i02.7.&#13;
+Hasanah, Hasyim. “TEKNIK-TEKNIK OBSERVASI (Sebuah Alternatif Metode Pengumpulan Data Kualitatif Ilmu-Ilmu Sosial).” At-Taqaddum 8, no. 1 (2017): 21. https://doi.org/10.21580/at.v8i1.1163.&#13;
+Hasnidar. “Peningkatan Penguasaan Mufradat Siswa Melalui Media Kartu Kata Bergambar Pada Mata Pelajaran Bahasa Arab Di MTsN Palopo.” Didaktika: Jurnal Kependidikan 10, no. 3 (2021): 197–206. https://doi.org/10.58230/27454312.105.&#13;
+Hasriani, Nasaruddin, and Ahmad Syawaluddin. “Penggunaan Media Kartu Bergambar Untuk Meningkatkan Kemampuan Membaca Nyaring Siswa Kelas II.” PINISI: Journal of Education 2, no. 1 (2022): 1–12.&#13;
+	&#13;
+Jumriana. “Penerapan Media Kartu Bergambar Dalam Penguasaan Kosakata (Mufradât) Bahasa Arab Kelas Vii Mts. Bhayangkara Makassar.” Jurnal Fakultas Bahasa Dan Sastra 1, no. 2 (2019): 1–12.&#13;
+Khoirun Nisa, Ika, Rahmi Novita, and Walfajri. “Penerapan Metode Bernyanyi Dalam Meningkatkan Penguasaan Kosakata Bahasa Arab.” Journal of Chemical Information and Modeling 53, no. 9 (2020): 1689–99.&#13;
+Melisya, Melisya Putri, Murjainah Murjainah, and Mega Praseihammi. “Pengembangan Media Kartu Kata Bergambar Untuk Keterampilan Membaca Permulaan Pada Siswa Kelas I Sd.” Jurnal Review Pendidikan Dasar : Jurnal Kajian Pendidikan Dan Hasil Penelitian 9, no. 1 (2023): 1–8. https://doi.org/10.26740/jrpd.v9n1.p1-8.&#13;
+Muchtar, Ilham. “Peningkatan Penguasaan Mufradat Melalui Pengajian Kitab Pada Mahasiswa Ma’Had Al-Birr Unismuh Makassar.” Al-Maraji’ : Jurnal Pendidikan Bahasa Arab 2, no. 2 (2018): 14–26. https://journal.unismuh.ac.id/index.php/al-maraji/article/view/1978.&#13;
+Noor, J. “Metodologi Penelitian. Jakarta: Kencana,” 2011&#13;
+Pagarra H &amp; Syawaludin, Dkk. Media Pembelajaran. Badan Penerbit UNM, 2022.&#13;
+Pengantar, Kata. “Darul Ulum Kandangan” 13, no. 2021110832 (2023): 178–94.&#13;
+Pramono, C. “Hubungan Antara Financial Performance Dan Financial Risk Pada Sektor Perbankan Indonesia.” Jurnal Abdi Ilmu 12, no. 1 (2019): 123–28.&#13;
+RACO, J. R. Penelitian Kualitatif: Metode Penelitian Kualitatif. Jurnal EQUILIBRIUM. Vol. 5, 2010.&#13;
+Ramadanti, Erfiani, and Zuhairansyah Arifin. “Strategi Peningkatan Kemampuan Membaca Permulaan Melalui Media Kartu Bergambar Bagi Anak Usia Dini Dalam Bingkai Islami Dan Perspektif Pakar Pendidikan.” KINDERGARTEN: Journal of Islamic Early Childhood Education 4, no. 2 (2021): 173–87.&#13;
+Rusydi, Perspektif, and Ahmad Thu. “Problematika Pemilihan Materi Mufrodat Menurut” 19, no. 2 (2020): 216–28. https://doi.org/10.20414/tsaqafah.v19i2.2370.&#13;
+Sahrul, Sahrul, Sri Marfu’ah, Afiyah Afiyah, Siratun Amaliyah, Wulan Jari Husnul Khotimah, Shinto Via Nabilah, and Dyah Kusbiantari. “Pengaruh Media Pembelajaran Kartu Bergambar Terhadap Peningkatan Kemampuan Membaca Aud Di TK Kusuma Indonesia Kabupaten Temanggung.” Jurnal Pendidikan Anak Usia Dini 1, no. 4 (2024): 9. https://doi.org/10.47134/paud.v1i4.650.&#13;
+Zubaidillah, Muh. Haris, and Hasan Hasan. “Pengaruh Media Kartu Bergambar (Flash Card) Terhadap Penguasaan Kosakata Bahasa Arab.” Al Mi’yar: Jurnal Ilmiah Pembelajaran Bahasa Arab Dan Kebahasaaraban 2, no. 1 (2019): 41. https://doi.org/10.35931/am.v2i1.90.</referencetext>
+</eprint>

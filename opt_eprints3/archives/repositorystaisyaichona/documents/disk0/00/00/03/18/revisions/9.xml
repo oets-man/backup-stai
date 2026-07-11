@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/318">
+  <eprintid>318</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7303">
+      <docid>7303</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10622">
+          <fileid>10622</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7303</objectid>
+          <filename>pendahuluan repisitory.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c161a20decef7ee60e0f3c57319909f7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>650068</filesize>
+          <mtime>2025-07-08 17:24:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/1/pendahuluan%20repisitory.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan repisitory.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7305">
+      <docid>7305</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10627">
+          <fileid>10627</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7305</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-12-19.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2f218e4a09cb3ae4428dba61e4ccd4cb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>285619</filesize>
+          <mtime>2025-07-08 17:26:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/2/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-12-19.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-12-19.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7306">
+      <docid>7306</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10629">
+          <fileid>10629</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7306</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-20-50.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a1e56f9c49f745d12f781954bc66d923</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>473229</filesize>
+          <mtime>2025-07-08 17:26:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/3/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-20-50.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-20-50.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7307">
+      <docid>7307</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10631">
+          <fileid>10631</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7307</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-51-60.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e797bed1c4d8b7c9212607a07f190d6d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>320462</filesize>
+          <mtime>2025-07-08 17:26:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/4/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-51-60.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-51-60.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7308">
+      <docid>7308</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10633">
+          <fileid>10633</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7308</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-61-96.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cd8146b9ebd96dbe68fbb37ae339fd12</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>389827</filesize>
+          <mtime>2025-07-08 17:27:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/5/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-61-96.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-61-96.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>92</userid>
+  <dir>disk0/00/00/03/18</dir>
+  <lastmod>2025-07-08 17:27:01</lastmod>
+  <status_changed>2025-07-08 17:20:54</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/318/1/pendahuluan%20repisitory.pdf|/style/images/fileicons/text.png;/id/eprint/318/2/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-12-19.pdf|/style/images/fileicons/text.png;/id/eprint/318/3/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-20-50.pdf|/style/images/fileicons/text.png;/id/eprint/318/4/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-51-60.pdf|/style/images/fileicons/text.png;/id/eprint/318/5/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-61-96.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

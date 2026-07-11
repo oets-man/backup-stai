@@ -1,0 +1,3 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-06-29T06:02:35Z","mochammad baqi","","140.213.40.121","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","77","a8c541738e04822999f18b86b0def8ba"
+"2025-06-29T10:40:04Z","moh syarif","","120.188.76.249","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","81","d73fb0b2078d3634f2d0ec2e4e19eb51"

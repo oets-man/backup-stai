@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/290">
+  <eprintid>290</eprintid>
+  <rev_number>27</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6729">
+      <docid>6729</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9694">
+          <fileid>9694</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6729</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b892b05dd0ffb001b6d7a361fbcce292</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>735765</filesize>
+          <mtime>2025-07-04 14:07:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6730">
+      <docid>6730</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9696">
+          <fileid>9696</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6730</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>53f5931489e607e7aa4cc12c80ef9f83</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>292223</filesize>
+          <mtime>2025-07-04 14:08:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7007">
+      <docid>7007</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10135">
+          <fileid>10135</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7007</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4b8d1ccfc24490917ab9e4d5970cdcf6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>509087</filesize>
+          <mtime>2025-07-07 04:07:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/23/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>23</pos>
+      <placement>23</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7008">
+      <docid>7008</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10137">
+          <fileid>10137</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7008</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0b245a221684334e74b9fae62f354bfc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>254043</filesize>
+          <mtime>2025-07-07 04:07:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/24/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>24</pos>
+      <placement>24</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7009">
+      <docid>7009</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10139">
+          <fileid>10139</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7009</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>119d3dd4dd0e45b5ea3a058bef03a869</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>491587</filesize>
+          <mtime>2025-07-07 04:07:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/25/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>25</pos>
+      <placement>25</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7010">
+      <docid>7010</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10141">
+          <fileid>10141</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7010</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5e14462560b76596c59d6d95da45efe3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>158014</filesize>
+          <mtime>2025-07-07 04:07:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/26/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>26</pos>
+      <placement>26</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7011">
+      <docid>7011</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10143">
+          <fileid>10143</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7011</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>15c56cdc1731d0d7fd52b1c7975345d4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>266714</filesize>
+          <mtime>2025-07-07 04:07:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/27/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>27</pos>
+      <placement>27</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>106</userid>
+  <dir>disk0/00/00/02/90</dir>
+  <datestamp>2025-07-07 11:32:16</datestamp>
+  <lastmod>2025-07-07 11:32:16</lastmod>
+  <status_changed>2025-07-07 11:32:16</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/290/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/290/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/290/23/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/290/24/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/290/25/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/290/26/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/290/27/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Imam</family>
+        <given>Choirul</given>
+      </name>
+      <id>cimam5988@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>R. Arif Mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>Analisis Yuridis Tindakan Manipulasi Hukum oleh Psikopat dalam Kasus Penganiayaan Berbasis Gangguan Kejiwaan di Desa Bandaran Kabupaten Bangkalan Menurut Perspektif Hukum Pidana Islam (studi kasus putusan nomor 148/PID.B/2024/PN.BKL)</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Psikopat, Manipulasi Hukum, Gangguan Kejiwaan, Penganiayaan, Hukum Pidana Islam.</keywords>
+  <abstract>Penelitian ini bertujuan untuk mengkaji secara yuridis tindakan manipulasi hukum yang dilakukan oleh individu dengan sifat psikopat dalam kasus penganiayaan yang berkaitan dengan gangguan kejiwaan di Desa Bandaran, Kabupaten Bangkalan, berdasarkan perspektif Hukum Pidana Islam. Tindakan manipulatif yang dilakukan oleh pelaku dengan gangguan mental menimbulkan tantangan serius dalam sistem peradilan pidana, terutama ketika kondisi kejiwaannya dimanfaatkan untuk menghindari tanggung jawab hukum. Penelitian ini menggunakan pendekatan perundang-undangan dan pendekatan konseptual, dengan sumber data yang berasal dari bahan hukum primer dan sekunder melalui studi dokumentasi, kajian literatur, serta telaah terhadap putusan pengadilan. Keabsahan data diperoleh melalui metode triangulasi dan dianalisis menggunakan pendekatan deskriptif dan deduktif. Hasil penelitian menunjukkan bahwa pelaku menyalahgunakan sistem hukum demi keuntungan pribadi yang justru merugikan pihak korban dan masyarakat secara luas. Dalam kerangka Hukum Pidana Islam, perbuatan manipulatif semacam ini bertentangan dengan nilai keadilan (‘adl) dan prinsip pertanggungjawaban pidana (mas’uliyyah). Oleh karena itu, diperlukan adanya reformasi dalam sistem hukum pidana Islam di Indonesia agar lebih responsif dalam menangani pelaku kriminal dengan gangguan kejiwaan secara adil, serta mendorong partisipasi masyarakat untuk berani melaporkan tindak pidana tanpa rasa takut atau tekanan.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>Repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

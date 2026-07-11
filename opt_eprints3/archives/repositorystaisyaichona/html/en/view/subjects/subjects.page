@@ -1,0 +1,14 @@
+<div class="no_link_decor"><a alt="[up]" href="./"><img alt="[up]" src="/style/images/multi_up.png"> Up a level</img></a></div><form action="/cgi/exportview" method="get" accept-charset="utf-8">
+<div>
+  <div class="ep_export_bar">
+    <div><label for="export-format">Export as</label> <select name="format" id="export-format"><option value="Text">ASCII Citation</option><option value="BibTeX">BibTeX</option><option value="DC">Dublin Core</option><option value="EndNote">EndNote</option><option value="HTML">HTML Citation</option><option value="METS">METS</option><option value="Ids">Object IDs</option><option value="ContextObject">OpenURL ContextObject</option><option value="Refer">Refer</option><option value="RIS">Reference Manager</option></select><input value="Export" class="ep_form_action_button" name="_action_export_redir" role="button" type="submit" /><input value="subjects" name="view" id="view" type="hidden" /><input value="subjects" name="values" id="values" type="hidden" /></div>
+    <div> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/subjects/Atom/subjects.xml"><img alt="[Atom feed]" border="0" src="/style/images/feed-icon-14x14.png" /> Atom</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/subjects/RSS/subjects.rss"><img alt="[RSS feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 1.0</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/subjects/RSS2/subjects.xml"><img alt="[RSS2 feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 2.0</a></span></div>
+  </div>
+  <div>
+    <span>
+      
+    </span>
+  </div>
+</div>
+
+</form><div class="ep_toolbox"><div class="ep_toolbox_content"><ul><li><strong>Library of Congress Subject Areas</strong> (131)<ul><li><a href="A.html">A General Works</a> (6)</li></ul><ul><li><a href="B.html">B Philosophy. Psychology. Religion</a> (2)</li></ul><ul><li><a href="E.html">E History America</a> (1)</li></ul><ul><li><a href="G.html">G Geography. Anthropology. Recreation</a> (1)</li></ul><ul><li><a href="H.html">H Social Sciences</a> (65)</li></ul><ul><li><a href="J.html">J Political Science</a> (1)</li></ul><ul><li><a href="K.html">K Law</a> (32)</li></ul><ul><li><a href="L.html">L Education</a> (30)</li></ul><ul><li><a href="M.html">M Music and Books on Music</a> (1)</li></ul><ul><li><a href="P.html">P Language and Literature</a> (1)</li></ul><ul><li><a href="S.html">S Agriculture</a> (1)</li></ul><ul><li><a href="T.html">T Technology</a> (2)</li></ul><ul><li><a href="Z.html">Z Bibliography. Library Science. Information Resources</a> (1)</li></ul></li></ul></div></div><div class="ep_view_page ep_view_page_view_subjects"><div class="ep_view_blurb">Number of items at this level: <strong>0</strong>.</div><div class="ep_view_timestamp">This list was generated on <strong>Fri Jul 10 21:13:50 2026 WIB</strong>.</div></div>

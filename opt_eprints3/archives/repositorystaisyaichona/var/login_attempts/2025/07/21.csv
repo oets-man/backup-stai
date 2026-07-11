@@ -1,0 +1,4 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-07-21T11:03:43Z","soim","","182.1.122.25","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home?screen=Items","success","129","4a82753bdbaa0872e634ee9819ff4db0"
+"2025-07-21T14:53:16Z","husnul hotimah","","120.188.84.234","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home?screen=EPrint%3A%3AView&eprintid=325","success","95","2f465c21abebca83387c5fe1c335e23d"
+"2025-07-21T16:28:39Z","hikmah","","120.188.80.25","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","138","7512acc37f8fcaabe7bb37d1b34ce008"

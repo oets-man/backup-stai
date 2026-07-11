@@ -1,0 +1,5 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-07-23T00:24:42Z","","0","114.5.111.203","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","missing","",""
+"2025-07-23T00:24:45Z","fathur","","114.5.111.203","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","140","6593471ec589e04d0738daa9af881d88"
+"2025-07-23T17:59:52Z","11629230013","8","203.78.117.154","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","missing","",""
+"2025-07-23T18:03:03Z","rizkyy230408@gmail.com","13","203.78.117.154","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","missing","",""

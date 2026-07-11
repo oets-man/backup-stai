@@ -1,0 +1,318 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/46">
+  <eprintid>46</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/378">
+      <docid>378</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/605">
+          <fileid>605</fileid>
+          <datasetid>document</datasetid>
+          <objectid>378</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5f3bb3e59864105b76beb3b568006283</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1137811</filesize>
+          <mtime>2025-06-02 05:46:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/379">
+      <docid>379</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/607">
+          <fileid>607</fileid>
+          <datasetid>document</datasetid>
+          <objectid>379</objectid>
+          <filename>BAB I..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c54b06b8e9d66f2d31eba18cd61dc3f6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>297521</filesize>
+          <mtime>2025-06-02 05:47:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/2/BAB%20I..pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/380">
+      <docid>380</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/609">
+          <fileid>609</fileid>
+          <datasetid>document</datasetid>
+          <objectid>380</objectid>
+          <filename>BAB II..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ac0492e56f96f10f53cb2b7d9108f46c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>383708</filesize>
+          <mtime>2025-06-02 05:47:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/3/BAB%20II..pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/381">
+      <docid>381</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/611">
+          <fileid>611</fileid>
+          <datasetid>document</datasetid>
+          <objectid>381</objectid>
+          <filename>BAB III..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>75a0dc314bc8fe38a94a24092dbba0ab</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>436996</filesize>
+          <mtime>2025-06-02 05:47:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/4/BAB%20III..pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/382">
+      <docid>382</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/613">
+          <fileid>613</fileid>
+          <datasetid>document</datasetid>
+          <objectid>382</objectid>
+          <filename>BAB IV..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>762b1ad19024f7075d2464806d32cd2a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>652198</filesize>
+          <mtime>2025-06-02 05:47:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/5/BAB%20IV..pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/383">
+      <docid>383</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/615">
+          <fileid>615</fileid>
+          <datasetid>document</datasetid>
+          <objectid>383</objectid>
+          <filename>BAB V..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2b83b7ae6ddeed2ad234cd35a50c5dda</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>199904</filesize>
+          <mtime>2025-06-02 05:47:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/6/BAB%20V..pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/384">
+      <docid>384</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/617">
+          <fileid>617</fileid>
+          <datasetid>document</datasetid>
+          <objectid>384</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>33b0d5087e81691e7e9e3f848a7c4457</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1699686</filesize>
+          <mtime>2025-06-02 05:47:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/46/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>46</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>13</userid>
+  <dir>disk0/00/00/00/46</dir>
+  <lastmod>2025-06-02 06:14:29</lastmod>
+  <status_changed>2025-06-02 05:43:50</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/46/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/46/2/BAB%20I..pdf|/style/images/fileicons/text.png;/id/eprint/46/3/BAB%20II..pdf|/style/images/fileicons/text.png;/id/eprint/46/4/BAB%20III..pdf|/style/images/fileicons/text.png;/id/eprint/46/5/BAB%20IV..pdf|/style/images/fileicons/text.png;/id/eprint/46/6/BAB%20V..pdf|/style/images/fileicons/text.png;/id/eprint/46/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Aftina</family>
+        <given>Nuril</given>
+      </name>
+      <id>nurilaftina28@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fathori</family>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>iparamithasari@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewi.mdr99@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Dewi Hidayati (2110128001)</item>
+  </corp_creators>
+  <title>Pengaruh Fear of Missing Out (FOMO)terhadap Impulse Buying pada mahasiswa Fakultas Keguruan dan Ilmu Pendidikan Universitas Trunojoyo Madura.</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+  </subjects>
+  <keywords>Fear of Missing Out (FOMO), Impulse Buying</keywords>
+  <abstract>Fenomena Fear of Missing Out (FOMO) semakin banyak dialami oleh mahasiswa, terutama dengan meningkatnya penggunaan media sosial yang menampilkan berbagai tren dan gaya hidup. Kondisi ini dapat mendorong perilaku konsumtif, termasuk impulse buying. Perilaku ini dapat berdampak pada keuangan mahasiswa seperti, pengeluaran berlebihan, kurangnya kontrol diri dalam berbelanja, serta potensi kesulitan finansial. Dalam perspektif ekonomi syariah, perilaku ini dapat menimbulkan pemborosan yang bertentangan dengan prinsip keseimbangan dalam mengelola harta. Oleh karena itu, penelitian ini dilakukan untuk menganalisis sejauh mana FOMO berpengaruh terhadap impulse buying pada mahasiswa serta melihatnya dari sudut pandang ekonomi syariah. Penelitian ini bertujuan untuk mengetahui apakah terdapat pengaruh positif dan bagaimana pengaruh FOMO terhadap impulse buying Perspektif ekonomi syariah pada mahasiswa Fakultas Keguruan dan Ilmu Pendidikan Universitas Trunojoyo Madura. &#13;
+Metode  yang digunakan yang digunakan dalam penelitian ini adalah metode kuantitatif. Sampel penelitian berjumlah 83 mahasiswa, yang dipilih menggunakan teknik simple random sampling dan ditentukan dengan rumus slovin. Teknik pengumpulan datanya dilakukan melalui kuesioner online google form sebagai data primer dan dokumentasi sebagai data sekunder. Teknik analisis data yang digunakan meliputi regresi linear sederhana, korelasi pearson, uji t dan koefisien determinasi.&#13;
+Hasil penelitian menunjukkan bahwa FOMO memiliki pengaruh positif dan signifikan terhadap impulse buying dengan nilai signifikansi 0,000(&lt;0,05). Koefisien korelasi sebesar 0,646 menunjukkan hubungan yang kuat antar variabel, sedangkan koefisien determinasi (R2) sebesar 41,8% variabilitas dalam impulse buying. Dalam perspektif ekonomi syariah, perilaku impulse buying yang dipicu oleh FOMO dapat bertentangan dengan prinsip maqashid syariah hifzh al-mal yakni pengelolaan harta yang seimbang, tidak berlebihan maupun kikir. Pembelian yang dilakukan secara spontan juga sering membuat perasaan menyesal muncul sehingga tidak membawa maslahah atau  manfaat. Oleh karena itu, mahasiswa diharapkan lebih cermat dalam mengelola keuangan serta menerapkan prinsip konsumsi yang sesuai dengan ajaran Islam.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Buku&#13;
+&#13;
+Abdullah, Karimuddin, dkk. Metodologi Penelitian Kuantitatif. Aceh: Yayasan penerbit Muhammad Zaini, 2022.&#13;
+&#13;
+Departemen Agama. Al-Qur’an dan Terjemahannya. Bandung: Jabal, 2010.&#13;
+&#13;
+Kotler, Philip dan Kevin Lane Keller. Marketing Management. England: Pearson Education Limited, 2016.&#13;
+&#13;
+McGinnis, Patrick J. Fear of Missing Out: Tepat Mengambil Keputusan di Dunia yang Menyajikan Terlalu Banyak Pilihan, terj. Annisa C Putri. Jakarta: PT. Gramedia Pustaka Utama, 2020.&#13;
+&#13;
+Nugraha, Jefri Putri dkk., Teori Perilaku Konsumen. Pekalongan: PT. Nasya Expanding Management, 2021.&#13;
+&#13;
+Sarwono, Jonathan. Metode Penelitian Kuantitatif dan Kualitatif Yogyakarta:  Suluh Media, 2018. &#13;
+&#13;
+Sugiyono. Metode Penelitian Kuantitatif Kualitatif dan R&amp;D. Bandung: Alfabeta, 2013.&#13;
+&#13;
+---------. Statistik Untuk Penelitian. Bandung: Alfabeta, 2019.&#13;
+&#13;
+Tim Penyusun PPKI LP2M STAIS. Pedoman Penulisan Skripsi Program Studi Ekonomi Syariah STAI Syaichona Moh. Cholil Bangkalan. Bangkalan: Tim Penyusun PPKI, 2024.&#13;
+&#13;
+Jurnal&#13;
+&#13;
+Arifudin, Muhamad Sidqi Muludin, Rofi Uddarojat, Prasetiyo Yulianto, Muhammad Rifqi Hidayat. Penerapan Konsumsi Islami Dalam Pandangan Maqashid Syariah. MENAWAN: Jurnal Riset Dan Publikasi Ilmu Ekonomi Vol. 2, No.3. 2024.&#13;
+&#13;
+Fatmawati dan Anggia Sari Lubis. Pengaruh Perilaku Kewirausahaan Terhadap Kemampuan Manajerial Pada Pedagang Pakaian Pasar Pusat Pasar Kota Medan. Jurnal Muhammadiyah Manajemen Bisnis Vol. 1, No.1. 2020.&#13;
+&#13;
+Harahap, Dedy Ansari, Aminuddin Irfan, Huriah Rachman, dan Dita Amanah. Dampak Media Sosial Terhadap Pembelian Tidak Terencana Pada Toko Retail. Jurnal Manajemen dan Bisnis (Performa) Vol. 19, No. 2. 2022.&#13;
+ &#13;
+&#13;
+ &#13;
+Harahap, Dedy Ansari dan Dita Amanah. Memahami Impulsif Buying Dalam Proses Keputusan Pembelian Konsumen. Jurnal Manajemen dan Bisnis (Performa). Vol. 19, No.01. 2022.&#13;
+&#13;
+Komala, Cucu. Perilaku Konsumsi Impulsive Buying Perspektif Imam Al-Ghazali. Jurnal Perspektif . Vol.2, No. 2. 2018.&#13;
+&#13;
+Pratomo, Dimas dan Liya Ermawati. Kecenderungan Pembelian Impulsif Ditinjau dari Perspektif Islam (Studi Kasus Pada Pengunjung Malioboro Mall Yogyakarta). Jurnal Ekonomi &amp; Ekonomi Syariah Vol. 2, No. 2. 2019. &#13;
+&#13;
+Suhardi, Yusuf. Ali Ahmadi, dan Arya Darmawan, Fear of Missing Out, Price Sensitivity, and Customer Online Impulse Buying: The Role of Scarcity Cues, Jurnal Manajemen Strategi dan Aplikasi Bisnis Vol. 6, No. 1. 2023.&#13;
+&#13;
+Wachyuni, Suci Sandi. Siti Namira. Rella Dwi Respati. dan Shinta Teviningrum. Fenomena Fear of Missing Out (FOMO) terhadap keputusan pembelian restoran viral karen’s diner Jakarta. Jurnal Bisnis Hospitality. Vol.13, No.1. 2024.&#13;
+&#13;
+Skripsi&#13;
+&#13;
+Fauzi, Muhammad Zulfy. Pengaruh Pendapatan Terhadap Tingakt Konsumsi Melalui Budaya Digital Pada Mahasiswa Jurusan Ekonomi Pembangunan dan Dirasat Islamiyah UIN Syarif Hidayatullah Jakarta. Jakarta: UIN Syarif Hidayatullah, 2020.&#13;
+&#13;
+Maula, Diana. Pengaruh Fear of Missing Out Terhadap Perilaku Pembelian Impulsif Pengguna Tiktok Mahasiswi Tadris IPS UIN Syarif Hidayatullah Jakarta. Jakarta: UIN Syarif Hidayatullah, 2024.&#13;
+&#13;
+Putri, Meissy Triana. Pengaruh Flash Sale dan Tagline “Gratis Ongkir” Terhadap Impulse Buying Pada Pengguna Marketplace Shopee (Studi Kasus Pada Pengguna Marketplace Shopee di Kota Pekanbaru. Riau: UIN Sultan Syarif Kasim, 2022.&#13;
+&#13;
+Rahmadi, Yudi. Pengaruh Price Discount, Bonus Pack dan Kualitas Pelayanan Terhadap Impulse Buying Pada Konsumen Di Fashion Ritel Suzuya Mall Banda Aceh Ditinjau Dari Perspektif Ekonomi Syariah. Banda Aceh: UIN Ar-Raniry, 2020.&#13;
+&#13;
+Salsabila, Nurul Aziza. Pengaruh Fear of Missing Out (FOMO) Tren Produk Kosmetik Di Aplikasi Tiktok Terhadap Perilaku Konsumtif Mahasiswa Ditinjau Menurut Ekonomi Syariah. Riau: UIN Sultan Syarif Kasim, 2024.&#13;
+&#13;
+Sari, Indah Permata. Hubungan Antara Self-Esteem Dengan Fear of Missing Out (FOMO) Pada Generasi Z Kota Pekanbaru. Riau: UIN Sultan Syarif Kasim, 2024.&#13;
+&#13;
+Siregar, Ayu Nurlaila Sari. Fear of Missing Out (FOMO) dalam Al-Qur’an (Kajian Tafsir Tematik). Purwokerto: UIN Prof. K.H. Saifuddin Zuhri, 2022.&#13;
+&#13;
+Internet&#13;
+&#13;
+Azis, Yusuf Abdhul. Impulse Buying: Pengertian, Faktor dan Contoh. https://deepublishstore.com/blog/impulse-buying/?srsltid=AfmBOor-2EyH0Za2Vur9UesY9g4cPzMUzq8S-lcxu64cGIReGJiMYQA1. diakses tanggal 28 Desember 2024.&#13;
+&#13;
+DQLab. Ketahui Pengertian &amp; Karakteristik Data Sekunder dan Data Primer. https://dqlab.id/ketahui-pengertian-karakteristik-data-sekunder-dan-data-primer. diakses tanggal 10 Januari 2025.&#13;
+&#13;
+Kamus Besar Bahasa Indonesia (KBBI). Media Sosial.  https://kbbi.kemdikbud.go.id/entri/media%20sosial. diakses tanggal 28 Desember 2024.&#13;
+&#13;
+Pangaeban, Andreas Daniel. Ini Data Statistik Penggunaan Media Sosial Pada Tahun 2024. https://www.rri.co.id/iptek/721570/ini-data-statistik-penggunaan-media-sosial-masyarakat-indonesia-tahun-2024#:~:text=Ini%20Data%20Statistik%20Penggunaan%20Media%20Sosial%20Masyarakat%20Indonesia%20Tahun%202024,-Oleh:%20Andreas%20Daniel&amp;text=Sementara%20dari%20segi%20umur%20sendiri,%2C%20belanja%20online%20(61%25).&amp;text=Kata%20Kuncijj. diakses tanggal 26 Desember 2024.&#13;
+&#13;
+TafsirWeb. Surat Al-Furqan ayat 67 Arab, Latin, Terjemah dan Tafsir. https://tafsirweb.com/6323-surat-al-furqan-ayat-67.html. diakses tanggal 06 Januari 2025. &#13;
+TafsirWeb. Surat Al-Isra ayat 27 Arab, Latin, Terjemah dan Tafsir. https://tafsirweb.com/4631-surat-al-isra-ayat-27.html. diakses tanggal 31 Desember 2024.</referencetext>
+</eprint>

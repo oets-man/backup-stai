@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/13">
+  <eprintid>13</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/44">
+      <docid>44</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/98">
+          <fileid>98</fileid>
+          <datasetid>document</datasetid>
+          <objectid>44</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>60725d727180eccc72f2165fd5b1837e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>228854</filesize>
+          <mtime>2025-04-10 08:33:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/13/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>13</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/45">
+      <docid>45</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/100">
+          <fileid>100</fileid>
+          <datasetid>document</datasetid>
+          <objectid>45</objectid>
+          <filename>bab II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>612e16ab781e6ca3eeb85e05bc7e3f6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375746</filesize>
+          <mtime>2025-04-10 08:33:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/13/2/bab%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>13</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/46">
+      <docid>46</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/102">
+          <fileid>102</fileid>
+          <datasetid>document</datasetid>
+          <objectid>46</objectid>
+          <filename>bab III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8c32bf7dd038dbd0407449384bb89691</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>686872</filesize>
+          <mtime>2025-04-10 08:33:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/13/3/bab%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>13</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/62">
+      <docid>62</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/128">
+          <fileid>128</fileid>
+          <datasetid>document</datasetid>
+          <objectid>62</objectid>
+          <filename>Mahbub Maula (11629200030)-pages.zip</filename>
+          <mime_type>application/zip</mime_type>
+          <hash>7ee15ff5ea576cb5d487f6fa45815903</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2551896</filesize>
+          <mtime>2025-04-10 14:18:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/13/19/Mahbub%20Maula%20%2811629200030%29-pages.zip</url>
+        </file>
+      </files>
+      <eprintid>13</eprintid>
+      <pos>19</pos>
+      <placement>19</placement>
+      <mime_type>application/zip</mime_type>
+      <format>archive</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Mahbub Maula (11629200030)-pages.zip</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>1</userid>
+  <dir>disk0/00/00/00/13</dir>
+  <lastmod>2025-04-10 14:21:22</lastmod>
+  <status_changed>2025-04-10 14:21:22</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/13/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/13/2/bab%20II.pdf|/style/images/fileicons/text.png;/id/eprint/13/3/bab%20III.pdf|/style/images/fileicons/archive.png;/id/eprint/13/19/Mahbub%20Maula%20%2811629200030%29-pages.zip</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Maula</family>
+        <given>Mahbub</given>
+      </name>
+      <id>mahbubmaula@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewihidayati@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hamzah</family>
+        <given>Amir</given>
+      </name>
+      <id>amirhamzah@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>indriparamithasari@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Indri Paramithasari (2113058704)</item>
+  </corp_creators>
+  <title>PENGARUH PEMAHAMAN DAN PROSEDUR SERTIFIKASI HALAL TERHADAP KEPUTUSAN PENGAJUAN SERTIFIKASI HALAL OLEH PELAKU UMKM DI BANGKALAN KOTA</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>H1</item>
+  </subjects>
+  <keywords>pemahaman, prosedur sertifikasi halal, keputusan pengajuan sertifikasi halal</keywords>
+  <abstract>Sertifikasi halal merupakan salah satu target yang ingin dicapai oleh pemerintah Indonesia melalui kementerian agama dan MUI. Maka tujuan penelitian ini adalah untuk mengetahui adakah pengaruh pemahaman dan prosedur sertifikasi halal terhadap keputusan pengajuan oleh pelaku UMKM di Bangkalan kota dengan menggunakan metode penelitian kuantitatif. Jumlah sampel pada penelitian ini berjumlah 76 orang responden dengan menggunakan random sampling. Teknik pengumpulan data dilakukan dengan menyebarkan kuesioner kepada pelaku UMKM. Sedangkan untuk pengujian instrumen data menggunakan uji validitas, reliabilitas, uji asumsi klasik, uji koefisien korelasi, uji hipotesis serta uji regresi linear berganda&#13;
+Hasil penelitian yang diperoleh menunjukkan bahwa nilai T hitung variabel X1 lebih besar daripada nilai T tabel yaitu sebesar 6,349&gt;1,669 dan nilai signifikannya diperoleh nilai 0,728&gt;0, 05. Sementara variabel X2 diperoleh nilai T hitung lebih besar daripada T tabel itu dengan nilai hitung sebesar 2,111 sedangkan nilai T tabel sebesar 1, 699 dan nilai signifikan yang diperoleh dari hasil penelitian adalah 0,38&gt;0,05. Sehingga pemahaman dan prosedur sertifikasi halal memiliki pengaruh signifikan terhadap keputusan pengajuan sertifikasi halal oleh pelaku UMKM di Bangkalan kota. Disamping itu, nilai yang diperoleh dari hasil uji F yaitu f hitung lebih besar daripada x tabel sebesar 21,337&gt; 3.012 sedangkan nilai taraf signifikan memperoleh nilai 0,0000&lt;0,05. Sehingga dapat diartikan bahwa pemahaman dan prosedur sertifikasi halal berpengaruh secara simultan terhadap keputusan pengajuan sertifikasi oleh pelaku MKM di Bangkalan kota. Hasil uji kofisien korelasi diperoleh bahwa nilai koefisien korelasi 0.245. Berdasarkan hasil uji koefisien korelasi diketahui bahwa nilai R Square (R2) sebesar 0,460. Hal ini menunjukkan bahwa terdapat pengaruh pemahaman dan prosedur sertifikasi halal sebesar 46,0% terhadap keputusan pengajuan sertifikasi halal oleh pelaku UMKM di Bangkalan kota.</abstract>
+  <date>2024-08-04</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

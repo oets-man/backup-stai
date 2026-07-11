@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/227">
+  <eprintid>227</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5173">
+      <docid>5173</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7408">
+          <fileid>7408</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5173</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b05bf7e2e135374cd6e690f1b5cafd63</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>712438</filesize>
+          <mtime>2025-06-11 08:41:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5185">
+      <docid>5185</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7420">
+          <fileid>7420</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5185</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3c49e86ba7da64b2b168441542138ba4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>309342</filesize>
+          <mtime>2025-06-11 10:36:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/44/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>44</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5186">
+      <docid>5186</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7421">
+          <fileid>7421</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5186</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a73a5ae8ca67765ef19d3f05c93bb123</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>255346</filesize>
+          <mtime>2025-06-11 10:36:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/45/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>45</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5187">
+      <docid>5187</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7422">
+          <fileid>7422</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5187</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d3bf8ce81e99739273f0924ec08dc381</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>127028</filesize>
+          <mtime>2025-06-11 10:36:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/46/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>46</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5188">
+      <docid>5188</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7423">
+          <fileid>7423</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5188</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>07728f3825f871483a4f0f6007f3ea87</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>337274</filesize>
+          <mtime>2025-06-11 10:36:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/47/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>47</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5189">
+      <docid>5189</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7424">
+          <fileid>7424</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5189</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>edb0efaae5ba3f62e6e0b7023793a019</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>69242</filesize>
+          <mtime>2025-06-11 10:36:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/48/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>48</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5215">
+      <docid>5215</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7453">
+          <fileid>7453</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5215</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>586d43bb8bfb17084c78cef354b537e0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1285211</filesize>
+          <mtime>2025-06-18 21:16:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/227/74/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>227</eprintid>
+      <pos>74</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>59</userid>
+  <dir>disk0/00/00/02/27</dir>
+  <lastmod>2025-06-18 21:17:14</lastmod>
+  <status_changed>2025-06-18 21:15:03</status_changed>
+  <type>thesis</type>
+  <succeeds>175</succeeds>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/227/74/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/227/44/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/227/45/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/227/46/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/227/47/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/227/48/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/227/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Fadli</family>
+        <given>Torik</given>
+      </name>
+      <id>torikfadli123@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mufti</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Izza El-Rahma</family>
+        <given>Vicky</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mufti Shohib (0957771672130312)</item>
+  </corp_creators>
+  <title>TINJAUAN YURIDIS PUTUSAN BEBAS DALAM KASUS  PENGANIAYAAN BERAT DI PENGADILAN NEGERI SURABAYA NOMOR: 454/Pid.B/2024/PN.Sby PERSPEKTIF KITAB UNDANG UNDANG HUKUM PIDANA (KUHP) DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Kata Kunci: Tinjauan Yuridis, Putusan Bebas, Penganiayaan Berat</keywords>
+  <abstract>Abstrak&#13;
+Torik Fadli. 2025. 11636210029. Tinjauan Yuridis Putusan Bebas Dalam Kasus Penganiayaan Berat   Di Pengadilan Negeri Surabaya Nomor: 454/Pid.B/2024/Pn.Sby Perspektif Kitab Undang Undang Hukum Pidana (Kuhp) Dan Hukum Pidana Islam&#13;
+Program Studi Hukum Pidana Islam IAI Syaichona Mohammad Cholil Bangkalan Madura&#13;
+Pembimbing: Bpk. Mufti Shohib, SH., MH&#13;
+ &#13;
+Putusan bebas terhadap terdakwa Ronald Tannur oleh Majelis Hakim Pengadilan Negeri Surabaya dalam kasus penganiayaan yang menyebabkan kematian Sera Afrianti menimbulkan berbagai polemik dan sorotan publik luas. Penelitian ini bertujuan untuk mengkaji kesesuaian yuridis dalam putusan tersebut berdasarkan Kitab Undang-Undang Hukum Pidana (KUHP) dan perspektif Hukum Pidana Islam. Metode yang digunakan dalam penelitian ini adalah pendekatan yuridis normatif, dengan analisis terhadap fakta persidangan, alat bukti, dan ketentuan hukum yang relevan. &#13;
+Berdasarkan temuan penulis, tindakan terdakwa yang terbukti melakukan kekerasan dengan menggunakan kendaraan, hingga menyebabkan kematian korban, memenuhi unsur Pasal 354 ayat (2) KUHP tentang penganiayaan berat yang berakibat kematian. Dalam hal ini, penulis mendasari terpenuhinya unsur-unsur perbuatan dari terdakwa berdasarkan pengamatan pada keterangan saksi dan berbagai alat bukti, seperti CCTV dan hasil Visum Repertum dari korban yang menunjukan banyak luka fatal akibat benda tumpul.&#13;
+Sementara itu, dalam perspektif Hukum Pidana Islam, perbuatan tersebut dikategorikan sebagai pembunuhan sengaja murni (amdun mahdun), dikarenakan penggunaan alat yang membahayakan dan adanya kesadaran atas akibat fatal. Oleh karena itu, putusan bebas terhadap terdakwa dinilai tidak sejalan dengan prinsip keadilan baik menurut hukum positif maupun hukum Islam. Tentunya dalam penelitian ini merekomendasikan adanya evaluasi terhadap independensi dan profesionalisme hakim dalam memutus perkara yang menyangkut keadilan, hak, dan nyawa manusia.</abstract>
+  <date>2025-06-11</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <pages>79</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S-1 Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+Ahmad Muzammil Alfan Nasrullah. 2024. Sumber Sumber Hukum Islam. Perumahan Puncak Joyo Agung Kav. B11, Merjosari Kecamatan Lowok Waru Kota Malang: Literasi Nusantara Abadi Group.&#13;
+Ahmad Rifai. 2014. Penemuan Hukum Oleh Hakim Dalam Persfektif Hukum Progresif. Jakart: PT Sinar grafika. &#13;
+Andi Hamzah. 2017. Hukum Pidana Indonesia. Jl. Aren No 23 Rawamangun Jakart Timur: Sinar Grafika. &#13;
+Andrew S U. 2019. Kepercayaan Masyarakat Terhadap Penegakan Hukum Di Indonesia. Ensiklopedia Social Review, Vol. 1 No.3. &#13;
+Atthiyah Naura Khalisah Harahap, et all. 2024. Disparitas Hukum Acara Pidana Dan Tantangan Netralitas Dalam Kasus Publik Studi Kritis Pada Kasus Ronald Tannur. Jurnal Hukum Dan Kewarganegaraan, Vol. 8 No. 10. &#13;
+Aturkian Laia, dan Purwanto. 2023. Kebenaran Dan Keadilan Hukum, Jurnal Panah Keadilan, Vol. 2 No. 1,  &#13;
+Departemen Agama RI. Terjemahan Al-Quran Surat Al-Isro, ayat (33)&#13;
+Departemen Agama RI. Terjemahan Al-Quran Surat Al-Maidah ayat (45)&#13;
+Departemen Agama RI. Terjemahan Al-Quran Surat Al-Baqarah ayat (173)&#13;
+Finsensius Samara at all. 2024. Analisis Kasus Tindak Pidana Penganiayaanyang Mengakibatkan Matinya Korbanberdasarkan Bapketerangan Ahli Pidana Mikhael Feka Pada Pasal 351 Ayat (3) Dan Pasal 354 Ayat (2). Jurnal Prisma Hukum, Vol 8No 12.&#13;
+https://www.mahkamaagung.go.id/id, Direktori Putusan Mahkama Agung Republik Indonesia. 2024. Nomor Registrasi Perkara: 454/Pid.B/2024/PN Surabaya&#13;
+Imaning Yusuf. 2013. Pembunuhan Dalam Perspektif Hukum Islam. Jurnal Nurani, Vol. 13, NO. 2.&#13;
+Dr. Junaidi Efendi, Prof. Jhoni Ibrahim. S.H, S.E, M.M, M.H, 2018. Metode Penelitian Hukum: Normatif dan Empiris. Jl Tambra Raya No 23 Rawamangun Jakarta: Kencana. &#13;
+Dr. Lukman Hakim, S.H, M.H. 2020. Asas-Asas Hukum Pidana (Buku Ajar Mahasiswa). Jl Kaliwurang Km 93 Yogyakarta: CV Budi Utama.&#13;
+Kementrian Agama RI. 2015. Alquran dan Terjemahannya. Jakarta: Lajnah Pentashihan Mushaf AL-Quran. &#13;
+Muhammad Ababil. 2023. Pengantar Studi Al-Quran (Memahami Wahyu Tuhan Melalui Ilmu Ilmu Al-Quran). Jl. Pahlawan Dusun Motten RT 02 Des Krejengan Kec Krejengan Kabupaten Krejengan Probolinggo: CV Diva Pustaka. &#13;
+Muhammad Firdaus Solihin, S.H, M.H., Wiwin Yulianingsih, S.H, M.H. 2015. Kamus Hukum Kontemporer. Jl. Sawo Raya 10 Rawamangun Jakarta Timur: Depublis (CV Budi Utama).&#13;
+Prof. Moeljatno, S.H. 2016. KUHP Kitab Undang Undang Hukum Pidana. Jakarta, PT Bumi Aksara.&#13;
+Dr. Mardani. 2019. Hukum Pidana Islam. 2019. Jakarta, Kencana&#13;
+Dr. H. M. Nurul Irfan, M. Ag. 2016. Hukum Pidana Islam. Jakarta, Sinar Gravika.&#13;
+Nurhafifah dan Rahmiati. 2015. “Pertimbangan Hakim Dalam Menjatuhkan Pidana Terkait Hal Yang Memberatkan Dan Meringankan Pidana”. Universitas Syiah Kuala Kanun, Jurnal Ilmu Hukum, No. 66, Thal. XVII.&#13;
+Dr. H. M. Nurul Irfan, M. Ag. 2016. Hukum Pidana Islam. Jakarta, Sinar Gravika.&#13;
+Rokhmadi. 2016. Hukuman Pembunuhan Dalam Hukum Pidana Islam Di Era Modern. Jurnal at-Taqaddum, Volume 8, Nomor 2.&#13;
+Pasal 354 ayat (2) Kitab Undang Undang Hukum Pidana KUHP. &#13;
+Satriya Nogroho. 2024. Metode Penelitian Hukum. Jl. Martapura lama, Km RT. 07 kecamatan Subgai Tabuk, Kelurahan Sungai Laut, Kabupaten Banjar, Kalimantan Selatan: Ruang Karya Bersama</referencetext>
+</eprint>

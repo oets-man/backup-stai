@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/237">
+  <eprintid>237</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5524">
+      <docid>5524</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7897">
+          <fileid>7897</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5524</objectid>
+          <filename>Pendahuluan Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>289104fae48d4e76f9ebade5074ad2b4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1694572</filesize>
+          <mtime>2025-06-30 08:12:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/1/Pendahuluan%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5525">
+      <docid>5525</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7899">
+          <fileid>7899</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5525</objectid>
+          <filename>Bab I Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1529799708f598dcf1553dedfd596cb4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>291734</filesize>
+          <mtime>2025-06-30 08:12:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/2/Bab%20I%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab I Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5526">
+      <docid>5526</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7901">
+          <fileid>7901</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5526</objectid>
+          <filename>Bab II Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8b6ec23939a911669d7f3b1c9f1804df</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>912149</filesize>
+          <mtime>2025-06-30 08:13:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/3/Bab%20II%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab II Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5527">
+      <docid>5527</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7903">
+          <fileid>7903</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5527</objectid>
+          <filename>Bab III Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3366df3f7cab9580bcafab7d9cf5d2d1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>208808</filesize>
+          <mtime>2025-06-30 08:13:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/4/Bab%20III%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab III Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5528">
+      <docid>5528</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7905">
+          <fileid>7905</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5528</objectid>
+          <filename>Bab IV Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>13b288725c0088e2de155b11f2fb623c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>534447</filesize>
+          <mtime>2025-06-30 08:13:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/5/Bab%20IV%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab IV Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5529">
+      <docid>5529</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7907">
+          <fileid>7907</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5529</objectid>
+          <filename>Bab V Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>55a592069ebbcf1754a8475ecbde7768</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>260102</filesize>
+          <mtime>2025-06-30 08:13:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/6/Bab%20V%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab V Qulub.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5530">
+      <docid>5530</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7909">
+          <fileid>7909</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5530</objectid>
+          <filename>Lampiran Qulub.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e20227434198cbbee0d5d2de6dc4a205</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>226977</filesize>
+          <mtime>2025-06-30 08:13:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/237/7/Lampiran%20Qulub.pdf</url>
+        </file>
+      </files>
+      <eprintid>237</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran Qulub.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>70</userid>
+  <dir>disk0/00/00/02/37</dir>
+  <lastmod>2025-06-30 08:33:18</lastmod>
+  <status_changed>2025-06-30 08:11:04</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/237/1/Pendahuluan%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/2/Bab%20I%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/3/Bab%20II%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/4/Bab%20III%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/5/Bab%20IV%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/6/Bab%20V%20Qulub.pdf|/style/images/fileicons/text.png;/id/eprint/237/7/Lampiran%20Qulub.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Qulub</family>
+        <given>Asrorul</given>
+      </name>
+      <id>asrorulqulub93.@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Yakup</family>
+        <given>Mohammad</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mubti</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Ahmad (2103058502)</item>
+  </corp_creators>
+  <title>STUDI ANALISIS PENGGUNAAN GANJA SEBAGAI &#13;
+OBAT PERSEPEKTIF HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Legalisasi, Ganja medis, Hukum islam. </keywords>
+  <abstract>ABSTRAK &#13;
+Moch. Asrorul Qulub. 2025. 11636210019. STUDI ANALISIS PENGGUNAAN &#13;
+GANJA SEBAGAI OBAT DALAM PERSPEKTIF HUKUM PIDANA ISLAM. &#13;
+Program Studi Hukum Pidana Islam Institut Agama Islam Syaichona Cholil Bangkalan &#13;
+Madura. &#13;
+Pembimbing; Ahmad. M.H.I &#13;
+Dengan adanya perkembangan dalam bidang kesehatan, maka beberapa &#13;
+narkotika digunakan untuk pengobatan salah satunya yaitu ganja. Ganja merupakan jenis &#13;
+narkotika yang mana tidak di gunakan untuk pengobatan dan penggunaanya hanya &#13;
+sebatas untuk pengembangan ilmu pengetahuan dan teknologi. Sebagai negara yang &#13;
+berdasarkan hukum pada mayoritas masyarakat indonesia adalah islam maka peneliti &#13;
+ingin mendetail terkait pendangan islam terkait legalisasi ganja sebagai medis. &#13;
+Penelitian ini menggunakan penelitian kepustakaan (Library Research) yang &#13;
+dimana menghimpun data dari berbagai literatur baik dari perpustakaan, buku, jurnal dan &#13;
+lain lain. Menggunakan pendekatan konseptual.Konsep yaang di gunakan dalam &#13;
+legalisasi ganja sebagai obat adalah jelas bahwa ganja memiliki manffat kesehatan dan &#13;
+terbukti dapat menyembuhkan penyakit dan sejarahpun dapat membuktikannya. &#13;
+Sedangkan dalam hukum islam mutlaq keharaman ganja. Haram juga berobat dengan &#13;
+barang yang haram dan najis tetapi islam memperbolehkan penggunaan ganja sebagai &#13;
+obat ketika memamng dalam keadaan dhorurat dan untuk kemaslahatan. Beberapa ulama &#13;
+juga bersepakat bahwa berobat dengan benda najis dan haram diperbolehkan apabila tidak &#13;
+ada benda suci yang menggantikannya namun apabila ada benda suci dan berfungsi sama &#13;
+seperti benda haram maka sebaiknya memilih obat yang jelas status kehalalannya. Dan &#13;
+terkait ganja medis ini memang memerlukan riset yang cukup lama dan mendalam. &#13;
+Kata kunci: Legalisasi, Ganja medis, Hukum islam.</abstract>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>82</pages>
+  <institution> Institut Agama Islam Syaichona Mohammad Cholil </institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abdurrahman Al-Jaziri, Fiqh Empat Madzhab (Terj: Saefuddin Zuhri dan Rasyid &#13;
+Satari), Jilid 6, Cet. 2, Jakarta: Pustaka Al-Kautsar, 2017. &#13;
+Abdurrahman Al-Jaziri, Hukum Jinayat Aceh: Sebuah Pengantar. &#13;
+Abdul Qadir Al-Audah, At-Tasyri‘ Al-Jina‘i Al-Islami, Libanon: Darul Kutub Al&#13;
+Ilmiyah, 2005. &#13;
+Abdul Wahab Khallaf, Ilmu Ushul Fiqih, Terj: Moh. Zuhri &amp; Ahmad Qarib, &#13;
+Semarang: Dina Utama, 2014. &#13;
+Abi Muhammad Azha, Risalah Hayawan Halal, Haram dan Khasiat, Kediri: &#13;
+Santri Creative Press &amp; Publishing. &#13;
+Achmad Wardie Muslich, Hukum Pidana Islam, Jakarta: Sinar Grafika, 2005. &#13;
+Ahmad Ali Ridho, Bekam Sinergi: Rahasia Sinergi Pengobatan Nabi, Medis &#13;
+Modern &amp; Tradisional Chinese, Solo: Aqwa Medika, 2012. &#13;
+Ahmad Wardi Muslich, Hukum Pidana Islam, Jakarta: Sinar Grafika, 2015. &#13;
+Ahmad Wardi Muslich, Pengantar dan Asas Hukum Pidana Islam, Jakarta: Sinar &#13;
+Grafika, 2004. &#13;
+Al-Auqaf, Mausu‘ah Fiqhiyyah, Juz 11, Kuwait: Wizarat, 1995. &#13;
+Alaihi, riwayat Bukhori no (5575) dan Muslim no (2003). &#13;
+Dr. Dainal Zainal Abidin, Quran Saintifik, PTS Millennia, 2009. &#13;
+Djazuli, Fiqh Jinayat Menanggulangi Kejahatan dalam Islam, Jakarta: PT Raja &#13;
+Grafindo Persada, 2000. &#13;
+Ensiklopedi Islam, Jakarta: PT Ichtiar Baru Van Hoeve, 1994. &#13;
+Ibrahim Unais, Al-Mu‘jam Al-Wasith, Juz II, Dar Ihya‘ At-Turats Al-‗Arabi, &#13;
+tanpa tahun. &#13;
+Ibnu Mundzir, Al-Ijma‘, Beirut: Darul al-Kutub al-Ilmiyah. &#13;
+Imam Al-Ghazali, Tanwirul Qulub, Damaskus: Dar Al-Kutub, 2000. &#13;
+Imam Al-Mawardi, Ahkam Al-Sultaniyyah, Terj: Khalifurrahman Fath dan &#13;
+Fathurrahman, Jakarta: Qisthi Press, 2014. &#13;
+Imam Al-Shan‘ani, Subulus Salam Al-Mushilah Ila Bulugh Al-Maram, Juz 7, &#13;
+Riyadh: Dar Ibn al-Jauzi, 1421. &#13;
+Islam NU, ―Beda Pendapat.‖ &#13;
+Julian, Alegori 420: Sejarah, Manfaat Hingga Eksistensi Ganja dalam Dunia Pop. &#13;
+Kementerian Agama Republik Indonesia, Al-Qur‘an dan Terjemah, Jakarta: Duta &#13;
+Surya, 2011. &#13;
+Kementerian Agama RI, QS. Al-Baqarah: 2:178-179. &#13;
+Kementerian Agama RI, QS. Al-Isra‘: 15. &#13;
+Kementerian Agama RI, QS. Al-Maidah: 5:45. &#13;
+Kementerian Agama RI, QS. An-Nisa‘: 4:34. &#13;
+Lexy Moleong, Metodologi Penelitian Kualitatif, Bandung: PT Remaja &#13;
+Rosdakarya, 2000, &#13;
+M. Nurul Irfan dan Musyarrofah, Fiqih Jinayah, Jakarta: Amazah, 2014. &#13;
+Muhammad Iqbal Syauqi, Hukum Ganja dalam Islam, diakses pada 16 Mei 2023. &#13;
+National Institute on Drug Abuse (NIDA). "Is Marijuana Addictive?" &#13;
+https://nida.nih.gov. &#13;
+National Institute on Drug Abuse (NIDA). Marijuana as Medicine: The Science &#13;
+Beyond the Controversy, https://www.nida.nih.gov. &#13;
+Peter Mahmud Marzuki, Penelitian Hukum, Jakarta: Kencana, 2011. &#13;
+Patri Handoyo, War On Drugs: Refleksi Transformative Penerapan Kebijakan &#13;
+Global Pemberantasan Narkoba di Indonesia, Bandung: Sva Tantra, 2014. &#13;
+Prenada Media Group, 2019. &#13;
+Râghib al-Asfahânî, Mu‘jam al-Mufradat Alfādz al-Qur‘ān, Damaskus: Dār al&#13;
+Qolam, 2009. &#13;
+Rakai Hudoyojati, Dampak Penggunaan Ganja Bagi Kesehatan, Jakarta: SMA &#13;
+Labschool, 2014. &#13;
+Rumah Fiqih, ―Beda Pendapat Ulama Tentang Kadar Khamar dan Minuman &#13;
+Memabukkan Lainnya,‖ diakses 10 September 2022. &#13;
+Ruslaan Renggong, Hukum Pidana Khusus, Jakarta: Kencana, 2017. &#13;
+Satya Joewana, Gangguan Mental dan Perilaku Akibat Penggunaan Zat &#13;
+Psikoaktif: Penyalahgunaan Napza/Narkoba, Jakarta: Gramedia, 2004. &#13;
+Soerjono Soekanto, Pengantar Penelitian Hukum, Jakarta: UI Press, 1986. &#13;
+Tim LGN, Hikayah Pohon Ganja: 12000 Tahun Menyuburkan Peradaban &#13;
+Manusia, Cet. 5, Jakarta: Karya Gemilang, 2016. &#13;
+United Nations Office on Drugs and Crime (UNODC), World Drug Report 2021, &#13;
+https://www.unodc.org. &#13;
+Wahbah Zuhaili, Ushul Al-Fiqh Al-Islami, Jakarta: Darul Fikri, 1998. &#13;
+Wazarat al-Auqaf, Mausu‘ah Fiqhiyyah, Juz 11, Kuwait: Wizarat, 1995. &#13;
+WHO, Cannabis and Cannabis Resin, https://www.who.int. &#13;
+Yoga Prasetya, ―Diskursus Legalisasi Ganja dalam Tayangan Rosi: Ganja Mitos &#13;
+dan Fakta,‖ Jurnal Ilmiah Multimedia dan Komunikasi 7, no. 1 (2022): 1&#13;
+18. &#13;
+Zakariya Anshary, Fath al-Wahab, Juz IV, Beirut: Darul Fikri. &#13;
+</referencetext>
+</eprint>

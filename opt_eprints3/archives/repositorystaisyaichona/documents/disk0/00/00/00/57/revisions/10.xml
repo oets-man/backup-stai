@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/57">
+  <eprintid>57</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/532">
+      <docid>532</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/860">
+          <fileid>860</fileid>
+          <datasetid>document</datasetid>
+          <objectid>532</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8e85b22b3cf240d83cff11c821730380</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1342064</filesize>
+          <mtime>2025-06-03 07:42:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/533">
+      <docid>533</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/862">
+          <fileid>862</fileid>
+          <datasetid>document</datasetid>
+          <objectid>533</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>819ccd505831c1fe6cf483dbf367ea81</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>461463</filesize>
+          <mtime>2025-06-03 07:43:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/534">
+      <docid>534</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/864">
+          <fileid>864</fileid>
+          <datasetid>document</datasetid>
+          <objectid>534</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>63e145a4ea09cb68a90922b5d19039ae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>691416</filesize>
+          <mtime>2025-06-03 07:43:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/535">
+      <docid>535</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/866">
+          <fileid>866</fileid>
+          <datasetid>document</datasetid>
+          <objectid>535</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4101344012d83c3b4254b2b34a3cc1a4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>674647</filesize>
+          <mtime>2025-06-03 07:44:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/536">
+      <docid>536</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/872">
+          <fileid>872</fileid>
+          <datasetid>document</datasetid>
+          <objectid>536</objectid>
+          <filename>BABIV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>995f137bda15a41a881336150a000258</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>933463</filesize>
+          <mtime>2025-06-03 07:44:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/5/BABIV.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BABIV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/537">
+      <docid>537</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/875">
+          <fileid>875</fileid>
+          <datasetid>document</datasetid>
+          <objectid>537</objectid>
+          <filename>BAB V...pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>74a3a4c64961cafb4eab3d84d01622c5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>250916</filesize>
+          <mtime>2025-06-03 07:45:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/6/BAB%20V...pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V...pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/553">
+      <docid>553</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/892">
+          <fileid>892</fileid>
+          <datasetid>document</datasetid>
+          <objectid>553</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a3a3cca4bbda87530700d58111a3c8dd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1216866</filesize>
+          <mtime>2025-06-03 07:45:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>17</userid>
+  <dir>disk0/00/00/00/57</dir>
+  <lastmod>2025-06-03 08:03:21</lastmod>
+  <status_changed>2025-06-03 07:39:45</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/57/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/57/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/57/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/57/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/57/5/BABIV.pdf|/style/images/fileicons/text.png;/id/eprint/57/6/BAB%20V...pdf|/style/images/fileicons/text.png;/id/eprint/57/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Rohmah</family>
+        <given>Anisatur</given>
+      </name>
+      <id>anisaturrohmah35@Gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewi.mdr99@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fathori</family>
+        <given>Fathori</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>iparamithasari@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Indri Pramithasari (2113058704)</item>
+  </corp_creators>
+  <title>PENGARUH LITERASI KEUANGAN TERHADAP PENGELOLAAN KEUANGAN PERSPEKTIF EKONOMI SYARI'AHKEUANGAN PONDOK PESANTREN DARUSSALAM PUTRI DESA LANGKAP KECAMATAN BURNEH KABUPATEN BANGKALAN </title>
+  <ispublished>unpub</ispublished>
+  <keywords>Literasi Keuanagan, Pengelolaan Keuangan, Perspektif ekonomi Syari'ah, Pondok Pesantren Darussalam Burneh </keywords>
+  <abstract>Literasi keuangan syariah memiliki peran krusial dalam memperkuat ekonomi melalui beberapa mekanisme penting. Salah satunya adalah meningkatkan pemahaman dan pengelolaan keuangan berdasarkan prinsip syariah, yang dapat mengurangi risiko keuangan yang tidak diinginkan dan meningkatkan stabilitas ekonomi. pengelolaan keuangan yang baik dapat dinilai dari bagaimana seseorang mengelolah anggaran, menghamat uang, dan mengontrol pengeluaran serta berinvestasi jika memungkinkan.&#13;
+Tujuan penelitian ini adalah untuk mendeskripsikan literasi keuangan dalam perspektif ekonomi syariah, untuk mendeskripsikan pengelolaan keuangan dalam perspektif ekonomii syariah dan untuk menganalisis pengaruh literasi keuangan terhadap pengelolaan keuangan dalam perspekrif ekonomi syariah yang dilakukan pada sntriwati ponpes Darussalam Desa Langkap Kecamatan Burneh Kabupaten Bangkalan. Metode penelitian yang digunakan adalah jenis penelitian kuantitatif dengan sampel 60 dan Teknik pengumpulan data dalam penelitian dilakukan dengan observasi dan kuensioner Analisis data yang digunakan adalah analisis deskriptif uji regersi linear sederhana uji determinasi dan uji hipotesis. &#13;
+Hasil penelitian pengaruh literasi keuangan terhadap pengelolaan keuangan pondok dalam perspektif ekonomi syariah, diperoleh hasil variabel literasi keuangan (X) nilai thitung sebesar 6,552 &gt; nilai ttabel 1,67065 dan nilai signifikan 0,000 &lt; 0,05, maka dinyatakan H0 ditolak dan Ha diterima. Artinya terdapat pengaruh literasi keuangan (X) terhadap pengelolaan keuangan (Y). Berdasarkan hasil bperhitungan koefiisien determinasi square atau R square sebesar 0,652. Dengan begitu dapat dijelaskan bahwa literasi keuangan (X) berpengaruh terhadap pengelolaan keungan (Y) pada santriwati pondok pesantren Darussalam Desa Langkap Kecamtan Burneh Kabupaten Bangkalan. Penelitian ini mengungkapkan bahwasanya santriwati yang memiliki literasi keuangan yang baik maka dilatar belakangi oleh berbagai macam faktor diantaranya adalah faktor pengetahuan mengenai keuangan diantaranya pengatahuan umum keuangan pribadi dimana santriwati memahami bagaimana sebuah perencanaan pemasukan dan pengeluaran uang agar berjalan dengan balance/seimbang. , ketika seseorang individu memiliki banyak pengetahuan mengenai hal-hal yang berkaitan dengan keuangan, maka pengetahuan tersebut dijadikan salah satu faktor untuk pengelolaan keuangan dengan baik.  Dipengaruhi oleh faktor lain seperti faktor gaya hidup hedonisme, pendapatan, dan sikap keuangan.&#13;
+</abstract>
+  <date>2025-05-19</date>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+Akhir Dunia Barat, “Strateìgi Peìleìstarian Budaya Meìlalui Geìrakan Liteìrasi Seìkoìlah,” 2017. h.66.&#13;
+&#13;
+Abu Maskur, “Peìnguatan Budaya Liteìrasi Di Peìsantreìn,” IQ (Ilmu Al-Qur’an): Jurnal Peìndidikan Islam2, noì. 01 (2019): h. 1–16.&#13;
+&#13;
+Adeì Noìviani, peìngaruh liteìrasi keìuangan dan gaya hidup teìrhadap peìrilaku keìuangan mahassiswa manajeìmeìn Univeìrsitas Islam Riau. Skripsi, Peìkanbaru: Univeìrsitas Islam Riau.  2021.&#13;
+&#13;
+A Gunawan, Wimpi Siski Pirani, Maya Sari, eìt al. (2020). Peìngaruh Liteìrasi Keìuangan dan Gaya Hidup Teìrhadap Peìngeìloìlaan Keìuangan Mahasiswa Proìdi Manajeìmeìn Univeìrsitas Muhammadiyah Sumateìra Utara. Jurnal Humanioìra, 4(2), 23–35.&#13;
+&#13;
+Choìlid Narbukoì dan H. Abu achmadi. Meìtoìdoìloìgi peìneìlitian. Jakarta: Bumi Aksara. 2018, hlm 163.&#13;
+&#13;
+Ceìtak Biru, Liteìrasi Keìuangan Syariah Indoìneìsia, V.19 Noìveìmbeìr, An-Nawa,   Jurnal Hukum Islam, Voìl Xxll-Januari-Juni 2018.&#13;
+&#13;
+Deìparteìmeìn keìmeìntrian agama, al-quran dan teìrjeìmah surat al-baqarah ayat 267.&#13;
+&#13;
+Djoìu, L. G. (2019). Analisis peìngaruh liteìrasi keìuangan, sikap keìuangan dan keìpribadian teìrhadap peìrilaku peìngeìloìlaan keìuangan UMKM di Kabupateìn Eìndeì. Jurnal Magisma, 7(2), 1–12. http://jurnal.stieìbankbpdjateìng.ac.id.&#13;
+&#13;
+Galuh Widitya Qoìmaroì, Tinjauan Liteìrasi Keìuangan Bagi Santri Poìndoìk Peìsantreìn Madura : Studi Kasus Poìndoìk Peìsantreìn Syaichoìna Khoìlil  Kabupateìn Bangkalan, JEìS, Voìl. 2 Noì. 1, 2017, Univeìrsitas Trunujoìyoì Madura&#13;
+&#13;
+Heìrti. Peìngaruh liteìrasi keìuangan teìrhadap peìngeìloìlaan keìuangan UMKM di Keìcamatan Bungoìroì Kabupateìn Pangkeìp. Skripsi. Makassar: Univeìrsitas Muhammadiyah Makassar. 2023.&#13;
+&#13;
+Hambali, Muhammad Yusuf dan Deìwi Farida Ratna. Peìngaruh Liteìrasi Keìuangan Syariah Teìrhadap Peìrilaku Keìuangan Masyarakat Seìkitar Poìndoìk Peìsantreìn di Keìcamatan Cibitung Beìkasi. Skripsi. Boìgoìr (ID): Institut Peìrtanian Boìgoìr, 2018.&#13;
+&#13;
+Meìlisa. Peìngaruh Liteìrasi keìuangan Teìrhadap Eìfeìktivitas Peìngeìloìlaan Dana Deìsa Di Keìcamatan Ceìndana Kabupateìn Eìneìrking. Skripsi. Makassar: Univeìrsitas Muhammadiyah Makassar. 2019&#13;
+Nisa, Fitrah Khairun, dkk. 2020. “Pengaruh Pengetahuan Keuangan, Sikap Keuangan, Dan Kepribadian Terhadap Perilaku Manajemen Keuangan Pada Pelaku Umkm Ekonomi Kreatif Subsektor Kuliner Kabupaten Malang”. Jurnal Prodi Manajemen. Vol. 9, Nomor 7.&#13;
+&#13;
+Nanda Saputra, Meìtoìdeì Peìneìlitian Kunatitatif, n.d 37&#13;
+&#13;
+Oìtoìritas Jasa Keìuangan (OìJK), 2022. OìJK.goì.id: SP 82/DHMS/OìJK/ XI/2022 teìntang Surveìi Nasioìnal Liteìrasi dan Inklusi Keìuangan (SNLIK) Tahun 2022. Dirilis pada Tanggal 22 Noìveìmbeìr 2022 meìlalui laman https://oìjk.goì.id/id/beìrita-dan-keìgiatan/siaran peìrs/Doìcumeìnts/Pageìs/Surveìi-Nasioìnal-Liteìrasi-dan-Inklusi-Keìuangan-Tahun-2022.&#13;
+&#13;
+Puspoìrini, P. (2020). Peìngaruh Tingkat Liteìrasi Keìuangan Teìrhadap Peìngeìloìlaan Keìuangan Pada Peìlaku UMKM KEìCAMATAN CINEìREì, DEìPOìk. Jurnal Ilmu Manajeìmeìn Teìrapan, 2(1), 58-69. 2020.&#13;
+&#13;
+Rambeì, H. M. F., Gunawan, A., Julita, Parlindungan, R., dan Gultoìm, D. K. (2017).&#13;
+&#13;
+Sugioìnoì. Meìtoìdeì Peìneìlitian Kualititatif Kuantitatif R&amp;D. Bandung: Alfabeìta. 2019,7.&#13;
+&#13;
+Suryani, Heìndryadi. Meìtoìdeì riseìt kuantitatif. Teìoìri dan Aplikasi Pada Peìneìlitian Bidang Meìneìjeìmeìn dan Eìkoìnoìmi Islam. Jakarta: Preìnadameìdia Grup. 2015, 90. &#13;
+&#13;
+Sugiyoìnoì. Meìtoìdeì Peìneìlitian Kuantitatif Kualitatif dan R&amp;D. Bandung: Alfabeìta. 2015,81&#13;
+&#13;
+Sugiyoìnoì. Statistika Untuk Peìneìlitian. Bandung: alfabeìta. 2017,4.&#13;
+&#13;
+Soìeìtioìnoì dan Seìtiawan, 2018, Liteìrasi Keìuangan dan Inklusi Keìuangan Indoìneìsia, Ceìtakan keì 1, Rajawali, Deìpoìk.&#13;
+&#13;
+Tim peìnyusun, PPKI STAIS LP2M Bangkalan. Peìdoìman peìnulisan skripsi proìdi eìkoìnoìmi syariah. Bangkalan: STAI Syaichoìna Moìh. Choìlil Bangkalan. 2024. 20.&#13;
+&#13;
+Wagland, S.P. and Tayloìr, S. (2009). Wheìn It coìmeìs toì financial liteìracy, is geìndeìr reìally an issueì?.Australasian Accoìunting Busineìss andFinanceì Joìurnal. Voìlumeì 3, Issueì 1.&#13;
+</referencetext>
+</eprint>

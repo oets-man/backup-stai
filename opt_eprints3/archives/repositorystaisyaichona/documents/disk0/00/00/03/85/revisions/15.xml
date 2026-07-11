@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/385">
+  <eprintid>385</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9586">
+      <docid>9586</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14187">
+          <fileid>14187</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9586</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>61f65ec1b53a8c6d078f64dd61dcc64c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>594073</filesize>
+          <mtime>2025-07-15 09:45:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9587">
+      <docid>9587</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14189">
+          <fileid>14189</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9587</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>24fd730b8b135e3ab5ed916336298251</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>277879</filesize>
+          <mtime>2025-07-15 09:45:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9588">
+      <docid>9588</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14191">
+          <fileid>14191</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9588</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bac1270aee24ea8a2140756a5973b8b3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>498156</filesize>
+          <mtime>2025-07-15 09:45:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9589">
+      <docid>9589</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14193">
+          <fileid>14193</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9589</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6ff99abcd766e710ad99dbe4e785bb5b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>239075</filesize>
+          <mtime>2025-07-15 09:46:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9590">
+      <docid>9590</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14195">
+          <fileid>14195</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9590</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2238e5472c5d0bb5632f10cc7fba2bb0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>276182</filesize>
+          <mtime>2025-07-15 09:46:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9591">
+      <docid>9591</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14197">
+          <fileid>14197</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9591</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2deffd4607a0781b31158674aef9bda2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>163147</filesize>
+          <mtime>2025-07-15 09:46:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9592">
+      <docid>9592</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14199">
+          <fileid>14199</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9592</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>634d097fc7204bd0b5c5421496980b90</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>267925</filesize>
+          <mtime>2025-07-15 09:46:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/385/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>385</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>136</userid>
+  <dir>disk0/00/00/03/85</dir>
+  <datestamp>2025-07-15 10:41:32</datestamp>
+  <lastmod>2025-07-15 10:41:32</lastmod>
+  <status_changed>2025-07-15 10:41:32</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/385/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/385/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/385/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/385/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/385/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/385/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/385/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Hideyetulloh</family>
+        <given>Hideyetulloh</given>
+      </name>
+      <id>mralikhan892@gmail.com</id>
+    </item>
+  </creators>
+  <title>PENERAPAN MENEJEMEN SUMBER DAYA INSANI DALAM MEMBENTUK BUDAYA KERJA ISLAMI STUDI &#13;
+PADA KAPONTREN SYAICHONA &#13;
+MOH CHOLIL BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+  </subjects>
+  <keywords>Manajemen Sumber Daya Insani, Budaya Kerja Islami, Kopontren, Ekonomi Syariah.</keywords>
+  <abstract>Penelitian ini bertujuan untuk mendeskripsikan dan menganalisis penerapan Manajemen Sumber Daya Insani (MSDI) dalam membentuk budaya kerja Islami di Kopontren Syaichona Moh. Cholil Bangkalan. MSDI dipandang tidak hanya sebagai strategi peningkatan efisiensi kerja, namun juga sebagai instrumen pembentukan nilai-nilai spiritual dalam lingkungan kerja berbasis pesantren. &#13;
+Penelitian mengunakan pendekatan kualitatif deskriptif dengan melakukan pengamatan yang didukung oleh data primer dan sekunder yang mana hal ini diperoleh dari hasil wawancara serta dokumen kinerja kopontren. Pengambilan data dilakukan dengan cara observasi, wawancara dan dokumentasi. Analisis data dilakukan dengan cara mereduksi, penyajian data dan triagulasi dari hasil wawancara dan observasi.&#13;
+Hasil dari penelitian ini menunjukan bahwa penerapan Manajemen Sumber Daya Insani (MSDI) berperan penting dalam membentuk budaya kerja Islami yang tidak hanya berorientasi pada produktivitas kerja, tetapi juga pada nilai-nilai spiritual, moral, dan sosial. MSDI diterapkan dengan pendekatan holistik yang melibatkan proses rekrutmen, pelatihan, penilaian kinerja, serta pemberdayaan karyawan berdasarkan prinsip-prinsip Islam seperti tauhid, amanah, ihsan, syura, dan keadilan. Serta rekrutmen tenaga kerja dilakukan tidak hanya berdasarkan kompetensi teknis, tetapi juga memperhatikan latar belakang keagamaan dan akhlak. Pelatihan diberikan untuk menanamkan nilai-nilai Islam dalam praktik kerja sehari-hari. Sistem penilaian kinerja tidak hanya mempertimbangkan capaian kerja, tetapi juga akhlak dan integritas pribadi. Keberhasilan kopontren syaicona moh. Cholil dalam menerapan nilai-nilai Islam tersebut menciptakan lingkungan kerja yang bernuansa ibadah, di mana setiap aktivitas dipandang sebagai bentuk pengabdian kepada Allah SWT. Hubungan kerja diwarnai semangat musyawarah, saling menghormati, dan kolektivitas. Etos kerja Islami berkembang dengan kuat, ditandai oleh kejujuran, disiplin, dan tanggung jawab. Kepemimpinan di kopontren juga menunjukkan sifat adil dan humanis, yang memperkuat rasa loyalitas dan komitmen para karyawan. Dengan demikia MSDI di Kopontren Syaichona Moh. Cholil Bangkalan berhasil menciptakan sistem kerja yang tidak hanya profesional dan produktif, tetapi juga mencerminkan nilai-nilai syariah dan kemanusiaan, menjadikannya sebagai model pengelolaan SDI berbasis Islam yang aplikatif dan berdaya saing.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>96</pages>
+  <institution>Institut Agama Islam Syaichona Moh. Cholil Bangkalan</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Alma Buchari &amp; Donni Juni Priansa, Manajemen Bisnis Syariah, Bandung: Alfabeta, 2014.&#13;
+&#13;
+Feriyanto, Andi &amp; Endang Shyta Triana, Pengantar Manajemen, Jakarta: PT Bumi Aksara, 2014.&#13;
+&#13;
+Ash Shiddiq Ajru Ahmad, Implementasi Nilai-Nilai Islam dalam Manajemen Sumber Daya Manusia di Baitul Mall Wa Tamwil Bina Ihsanul Fikri Yogyakarta, Skripsi, Jurusan Manajemen Dakwah, Universitas Islam Negeri Sunan Kalijogo Yogyakarta, 2010.&#13;
+&#13;
+Baidan Nashruddin &amp; Erwati Aziz, Etika Islam dalam Berbisnis, Yogyakarta: Pustaka Pelajar, 2014.&#13;
+&#13;
+Bangun, Wilson Manajemen Sumber Daya Manusia, Jakarta: Erlangga, 2012.&#13;
+&#13;
+Burhanuddin, Yusuf &amp; M. Nur Riyanto Al Arif, Manajemen Sumber Daya Manusia di Lembaga Keuangan Syariah, Jakarta: PT Raja Grafindo Persada, 2015.&#13;
+&#13;
+Chotimah Chusnul &amp; Muhammad Fathurrohman, Komplemen Manajemen Pendidikan Islam, Yogyakarta: Teras, 2014.&#13;
+&#13;
+Departemen Agama Republik Indonesia, Al-Quran dan Terjemahnya, Jakarta: PT. Hati Emas, 2014.&#13;
+&#13;
+Departemen Agama RI, Al-Qur’an dan Terjemah Special for Woman, Bandung : Sygma Axamedia Arkanleema : 2007.&#13;
+&#13;
+Depdikbud, Kamus Besar Bahasa Indonesia, Jakarta: Balai Pustaka, 1999.&#13;
+&#13;
+Fadhilah B Rahmatika, Penerapan MSDM Berbasis Nilai-Nilai Islami pada Bank BNI Syariah Semarang, Skripsi, Semarang: Fakultas Ekonomika dan Bisnis, Universitas Diponegoro, 2014.&#13;
+&#13;
+Gugup Kismono, Bisnis Pengantar, Yogyakarta: BPFE, 2012.&#13;
+&#13;
+Hafidhuddin Didin, Islam Aplikatif, Jakarta : Gema Insani, 2003.&#13;
+&#13;
+Hakim Lukman, Budaya Organisasi Islami Sebagai Upaya Meningkatkan Kinerja, Universitas Muhammadiyah Surakarta Iqtishadia, Vol. 9, No. 1, Maret 2016, &#13;
+&#13;
+Harianja Tua Efendi Marijot, Manajemen Sumber Daya Manusia, Jakarta: Grasindo, 2005, &#13;
+&#13;
+Santi Mei, Perkembangan Ekonomi Syariah Di Indonesia, Jurnal Eksyar Jurnal Ekonomi Syariah Vol. 07 No. 01, Juni 2019,&#13;
+&#13;
+Husaini Usman, Manajemen: Teori, Praktik, dan Riset Pendidikan, Jakarta: Bumi Aksara, 2011&#13;
+&#13;
+Ismail Solihin, Pengantar Manajemen, Jakarta: Erlangga, 2009,&#13;
+&#13;
+Jusmaliani, Pengelolaan Sumber Daya Insani, Jakarta: Bumi Aksara, 2011&#13;
+&#13;
+Mahfud Ali Mohammad. Implementasi Akad Bai’ Al-Istijrar Bagi Konsumen Kantin An-Nasheer Menurut Perspektif Ekonomi Islam Di Koperasi Pondok Pesantren Syaichona Moh. Cholil Bangkalan Skripsi Bangkaan : STAI Syaichona Moh. Choli.2020.&#13;
+&#13;
+Meilinda Hera dkk, Pengaruh Remunerasi dan Budaya Kerja Terhadap Kinerja Pegawai, Bussines Management And Entrepreneurship Journal Vol.01 Nomor 3,&#13;
+&#13;
+Nawawi. Metode Penelitian Fiqh Dan Ekonomi Syari’ah. Malang: Madani Media. 2019.&#13;
+&#13;
+Rifai Veithzal dan Ella Jauvani Sagala, Islamic Human Capital, Jakarta: Rajawali Pers, 2009.&#13;
+&#13;
+Rivai, Veithzal  &amp; Ella Jauvani Sagala, Manajemen Sumber Daya Manusia untuk Perusahaan, Jakarta: PT Raja Grafindo Persada, 2014, &#13;
+&#13;
+S.P Malayu. Hasibuan, Manajemen Ekonomi, Jakarta: PT Bumi Aksara, 2014. &#13;
+&#13;
+Marijot Tua Efendi Harianja, Manajemen Sumber Daya Manusia, Jakarta: Grasindo, 2005..&#13;
+&#13;
+Samsudin Sadili, Manajemen Sumber Daya Manusia, Bandung: Pustaka Setia, 2006. &#13;
+&#13;
+Sentot Wahjono,Imam Bisnis Modern, Yogyakarta: Graha Ilmu, 2010, &#13;
+&#13;
+Sinn Ibrahim Abu Ahmad, Manajemen Syariah: Sebuah Kajian Historis dan Temporer, Jakarta: Raja Grafindo Persada, 2008&#13;
+&#13;
+Sudarsono. Metode Penelitian. Jakarta: Rajawali Pers. 2017, &#13;
+&#13;
+Sudaryono, Pengantar Bisnis Teori dan Contoh Kasus, Yogyakarta: CV Andi Offset, 2015.&#13;
+&#13;
+Sugiyono. Metode Penelitian Pendidikan Pendekatan Kuantitatif, Kualitatif, Dan R &amp; D. Bandung: Alfabeta. 2012,&#13;
+&#13;
+SuIistyowati, Rancang Bangun Dan Nilai Dasar Universal Ekonomi Islam, ISTITHMAR Volume 1 Nomor 2 Juli 2017, &#13;
+&#13;
+Sutarno, Serba-Serbi Manajemen Bisnis, Yogyakarta: Graha Ilmu, 2012,&#13;
+&#13;
+Syukron Amin, Pengantar Manajemen Industri, Yogyakarta: Graha Ilmu, 2014.&#13;
+&#13;
+Tanzeh Ahmad. Metodologi Penelitian Praktis. Jogjakarta: Teras. 2011.&#13;
+&#13;
+Tasmara Toto, Membudayakan Etos Kerja Islami, Jakarta: Gema Insani, 2012.&#13;
+&#13;
+Usman Effendi, Asas Manajemen, Jakarta: Rajawali Pers, 2014, &#13;
+&#13;
+Tim Penyusun Pedoman Penulisan Karya Ilmiyah (PPKI) LK2M STAIS. Pedoman Penulisan Skripsi Program Studi Ekonomi Syariah. Bangkalan: STAIS BANGKALAN. 2024, &#13;
+&#13;
+Widodo Eko Supano, Manajemen Pengembangan Sumber Daya Manusia, Yogyakarta: Pustaka Pelajar, 2015, &#13;
+&#13;
+Yusanto, Muhammad Ismail &amp; Muhammad Karebet Widjajakusuma, Menggagas Bisnis Islami, Jakarta: Gema Insani Press, 2002, &#13;
+&#13;
+Yusuf Burhanuddin &amp; M. Nur Riyanto Al Arif, Manajemen Sumber Daya Manusia di Lembaga Keuangan Syariah, Jakarta : PT Raja Grafindo Persada, 2015.&#13;
+&#13;
+Ustadz syafi’i. ketua kapontren, Wawancara Langsung Pada Hari Selasa 8 Mei 2021 Pukul 12 : 30 WIB&#13;
+&#13;
+Ahamad fauzan, kariawan kopontren. Wawancara langsung pada tanggal 10 mei 2025 jam. 08 : 40 WIB.&#13;
+wafil ihsan. Salah satu konsumen kopontren. Wawancara langsung tanggal 10 mei 2025 jam 09 : 21 WIB.</referencetext>
+</eprint>

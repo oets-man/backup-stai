@@ -1,0 +1,2 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-06-07T13:45:30Z","lindawati","","114.5.220.130","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","24","752e11a5ca8a5857dd8bea23387d114b"

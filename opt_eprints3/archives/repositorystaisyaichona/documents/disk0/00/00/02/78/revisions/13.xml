@@ -1,0 +1,346 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/278">
+  <eprintid>278</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6387">
+      <docid>6387</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9224">
+          <fileid>9224</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6387</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b55b31f0fe4b03076adea4173b56a072</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>594149</filesize>
+          <mtime>2025-07-04 08:38:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6388">
+      <docid>6388</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9226">
+          <fileid>9226</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6388</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>44b127791109982dc80d988f6f57a4f3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>174423</filesize>
+          <mtime>2025-07-04 08:38:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6390">
+      <docid>6390</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9230">
+          <fileid>9230</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6390</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>71b065a8248112ca31fec2c47aa91047</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>292975</filesize>
+          <mtime>2025-07-04 08:39:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6391">
+      <docid>6391</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9232">
+          <fileid>9232</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6391</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c4a11cfca4c586a8b42478f8469f9113</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>111577</filesize>
+          <mtime>2025-07-04 08:39:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6392">
+      <docid>6392</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9234">
+          <fileid>9234</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6392</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>679ff1ec6b7e384a2030b64e2250c6c8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>164470</filesize>
+          <mtime>2025-07-04 08:39:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6393">
+      <docid>6393</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9236">
+          <fileid>9236</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6393</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cbcf9256797cc876d87edd7b89c97cc5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>130707</filesize>
+          <mtime>2025-07-04 08:39:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6394">
+      <docid>6394</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9238">
+          <fileid>9238</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6394</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c498001962df8fa6b50838bf40d586eb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>354841</filesize>
+          <mtime>2025-07-04 08:39:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/278/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>278</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>96</userid>
+  <dir>disk0/00/00/02/78</dir>
+  <lastmod>2025-07-04 08:49:08</lastmod>
+  <status_changed>2025-07-04 08:38:06</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/278/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/278/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/278/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/278/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/278/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/278/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/278/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Fharuq</family>
+        <given>Muhammad</given>
+      </name>
+      <id>assaurie69@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Hanifah</family>
+        <given>Hanifah</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Mutmainah</family>
+        <given>Mutmainah</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Buhari</family>
+        <given>A. Taufiq</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>A. Taufiq Buhari (2108108001)</item>
+  </corp_creators>
+  <title>“Peningkatan Produksi Tembakau dalam Menciptakan Kesejahteraan Masyarakat Perspektif Ekonomi Syari’ah di PR. PANDI MAS Sumenep”</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Tobacco, surrounding community, PR. PANDI MAS Sumenep</keywords>
+  <abstract>Abstract&#13;
+Tobacco is one of the leading commodities in Madura, possessing high economic value and serving as a primary source of livelihood for the local community. In this context, the increase in tobacco production not only boosts industrial output but also creates job opportunities for the surrounding population. This study employs a qualitative method with a descriptive approach. Data were collected through observations, in-depth interviews with the factory owner and employees, as well as documentation. The research findings show that the production process at PR. PANDI MAS Sumenep involves several stages, including the reception of raw materials, sorting, blending, grinding, rolling, and packaging  all of which are carried out by local workers. The increase in production capacity has opened employment opportunities across various sectors, both in tobacco farming and within the factory itself. The results also indicate that the production activities at PR. PANDI MAS Sumenep reflect several key principles such as justice, trustworthiness (amanah), social responsibility, and equitable economic distribution. These are manifested in the empowerment of the local community, the involvement of tobacco farmers, and the provision of fair wages. The increase in tobacco production at PR. PANDI MAS Sumenep not only contributes to economic growth but also promotes the welfare of the surrounding community in line with Islamic values.&#13;
+&#13;
+Abstrak&#13;
+Tembakau merupakan salah satu komoditas unggulan di Madura yang memiliki nilai ekonomi tinggi dan menjadi sumber mata pencaharian masyarakat. Dalam konteks ini, peningkatan produksi tembakau tidak hanya berdampak pada peningkatan output industri, tetapi juga pada terbukanya peluang kerja bagi masyarakat sekitar. Metode penelitian yang digunakan adalah kualitatif dengan pendekatan deskriptif. Data diperoleh melalui observasi, wawancara mendalam dengan pemilik pabrik dan karyawan, serta dokumentasi. Hasil penelitian menunjukkan bahwa proses produksi di PR. PANDI MAS Sumenep melibatkan tahapan mulai dari penerimaan bahan baku, penyortiran, pencampuran, penggilingan, pelintingan, hingga pengemasan, yang seluruhnya dilakukan oleh tenaga kerja lokal. Peningkatan kapasitas produksi turut membuka lapangan pekerjaan di berbagai lini, baik di sektor pertanian tembakau maupun di dalam pabrik. Hasil penelitian, Aktivitas produksi di PR. PANDI MAS Sumenep mencerminkan beberapa prinsip penting seperti keadilan, amanah, tanggung jawab sosial, serta distribusi ekonomi yang adil. Hal ini tercermin dalam pemberdayaan masyarakat lokal, keterlibatan petani tembakau, dan pemberian upah yang sesuai. Peningkatan produksi tembakau di PR. Pandi Mas Sumenep tidak hanya berdampak pada pertumbuhan ekonomi, tetapi juga berkontribusi pada kesejahteraan masyarakat sekitar sesuai dengan nilai-nilai Islam.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>98</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+Afifudin dan Saebani, Beni Ahmad. Metodologi Penelitian Kualitatif, (Jawa Barat: CV. Pustaka Setia, 2012)&#13;
+&#13;
+Ali, Misbahul. “Prinsip Dasar Produksi Dalam Ekonomi Islam” JURNAL LISAN AL-HAL Vol 7, No. 1, Juni 2013.&#13;
+&#13;
+Antonio, Muhammad Syafi'I. Bank Syari’ah: dari teori ke praktik. Gema Insani, 2001.&#13;
+&#13;
+Anwar, Syamsul. Epistemologi Hukum Islam dalam Al Mustasfa Min ‘ilm al Usul Karya Al Ghazali (450-505 H/1058-1111 M). Diss. Pasca Sarjana, 2001.&#13;
+&#13;
+Azizah, Nanik Nur. "Produksi Dalam Ekonomi Islam." Journal of Islamic Banking 1.2 (2020)&#13;
+&#13;
+Chapra, M. "Umer.(2010). Islamic Economics: What It Is and How It Developed." Islamic Economic Studies 12.3 (2008)&#13;
+&#13;
+Fadilah, Nur. "Teori Konsumsi, Produksi dan Distribusi dalam Pandangan Ekonomi Syari’ah." Salimiya: Jurnal Studi Ilmu Keagamaan Islam vol 1 no.4 (2020)&#13;
+&#13;
+Fahmi, Achmad Fauzi. Furqon, Muhammad Tanzil. Dan Yudistira, Novanto. “Klasifikasi Jenis Tanaman Tembakau di Indonesia menggunakan Naïve Bayes dengan Seleksi Fitur Information Gain” Jurnal Pengembangan Teknologi Informasi dan Ilmu Komputer Vol. 5, No. 2 (2021)&#13;
+&#13;
+Fajar, Achmarul. dan Maulidah, siti. “Fluktuasi Harga Dan Kesejahteraan Petani Tembakau Madura” (2021)&#13;
+&#13;
+Ghufron, Moh Idil. “Peningkatan Produksi Dalam Sistem Ekonomi Islam Sebagai Upaya Pemberdayaan Ekonomi Umat,” Dinar vol 2, no. 1 (2015).&#13;
+&#13;
+Habsy, Bakhrudin All. "Seni memehami penelitian kuliatatif dalam bimbingan dan konseling: studi literatur." Jurnal Konseling Andi Matappa 1.2 (2017)&#13;
+&#13;
+Hejazziey, Djawahir. "Pemberdayaan Koperasi, Usaha Mikro, Kecil dan Menengah (Umkm) Melalui Lembaga Keuangan Syari’ah (Lks) Untuk Mengentaskan Kemiskinan Dan Pengurangan Pengangguran." Al-Iqtishad: Jurnal Ilmu Ekonomi Syari’ah 1.1 (2009).&#13;
+&#13;
+Ilmia, Anisa, and Ahmad Hasan Ridwan. "Filsafat Produksi Perspektif Ekonomi Syari’ah dan Implementasinya Dalam Proses Produk Halal (PPH)." Journal of Scientech Research and Development 5.2 (2023)&#13;
+&#13;
+Islahi, Abdul Azim. History of Islamic economic thought: Contributions of Muslim scholars to economic thought and analysis. Edward Elgar Publishing, 2014.&#13;
+&#13;
+Ismail, Nurul Hakim. "Pemikiran dan Sumbangan Dr. Yusuf Al-Qaradawi dalam Bidang Hadith atau Al-Sunnah." 7th International Conference On Islamic Education 2020 (ICIEd 2020). 2020.&#13;
+&#13;
+Iswanto, Bambang. "Pengantar Ekonomi Islam." (Depok : Rajawali Pers 2022)&#13;
+&#13;
+Juweria, Nur Esmi. “Pemberdayaan Petani Dalam Meningkatkan Produktivitas Tembakau di Kecamatan Lilirilau Kabupaten Soppeng Provinsi Sulawesi Selatan” Skripsi. Program Studi Pembangunan Ekonomi dan Pemberdayaan Masyarakat 2022.&#13;
+&#13;
+Kahf, Monzer. "Islamic economics: what went wrong." Islamic Development Bank Roundtable on Islamic Economics: Current State of Knowledge and Development of the Discipline, Jeddah May 26 (2004)&#13;
+&#13;
+Kahf, Monzer. "The economic role of state in Islam." Lecture presented on Islamic Economics, Dakka, Bangladesh (1991)&#13;
+&#13;
+Karimullah Nashar, Saiful Hadi, “Perilaku Ekonomi Petani Tembakau Pasca Panen Di Pamekasan,” KARSA vol 21, no. 1 (2013)&#13;
+&#13;
+Lestari Damayanti, Eva.“Analisis.Produksi Tembakau Pada Gabungan Kelompok Tani Pade Angen Desa Ganti Kecamatan Praya Tengah Kabupaten Lombok Tengah” Skripsi. Jurusan Ekonomi Syari’ah Fakultas Ekonomi Dan Bisnis Islam Universitas Islam Negeri Mataram (Mataram : 2021)&#13;
+&#13;
+Luriadi, Sahwan, Dan Muhammad Irwan. "Implementasi Prinsip Ta’awun Pada Budaya Banjar Untuk Pemberdayaan Ekonomi Ummat (Studi Kasus Di Desa Santong Kecamatan Terara Kabupaten Lombok." Jurnal Oportunitas: Ekonomi Pembangunan 1.2 (2022).&#13;
+&#13;
+Magfirah, Muhammad Agnin. Prospek Usaha Kafe Bagi Mahasiswa Aktif Dan Baru Lulus Dalam Menciptakan Lapangan Pekerjaan Di Kota Banjarmasin. Skripsi, Jurusan Ekonomi Syari’ah Fakultas Ekonomi dan Bisnis Islam. 2023.&#13;
+&#13;
+Mahfuz. "Produksi dalam Islam." El-Arbah: Jurnal Ekonomi, Bisnis Dan Perbankan Syari’ah vol 4 no .01 (2020)&#13;
+&#13;
+Matthew B. Miles dan A. Michael Huberman. Analisis Data Kualitatif Jakarta: Ul-Press. 1992&#13;
+&#13;
+Midawana Nurwulan, produksi dalam islam pelajaran dari qs.an-nahl ayat 11 Vol I, No.4 (Desember, 2023): https://jurnalhamfara.ac.id/index.php/JAHE.&#13;
+&#13;
+Muhammad, Mannan, Abdul. Islamic Economics: Theory and Practice, (Lahore: Sh. Muhammad Ashraf, 1970)&#13;
+&#13;
+Mulyana, Deddy. Metodologi. Penelitian Kualitatif, (Bandung: PT Remaja Rosdakarya, 2010)&#13;
+&#13;
+Mushaf Al-Hafiz, Al-Qu’ran dan Terjemahan. Bandung, 2021.&#13;
+&#13;
+Mustaqim, Muhamad. "Prinsip Syari’ah Dalam Manajemen Sumber Daya Manusia (studi atas implementasi manajemen sumber daya manusia UMKM di Kudus)." Jurnal Penelitian 10.2 (2016).&#13;
+&#13;
+Nanik Nur Azizah, “produksi dalam ekonomi islam” Journal of Islamic Banking Vol 1 No. 2 Desember 2020.&#13;
+&#13;
+Nasution, Abdul Fattah. "Metode penelitian kualitatif," Harfa Creative(2023)&#13;
+&#13;
+Noeng, Muhadjir. Metodologi Penelitian Kualitatif, (Yogyakarta: Reka Sarasin, 2002)&#13;
+&#13;
+Nurmayetti, “Manajemen produktivitas: Fungsional Mediator Hubungan Industrial Pada Dinas Tenaga Kerja dan Transmigrasi Prov Sumbar,” Diakses dari https://sumbarprov.go.id/images/1448812784-(5)%20nurmayetti.pdf, pada tanggal 6 januari 2025 pukul 15.10 WIB.&#13;
+&#13;
+Pardanawati, Sri Laksmi. "Perilaku Produsen Islam." Jurnal Ilmiah Ekonomi Islam 1.01 (2015).&#13;
+&#13;
+Pertiwi, Tanza Dona, dan Sri Herianingrum. "Menggali Konsep Maqashid Syari’ah: Perspektif Pemikiran Tokoh Islam." Jurnal Ilmiah Ekonomi Islam 10.1 (2024)&#13;
+&#13;
+Risdianto. "Maslahah Mursalah al-Ghazali Sebagai Dasar Hukum Fatwa MUI No. 14 Tahun 2020 Tentang Penyelenggaraan Ibadah Dalam Situasi Terjadi Wabah Covid 19." Misykat al-Anwar Jurnal Kajian Islam dan Masyarakat 4.1 (2021)&#13;
+&#13;
+Sen, Amartya. "Development as freedom (1999)." The globalization and development reader: Perspectives on development and global change 525 (2014).&#13;
+&#13;
+Siddiqi, Mohammad N. "Islamic banking and finance in theory and practice: A survey of state of the art." Islamic economic studies 13.2 (2006).&#13;
+&#13;
+Sufa, Amanda Oktavia, J. Juliana, dan Rizqa Amelia. "Faktor-Faktor Produksi Dalam Perspektif Islam (Studi Kasus: Bakso &amp; Siomay Perjuangan)." Madani: Jurnal Ilmiah Multidisiplin Vol 1. No.6 (2023). https://jurnal.penerbitdaarulhuda.my.id/index.php/MAJIM/article/view/381&#13;
+&#13;
+Suharto, Edi. " Kesejahteraan Sosial dan Pembangunan Sosia." Jurnal Al-Bayan: Media Kajian Dan Pengembangan Ilmu Dakwah 20.1 (2014).&#13;
+&#13;
+Sulistiyono, “Studi Kualitatif Deskriptif Perilaku Konsumen Rilisan Fisik VYNIL di Yaogyakarta, (Skripsi, Fakultas Ekonomi Universitas Negeri Yogyakarta, Yogyakarta,2015)&#13;
+&#13;
+Susanto, Dedi, and M. Syahran Jailani. "Teknik Pemeriksaan Keabsahan Data Dalam Penelitian Ilmiah." QOSIM: Jurnal Pendidikan, Sosial &amp; Humaniora 1.1 (2023)&#13;
+&#13;
+Syaifuddin Azwar, Metode Penelitian. Yogyakarta : Pustaka pelajar. 2007&#13;
+&#13;
+Tim penyusun pedoman penulisan karya ilmiah (PPKI) skripsi STAI Saichona Moh Cholil. Pedoman Penulisan Skripsi Studi Ekonomi Syari’ah Tahun 2023-2034 (Bangkalan: STAIS Bangkalan. 2023)&#13;
+&#13;
+Turmudi, “Produksi dalam perspektif ekonomi islam” ISLAMADINA, Volume XVIII, No. 1, Maret (2017)&#13;
+&#13;
+Susanti, Windi. “Persaingan Usaha Tembakau Oleh Paguyuban Pelopor Petani dan Pedagang Tembakau se-Madura (P4TM) Perspektif Ekonomi Syari’ah” (2024).&#13;
+&#13;
+Zachary, Farrel Daffa’ Berjudul “Pemberdayaan Petani Tembakau Dalam Meningkatkan Kesejahteraan Ekonomi Masyarakat” (Studi Deskriptif Di Pabrik Tembakau Manggis Di Desa Talagasari, Kecamatan Kadungora, Kabupaten Garut) Skripsi, Program Studi Pengembangan.Masyarakat Islam Fakultas Fakultas Dakwah Dan Komunikasi.Universitas Islam Negeri Sunan Gunung Djati Bandung 2024.&#13;
+&#13;
+Zarkasyi, H.M. Pemberdayaan Ekonomi Umat Berbasis Masjid, (Jakarta: Kencana, 2020)&#13;
+&#13;
+Zein, Ahmad Wahyudi. "Falah Sebagai Tujuan Akhir dalam Ekonomi Islam: Prespektif Kesejahteraan Dunia dan Akhirat." JIS: Journal Islamic Studies 2.3 (2024)</referencetext>
+</eprint>

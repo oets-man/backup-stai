@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/301">
+  <eprintid>301</eprintid>
+  <rev_number>34</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7052">
+      <docid>7052</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10204">
+          <fileid>10204</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7052</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>66462cbceb92430c663dece0e5ee9a0e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>440628</filesize>
+          <mtime>2025-07-08 04:14:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/2/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>2</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7053">
+      <docid>7053</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10206">
+          <fileid>10206</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7053</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>13ec8a75eb38d51b898b928476f273cf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>321139</filesize>
+          <mtime>2025-07-08 04:15:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/3/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7054">
+      <docid>7054</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10210">
+          <fileid>10210</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7054</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0c20fe9e5ed845179329bdc77757f641</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>348924</filesize>
+          <mtime>2025-07-08 04:15:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>4</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7059">
+      <docid>7059</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10216">
+          <fileid>10216</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7059</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ba1303fa12bd889443594ebbb11668de</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>384656</filesize>
+          <mtime>2025-07-08 04:15:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>5</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7061">
+      <docid>7061</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10220">
+          <fileid>10220</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7061</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1c82bb67573692ad83e9a40c6c9470cf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1365248</filesize>
+          <mtime>2025-07-08 04:16:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>7</pos>
+      <placement>44</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7139">
+      <docid>7139</docid>
+      <rev_number>6</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10339">
+          <fileid>10339</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7139</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>689dcedc3a1cba8c47f42de45aa0aff4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1010560</filesize>
+          <mtime>2025-07-08 06:32:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/43/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>43</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7140">
+      <docid>7140</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10351">
+          <fileid>10351</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7140</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>353ea7f34f85961c73df4f6b5244b2df</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>230061</filesize>
+          <mtime>2025-07-08 06:33:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/301/44/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>301</eprintid>
+      <pos>44</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>100</userid>
+  <dir>disk0/00/00/03/01</dir>
+  <datestamp>2025-07-08 07:28:02</datestamp>
+  <lastmod>2025-07-08 07:28:02</lastmod>
+  <status_changed>2025-07-08 07:28:02</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/301/43/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/301/3/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/301/2/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/301/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/301/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/301/44/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/301/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Sari</family>
+        <given>Istiana</given>
+      </name>
+      <id>istianasari20@gmail.com</id>
+    </item>
+  </creators>
+  <title>ANALISIS EFISIENSI OPERASIONAL KASIR PADA USAHA KULINER SHUSI DAN RAMEN:PERSPEKTIF EKONOMI SYARIAH (STUDI DI SUTEKI GALAXY MALL SURABAYA)</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>H1</item>
+  </subjects>
+  <keywords>Efisiensi Operasional, Kasir, Ekonomi Syariah, Suteki Galaxy Mall.</keywords>
+  <abstract>Hasil penelitian menunjukkan bahwa Pengelolaan operasional kasir di Usaha Kuliner&#13;
+Suteki Galaxy Mall Surabaya telah menerapkan prinsip-prinsip ekonomi syariah. Hal ini&#13;
+tercermin dari pelaksanaan nilai kejujuran, amanah, keadilan, serta upaya menghindari praktik&#13;
+riba dan gharar dalam setiap proses transaksi. Selain itu, komitmen terhadap kehalalan produk&#13;
+juga dijalankan secara konsisten. Penggunaan sistem pencatatan digital yang transparan, prosedur&#13;
+kerja pyang tertib, serta pemberian pelayanan yang adil kepada seluruh pelanggan menunjukkan&#13;
+bahwa nilai-nilai syariah tidak hanya dipahami secara teoritis, tetapi juga telah diterapkan dalam&#13;
+praktik kerja sehari-hari. Efisiensi operasional kasir memiliki peran yang sangat strategis dalam&#13;
+menunjang keberhasilan usaha kuliner Shusi dan Ramen di Suteki Galaxy Mall Surabaya.&#13;
+Efisiensi ini tidak hanya berkaitan dengan kecepatan dalam menyelesaikan transaksi, tetapi juga&#13;
+mencakup ketelitian, keteraturan kerja, pengelolaan waktu yang baik, serta kemampuan&#13;
+memberikan pelayanan yang ramah dan profesional. Penerapan sistem kasir digital (POS),&#13;
+pelatihan berkelanjutan, serta manajemen kerja yang terstruktur menjadi faktor penting dalam&#13;
+mendukung efisiensi tersebut. Hasilnya, tidak hanya produktivitas usaha meningkat melalui&#13;
+perputaran transaksi yang lebih cepat, tetapi juga kepuasan pelanggan terjaga karena pelayanan&#13;
+yang responsif dan tertib. Efisiensi operasional kasir juga memudahkan koordinasi lintas bagian,&#13;
+sehingga keseluruhan proses pelayanan berjalan lebih optimal.</abstract>
+  <date>2025-06-12</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>70</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Albi Anggito, meltodel pelnel itian kulitatif( jawa barat: CV jeljak, 2018 ),8-9&#13;
+Alice Gomstyn, Alexandra Jonker “Pengertian efisiensi operasional (26 Maret&#13;
+2023); https://www.ibm.com.&#13;
+Anugrah Ayu Selndani, “pelngelrtian wawancara” di aksels dari https://liputan&#13;
+6.com/hot/relad/5307945/pelngelrtian-wawncara pada tanggal 21 januari&#13;
+2024 pukul 22:06&#13;
+Aoki, S, “ Ramen Global Journey” (Tokyo, Kodansha International, 2004), 56.&#13;
+Aziz, A,“Ekonomi Syariah: Konsep dan Praktik dalam Pengelolaan Sumber&#13;
+Daya‟‟ (Jakarta, Pustaka Syariah, 2015) 102&#13;
+Bachtiar, melndelsain pelnellitian hukum ( yogyakarta: CV budi utama, 2021 ),&#13;
+118.&#13;
+hmad Muhammad al-assal dan fathi ahmad abdul hakim, 1999, Sistem, prinsip&#13;
+dan tujuan ekonomi Syariah (terj), CV Pustaka Setia, Bandung, h. 32&#13;
+Iskandar Putong, Pengantar Ekonomi Mikro dan Makro (Jakarta: Ghalia&#13;
+Indonesia, 2003), hlm. 111-112.&#13;
+Ibid.&#13;
+Kagawa, M, “The History of Sushi: A Culinary Perspective” (Tokyo, University&#13;
+Press, 2010) 218.&#13;
+Kumar, R. (2017). Research Methodology: A Step-by-Step Guide for Beginners.&#13;
+SAGE Publications&#13;
+M. Umer Chapra, “Towards a Just Monetary System” (The Islamic Foundation,&#13;
+1985), hal.45-67.&#13;
+M. Umer Chapra,” The Islamic Vision of Development in the Light of Maqasid alShari'ah”(International Institute of Islamic Thought, 2008), 195.&#13;
+Mustafa Edwin Nasution, Dkk. 2006, Pengenalan Eksklusif ekonomi Syariah,&#13;
+kencana perdana media group, Jakarta, h. 17&#13;
+Nurfitriyaningsih “ANALISIS MANAJEMEN KAS TERHADAP TINGKAT&#13;
+PROFITABILITAS DAN LIKUIDITAS PADA PT. BANK NEGARA&#13;
+xv&#13;
+INDONESIA (Persero) Tbk, KANTOR WILAYAH MAKASSAR”&#13;
+(skirpsi,Universitas Muhammadiyah Makassar, Makassar, 2018)&#13;
+Qotrun A di aksels dari https://www.grameldia.com/litelrasi/pelnellitian-kualitatif/&#13;
+pada tanggal 21 januari 2024 pukul 18:37 WIB.&#13;
+Risandewi, Tri. “Analisis efisiensi produksi kopi robusta di kabupaten&#13;
+temanggung.” Jurnal Litbang Profinsi Jawa Tengah 11.1 (2013): 87-102,&#13;
+https://doi.org/10.53363/buss.v2i3.80&#13;
+Rizky Mandasari, Apa itu efisiensi pengertian manfaat dan cara meningkatkannya,&#13;
+di akses dari https://www.liputan6.com/feeds/read/5898277/apa-ituefisien-pengertian-manfaat-dan-cara-meningkatkannya , pada tanggal 27&#13;
+februari 2025 pukul 21.49 WIB&#13;
+Shofiana Syam, „‟ Pengaruh Efektifitas Dan Efisiensi Kerja Terhadap Kinerja&#13;
+Pegawai Pada Kantor Kecamatan Banggae Timur‟‟ 132, no.4 (2 Juli 2020).&#13;
+Suci1, Ramia Saputri2, Sulkaidah Kanang3, Nurhayati4 „‟ Supervisi Pendidikan&#13;
+Untuk Meningkatkan Kualitas Guru Secara Efektivitas Dan Efisiensi&#13;
+„‟261, no.9 (02, Juni, 2014).&#13;
+Sugiyono, meltodel pelnellitian kuantitatif, kualitatif, dan kombinasi ( mixeld&#13;
+mithods ),(bandung,alfabeltaa,2013), 369&#13;
+Sugiyono. Meltodellogi Pelnellitian Kuantitatif, Kualitatif dan R&amp;D. Bandung:&#13;
+Alfabelta. 2016, hlm 225.&#13;
+Tri Agusnia Wati, Hanesya Putri Anjani, Latifah Rukmiati I.J, Lilyana Fransiska&#13;
+Sinaga, Nashrum Minallah, Lia Nirawati, Acep Samsudin “Manajemen&#13;
+keuangan dalam perusahaan” Universitas Pembangunan Nasional&#13;
+“Veteran” Jawa Timur 5 no.1 (2022) 21042010187@student.upnjatim.ac.id&#13;
+Tommy Haryu Wicaksono, Manager Suteki Galaxy Mall Surabaya, wawancara&#13;
+langsung (07-mei-2025)</referencetext>
+</eprint>

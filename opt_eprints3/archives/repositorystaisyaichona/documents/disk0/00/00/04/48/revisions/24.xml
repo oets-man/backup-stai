@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/448">
+  <eprintid>448</eprintid>
+  <rev_number>24</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10683">
+      <docid>10683</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15847">
+          <fileid>15847</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10683</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3c39a56b32fd4c103c9fa208eac9c32b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>469196</filesize>
+          <mtime>2026-06-15 12:48:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10684">
+      <docid>10684</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15849">
+          <fileid>15849</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10684</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e0da7be43a68dd6e2f7282b3bbba6a53</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>607894</filesize>
+          <mtime>2026-06-15 12:48:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>3</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10685">
+      <docid>10685</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15851">
+          <fileid>15851</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10685</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9907f2546c670eba081d02b9089ae127</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>362065</filesize>
+          <mtime>2026-06-15 12:48:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>4</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10687">
+      <docid>10687</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15855">
+          <fileid>15855</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10687</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a313a93d560985302e5c19adad24c610</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>219258</filesize>
+          <mtime>2026-06-15 12:49:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10688">
+      <docid>10688</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15857">
+          <fileid>15857</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10688</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>004669370aa3086ec411322728fadf1c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455250</filesize>
+          <mtime>2026-06-15 12:49:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>7</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10695">
+      <docid>10695</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15886">
+          <fileid>15886</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10695</objectid>
+          <filename>PENDAHULUAN 1 NEW.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7fa83499c92d19d4ecf46be242667199</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1071108</filesize>
+          <mtime>2026-07-02 07:30:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/448/8/PENDAHULUAN%201%20NEW.pdf</url>
+        </file>
+      </files>
+      <eprintid>448</eprintid>
+      <pos>8</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN 1 NEW.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>162</userid>
+  <dir>disk0/00/00/04/48</dir>
+  <lastmod>2026-07-02 07:31:36</lastmod>
+  <status_changed>2026-07-01 23:31:26</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/448/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/448/8/PENDAHULUAN%201%20NEW.pdf|/style/images/fileicons/text.png;/id/eprint/448/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/448/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/448/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/448/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Indra Parawansyah</family>
+        <given>Hofifah</given>
+      </name>
+      <id>hofifahindra04@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Muzawwir</family>
+        <given>Ahmad</given>
+      </name>
+      <id>ahmadmuzawwir85@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mufti</given>
+      </name>
+      <id>muftishohib9@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Achmad</family>
+        <given>Achmad</given>
+      </name>
+      <id>rosulahmad9@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Achmad (2126108302)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PERTANGGUNGJAWABAN TERHADAP PELAKU PENIPUAN PLATFORM TRADING ONLINE (BINARY OPTION) DALAM PERSPEKTIF UNDANG-UNDANG INFORMASI DAN TRANSAKSI ELEKTRONIK NO. 1 TAHUN 2024 DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Binary Option, Criminal Fraud, UU ITE, Islamic Criminal Law, Ta'zir, Tadlis, Gharar, Maisir.</keywords>
+  <abstract>Penelitian ini bertujuan untuk mengkaji secara mendalam tindak pidana &#13;
+penipuan dalam perspektif hukum positif Indonesia dan hukum pidana Islam, &#13;
+khususnya yang berkaitan dengan praktik investasi ilegal seperti binary option. &#13;
+Permasalahan dalam penelitian ini meliputi bagaimana pengaturan hukum terhadap &#13;
+tindak pidana penipuan dalam Kitab Undang-Undang Hukum Pidana (KUHP) serta &#13;
+bagaimana pandangan hukum pidana Islam terhadap praktik binary option yang &#13;
+berkembang di masyarakat. Metode penelitian yang digunakan adalah penelitian &#13;
+hukum normatif dengan pendekatan perundang-undangan dan pendekatan konseptual. &#13;
+Bahan hukum yang digunakan terdiri dari bahan hukum primer, sekunder, dan tersier &#13;
+yang dianalisis secara kualitatif. Hasil penelitian menunjukkan bahwa praktik binary &#13;
+option dalam banyak kasus mengandung unsur penipuan sebagaimana diatur dalam &#13;
+Pasal 378 KUHP serta berkaitan dengan ketentuan dalam Undang-Undang Informasi &#13;
+dan Transaksi Elektronik karena dilakukan melalui media elektronik dan platform &#13;
+digital. Praktik tersebut mengandung unsur tipu muslihat, rangkaian kebohongan, serta &#13;
+adanya maksud untuk menguntungkan diri sendiri secara melawan hukum. Selain itu, &#13;
+dalam perspektif hukum pidana Islam, praktik binary option cenderung mengandung &#13;
+unsur gharar (ketidakjelasan), maysir (perjudian), dan tadlis (penipuan), sehingga &#13;
+termasuk dalam perbuatan yang dilarang dan dapat dikenakan sanksi ta’zir. &#13;
+Kesimpulannya, baik hukum positif dan Undang-Undang Informasi dan Transaksi &#13;
+Elektronik maupun hukum pidana Islam memiliki kesamaan dalam melarang praktik &#13;
+penipuan, termasuk dalam bentuk modern seperti binary option. Oleh karena itu, &#13;
+diperlukan penegakan hukum yang tegas serta peningkatan literasi masyarakat agar &#13;
+tidak mudah terjerumus dalam praktik investasi ilegal.</abstract>
+  <date>2026-05-11</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>96</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Ahmad Wardi, M. (2015). Tindak Pidana Penipuan dalam Perspektif Hukum Islam .Jakarta: Sinar Grafika.&#13;
+Albrecht, W. S., Albrecht, C. O., Albrecht, C. C., &amp; Zimbelman, M. F. (2006). Fraud examination. Thomson South-Western New York, NY.&#13;
+Arief, barda nawawi. (2010). Bunga rampai kebijakan hukum pidana.Jakarta: kencana, 98.&#13;
+Arief, barda nawawi. (2020). Tindak pidana teknologi informasi (cyber crime). Jakarta: rajagrafindo persada, 1–2.&#13;
+Budhijanto. (2017). Cyber Law: Keamanan Informasi dan Kejahatan Siber. Bandung: Refika Aditama, 12.&#13;
+Castells, M. (2011). The rise of the network society. John wiley &amp; sons.&#13;
+Chazawi, A. (2021). Kejahatan Terhadap Harta Benda. Jakarta: Rajawali Pers.&#13;
+Fahmi, Irham. (2012). Pengantar Pasar Modal. Bandung: Alfabeta.&#13;
+Halim, A. (2005). Analisis Investasi. Jakarta: Salemba Empat.&#13;
+Makarim, E. (2006). Pengantar hukum telematika: Suatu kompilasi kajian.&#13;
+Mertokusumo, S. (2007). Penemuan hukum sebuah pengantar.&#13;
+Moeljatno, S. H. (2002). Asas-asas Hukum Pidana. Rineka Cipta, Jakarta.&#13;
+Moeljatno, S. H. (2008). Asas-asas Hukum Pidana. Rineka Cipta, Jakarta.&#13;
+Munir F, ( 2005). Pengantar Hukum Bisnis, hlm. 78. Bandung: Citra Aditya Bakti,&#13;
+Muslich, H. A. W. (2025). Hukum Pidana Islam. Sinar Grafika.&#13;
+Nasution, A. (1999). Hukum perlindungan konsumen: Suatu pengantar.&#13;
+Raharjo, A. (2002). Cybercrime: Pemahaman dan upaya pencegahan kejahatan berteknologi. Citra Aditya Bakti.&#13;
+Soesilo, R. (1974). Kitab undang-undang hukum pidana (KUHP): Serta komentar-komentarnya lengkap pasal demi pasal: Untuk para pejabat kepolisian negara, kejaksaan/pengadilan negeri, pamong praja, dsb.&#13;
+Shidarta, (2006). Hukum Perlindungan Konsumen Indonesia, hlm. 45. Jakarta: Grasindo.&#13;
+Tandelilin, E. (2010). Portofolio dan Investasi. Yogyakarta: Kanisius.&#13;
+Widodo. (2013). Hukum pidana di bidang teknologi.&#13;
+Undang-Undang Nomor 1 Tahun 2024 tentang Informasi dan Transaksi Elektronik.&#13;
+Kitab Undang-Undang Hukum Pidana [KUHP]. (1946). Pasal 378.&#13;
+Kitab Undang-Undang Hukum Acara Pidana [KUHAP]. (2018). H. 684&#13;
+BAPPEBTI. (2021a). Kajian perdagangan berjangka dan binary option. Jakarta: BAPPEBTI.&#13;
+BAPPEBTI. (2021b). Robot trading dan legalitasnya.&#13;
+Dede Kania. (2014). Pidana Penjara dalam Pembaharuan Hukum Pidana Indonesia. Yustisia Jurnal Hukum 3.2, pp. 19-28.&#13;
+Dudung M. (2017). Hukum Pidana: Unsur dan Penerapan Pasal 378 KUHP dikaitkan dengan jual beli tanah. Jurnal Ilmiah justisi, 5.2, 206-223.&#13;
+Hidayat, R. (2019). Strategi Pemasaran Digital dan Manipulasi Informasi oleh Influencer.&#13;
+Kementerian Komunikasi dan Informatika Republik Indonesia. (2022). Siaran Pers: Waspada Platform Binary Option Ilegal. Jakarta: Kominfo.&#13;
+Lamintang, P.A.F. (2013). Dasar-Dasar Hukum Pidana Indonesia. Bandung: Citra Aditya Bakti.&#13;
+MUHAMMAD TAUFAN. (2023). TINDAK PIDANA PENIPUAN DENGAN MODUS ORDER FIKTIF PADA TRANSPORTASI ONLINE GOJEK. Studi penelitian di Poltabes Medan. Fakultas Hukum, Universitas Islam Sumatra Utara.&#13;
+Muhammad N. (2024). UPAYA KEPOLISIAN DALAM PENEGAKAN HUKUM TERHADAP PELAKU PENIPUAN TRADING ONLINE. Studi adus di Polsek Genuk Semarang. Universitas Islam Sultan Agung Semarang.&#13;
+Padian Adi. (2019). Syarat Objektifitas dan Subjektifitas PONLINE GOJE. Studi ke Penelitian  Jurnal Ilmu Hukum no 4.2 h. 79&#13;
+Pratama, R. (2021). Analisis Spekulatif Binary Option dalam Perspektif Investasi.&#13;
+Rahmi, A. (2023). Perbandingan Tindak Pidana Penipuan dan Penggelapan dalam KUHP.&#13;
+RAMADHANA. (2019), Widodo; CJEW, Andrew, IRWANDA, Irwanda Pertanggungjawaban Pidana Terhada p Pelaku Penyebaran Promosi Investasi Menyesatkan Pada Platform Binary Option dalam Perspektif UU ITE No. 2016. H. 684&#13;
+Zainuddin A. Hukum Pidana Islam. Jakarta: Sinar Grafika. h. 71&#13;
+Aisyah, N. (2022, Maret 13). Mengenal binomo yang menyeret Indra kenz dan ciri-ciri investasi illegal. https://www.detik.com/edu/detikpedia/d-5980836/mengenal-binomo-yang-menyeret-indra-kenz-dan-ciri-ciri-investasi-ilegal&#13;
+Atmoko, C. (2022, Februari 15). OJK imbau masyarakat hati-hati seiring maraknya penipuan binary option. ANTARA. https://m.antaranews.com/berita/2704929/ojk-imbau-masyarakat-hati-hati-seiring-maraknya-penipuan-binary-optionde &#13;
+Belinda (The Jakarta Post), Y. (2022, Maret 26). Mantan afiliasi binomo berbicara tenttang godaan dan kesulitan penipuan investasi. https://www.thejakartapost.com/paper/2022/03/25/former-binomo-affiliates-talk-temptations-tribulations-of-investment-scams.html&#13;
+CNN Indonesia. (2022). Bahaya Investasi Lewat aTrading Binary Option. https://www.cnnindonesia.com/ekonomi/20220211191244-82-758219/bahaya-investasi-lewat-trading-binary-option&#13;
+Financial Conduct Authority (FCA), “Binary Options Scams,” diakses https://www.fca.org.uk/consumers/binary-options-scams?utm_source=chatgpt.com&#13;
+Investing.com. (2022). Kena Tipu, Korban Teriak-teriak di Telegram, Ancam Bunuh Afiliator. https://m.id.investing.com/news/general/kena-tipu-korban-binary-option-teriakteriak-di-telegram-ancam-bunuh-afiliator-2153543?ampMode=1&#13;
+KOMPAS.COM. (2022). Pernah Masuk Grup Telegram Afiliator Binary Option, Denny Cagur: Mereka Menjual Mimpi. http://www.kompas.com/hype/read/2022/03/30/140816566/pernah-masuk-grup-telegram-afiliator-binary-option-denny-cagur-mereka&#13;
+Primadana. B., SIN PO.id (2022). Korban binary option laporkan influencer ke polisi. https://sinpo.id/detail/26564/korban-penipuan-binary-option-lapor-ke-polisi-sejumlah-influencer-terseret&#13;
+KumparanBISNIS. (2022, Februari 4). Mengenal binary option, judi online yang rugi hingga miliaran rupiah. https://m.kumparan.com/kumparanbisnis/mengenal-binary-option-judi-online-yang-bikin-rugi-hingga-miliaran-rupiah-1xRDZvhvWWe&#13;
+Malik, A. (2022, Februari 14). Waspada! Jangan Sampai Jadi Korban Binary Option, Pelajari dulu Hal ini. http://bareksa.com/&#13;
+OJK. (2022, Februari 15). Pernyataan juru bicara OJK Sekar putih djarot. https://money.kompas.com/read/2022/02/15/171400926/ojk-minta-masyarakat-waspada-seiring-maraknya-penipuan-binary-option moneykompas.com&#13;
+Otoritas jasa keuangan (OJK). (2021). Siaran pers awal tahun satgas waspada investasi minta masyarakat waspadai fintech dan investasi illegal. https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Siaran-Pers-Awal-Tahun-Satgas-Waspada-Investasi-Minta-Masyarakat-Waspadai-Fintech-dan-Investasi-Ilegal.aspx .Jakarta: OJK.&#13;
+Rizki, M. J. (2022, April 5). Binary Option, Robot Trading dan Nasib Konsumen. Hukumonline.com.https://www.hukumonline.com/berita/a/binary-option--robot-trading-dan-nasib-konsumen-lt624be93483d36&#13;
+Securities and Exchange Commission (SEC), “SEC Charges Binary Options Trading Platform and Two Top Executives with Fraud,” 2021, diakses dari https://www.sec.gov/newsroom/press-releases/2021-66?utm_source=chatgpt.com&#13;
+Qadir, A. A. (1992). At-Tasyri’al-Jina’i Al-Islami. Muqaranan bil qoununil wad’iy, Translator of Tsalisah Team, Encyclopedia of Islamic Criminal Law, 3.&#13;
+Wahbah, A. (2011). Fiqih Islam wa Adillatuhu.&#13;
+Departemen Agama RI. (2015). Al-Qur’an dan Terjemahnya.Jakarta: Bumi Rest.&#13;
+Ibnu Katsir. (2004). Tafsir Al-Qur’an Al-Azhim. Beirut: Dar al-Kutub al-Ilmiyyah.&#13;
+Al-Syatibi, A. I. (2003). Al-Muwafaqat fi Ushul al-Syari’ah. Beirut: Dar al-Kutub al-Ilmiyyah.&#13;
+Al-Zuhaili, W. (2011). Fiqh al-Islam wa Adillatuhu. Damaskus: Dar al-Fikr.&#13;
+Audah, A. Q. (2010). At-Tasyri’ al-Jina’i al-Islami Muqaranan bil Qanun al-Wad’i. Beirut: Mu’assasah al-Risalah.&#13;
+Auda, J. (2008). Maqasid al-Shariah as Philosophy of Islamic Law: A Systems Approach. London: IIIT.&#13;
+Abu Zahrah, M. (1994). Al-Jarimah wa al-‘Uqubah fi al-Fiqh al-Islami. Kairo: Dar al-Fikr al-Arabi.&#13;
+An-Nawawi, Y. (2010). Shahih Muslim bi Syarh al-Nawawi. Beirut: Dar Ihya’ al-Turats al-Arabi.&#13;
+As-Sarakhsi, M. (1993). Al-Mabsuth. Beirut: Dar al-Ma’rifah.&#13;
+Al-Maraghi, A. M. (1993). Tafsir al-Maraghi. Beirut: Dar Ihya’ al-Turats al-Arabi.&#13;
+Al-Qurthubi, M. (2006). Al-Jami’ li Ahkam al-Qur’an. Beirut: Mu’assasah al-Risalah.&#13;
+Ibnu Taimiyah, A. (2005). Majmu’ al-Fatawa. Madinah: Majma’ al-Malik Fahd.&#13;
+Ibnu Majah, M. (2007). Sunan Ibnu Majah. Beirut: Dar al-Fikr.&#13;
+Khallaf, A. W. (2024). Ilmu Ushul Fiqh. Jakarta: Pustaka Amani.&#13;
+Zainuddin Ali. (2013). Hukum Pidana Islam. Jakarta: Sinar Grafika.</referencetext>
+</eprint>

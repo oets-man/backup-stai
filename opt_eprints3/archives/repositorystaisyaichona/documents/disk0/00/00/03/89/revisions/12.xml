@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/389">
+  <eprintid>389</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9649">
+      <docid>9649</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14291">
+          <fileid>14291</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9649</objectid>
+          <filename>Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8ff8dbe0b3ab9a89cd575f8ebf993119</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>939162</filesize>
+          <mtime>2025-07-15 11:03:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/1/Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9650">
+      <docid>9650</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14293">
+          <fileid>14293</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9650</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3e55fcfdaad72923731dde1c5fd9a0bb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455305</filesize>
+          <mtime>2025-07-15 11:03:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9651">
+      <docid>9651</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14295">
+          <fileid>14295</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9651</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8fe3ddcf292a72dcf7889dbdc6aefbf5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>521219</filesize>
+          <mtime>2025-07-15 11:03:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9652">
+      <docid>9652</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14297">
+          <fileid>14297</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9652</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>65079748a27c38d78d508bfe88fede96</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>349400</filesize>
+          <mtime>2025-07-15 11:03:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9653">
+      <docid>9653</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14299">
+          <fileid>14299</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9653</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d6b7c3692cb05700add7c5ae674922c4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>798711</filesize>
+          <mtime>2025-07-15 11:03:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9654">
+      <docid>9654</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14301">
+          <fileid>14301</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9654</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8b89df60bcb925204e57c57b9ecdcea</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>320969</filesize>
+          <mtime>2025-07-15 11:03:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9655">
+      <docid>9655</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14303">
+          <fileid>14303</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9655</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a6c619b33c2838e495e4b6d1ce3c6923</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>449787</filesize>
+          <mtime>2025-07-15 11:03:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/389/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>389</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>128</userid>
+  <dir>disk0/00/00/03/89</dir>
+  <lastmod>2025-07-15 12:03:37</lastmod>
+  <status_changed>2025-07-15 11:02:33</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/389/1/Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/389/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/389/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/389/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/389/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/389/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/389/7/lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Umari wahed</family>
+        <given>Royhanah</given>
+      </name>
+      <id>royhanatuljannah53@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <given>Ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Sohib</family>
+        <given>Mubti</given>
+      </name>
+      <id>Shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <given>Munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Munali (1938771672130412)</item>
+  </corp_creators>
+  <title>Analisis yuridis tindak pidana kekerasan terhadap saksi dan korban perspektif pasal 37 Undang-undang No. 13 tahun 2006 dan hukum pidana islam</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Violence, Witnesses and Victims, Law No. 13 of 2006, Islamic Criminal Law, Legal Protection for Witnesses and Victims.</keywords>
+  <abstract>Penelitian ini bertujuan untuk Menganalisis yuridis tindak pidana kekerasan terhadap saksi dan korban perspektif pasal 37 Undang-undang No. 13 Tahun 2006 dan Hukum Pidana Islam. Undamg-undang No. 13 Tahun 2006, yang didalamnya terdapat pasal-pasal yang mana membahas tentang suatu bentuk perlindungan kekerasan terhadap saksi dan korban. Undang-undang tersebut akan membahas tindak pidana kekerasan terhadap saksi dan korban dalam perspektif hukum positif Indonesia, khususnya berdasarkan Pasal 37 Undang-Undang No. 13 Tahun 2006 tentang Perlindungan Saksi dan Korban, serta meninjaunya dari sudut pandang hukum pidana Islam. Perlindungan terhadap saksi dan korban merupakan bagian penting dalam menjamin proses peradilan yang adil dan bebas dari intimidasi. Penelitian ini menggunakan pendekatan metode normatif dengan menggunakan pendekatan konseptual dan pendekatan komparatif dengan memanfaatkan sumber hukum primer, sekunder dan tersier yang di analisis secara interpretatif. Hasil penelitian menunjukkan bahwa pasal 37 Undang-undang No. 13 Tahun 2006 memberikan dasar hukum yang tegas terhadap perlindungan saksi dan korban, termasuk pemberian sanksi pidana bagi pelaku kekerasan atau intimidasi. Dalam perspektif hukum pidana Islam, tindakan semacam ini oleh ulama digolongkan sebagai bentuk kedzaliman (dzulm) yang merusak keadilan bagi manusia dan wajib dikenai hukuman (ta’zir), (qishash) dan (diat) oleh negara. Penelitian ini merekomendasikan penguatan peran aparat penegak hukum dalam penanganan kasus kekerasan terhadap saksi dan korban serta perlunya integrasi nilai-nilai keadilan dalam Islam untuk mendukung perlindungan hukum yang menyeluruh.&#13;
+&#13;
+Kata Kunci: Kekerasan, Saksi dan Korban, Undang-undang No. 13 Tahun 2006, Hukum Pidana Islam, Perlindungan Hukum terhadap saksi dan korban.</abstract>
+  <date>2025-07-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Hukum pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>A. Muhammad Asrun. (2016). Hak Asasi Manusia dalam Kerangka Cita Negara Hukum. Vol. 4, No. 1.&#13;
+&#13;
+Aziz Gaffar. (2023). Al-Ahkam. Universitas Islam Negeri Alauddin (Makassar), Vol. 5, No. 1, h. 3.&#13;
+&#13;
+Bagus Adi Mustafa. (2020). Perbedaan Hukuman Bagi Pelaku Pembunuhan dalam Islam dan Pidana, Ponorogo, Vol. 1, No. 2, h. 136–138.&#13;
+&#13;
+Bambang Julianto. (2020). Perlindungan Hukum Terhadap Saksi dan Korban dalam Sistem Peradilan Pidana di Indonesia, Universitas Islam Indonesia, Yogyakarta, Vol. 1, No. 5.&#13;
+&#13;
+Depri Liber Sonata. (2014). Metode Penelitian Hukum Normatif dan Empiris: Karakteristik Khas dari Metode Meneliti Hukum. Jurnal Ilmu Hukum, Vol. 8, No. 1.&#13;
+&#13;
+Hiro R.R Tompodung. (2021). Kajian Yuridis Tindak Pidana Penganiayaan yang Mengakibatkan Kematian, Vol. 10, No. 4.&#13;
+&#13;
+Irwandi I., Irwanda H., Zahra M., M. Syukur, Ibrahim Arifin. (2023). Kekerasan Seksual, Makassar, Vol. 4, No. 4.&#13;
+&#13;
+Mardani. (2019). Hukum Pidana Islam, Prenada Media Group, Jakarta, Vol. 1, No. 3.&#13;
+&#13;
+Yuslianti Budianti &amp; Suaswanto. (2022). Kekerasan dalam Pendidikan, Sumatera Utara, Vol. 6, No. 2.&#13;
+&#13;
+Alfan Maulidin Ichwanto. (2017). Tindak Pidana Penganiayaan dalam Hukum Islam, Vol. 20, No. 1.&#13;
+&#13;
+B. Buku&#13;
+Abdul Wahid &amp; Muhammad Irfan. (2011). Perlindungan Terhadap Korban Kekerasan Seksual: Advokasi atas Hak Asasi Perempuan. PT Refika Aditama, Bandung.&#13;
+&#13;
+Departemen Pendidikan Nasional. (2003). Kamus Besar Bahasa Indonesia. PN Balai Pustaka, Jakarta.&#13;
+&#13;
+Dr. Fitri Wahyuni, S.H., M.H. (2018). Hukum Pidana Islam. PT Nusantara Persada, Tangerang Selatan.&#13;
+&#13;
+Dr. H.M. Nurul Irfan &amp; Masyrofah. (2018). Fiqh Jinayah. Amzah, Jakarta.&#13;
+&#13;
+Jimly Asshiddiqie. (2010). Perihal Undang-Undang. Rajawali Pers, Jakarta.&#13;
+&#13;
+Jimly Asshiddiqie. (2014). Perihal Undang-Undang. Rajawali Press, Jakarta.&#13;
+&#13;
+Lamintang. (2012). Hukum Penitensier Indonesia. Sinar Grafika, Jakarta.&#13;
+&#13;
+Maulida H. Syaiful Tency &amp; Ibnu Elmi. (2009). Kekerasan Seksual dan Perceraian. Intimedia, Malang.&#13;
+&#13;
+Moeljatno. (1987). Asas-Asas Hukum Pidana. Bina Aksara, Jakarta.&#13;
+&#13;
+Moeljatno. (2008). Asas-Asas Hukum Pidana. PT Rineka Cipta, Jakarta.&#13;
+&#13;
+Muhammad Anis Qasim Ja’far. (2002). Perempuan dan Kekuasaan: Menelusuri Hak Politik dan Persoalan Gender dalam Islam. (Terj. Ikhwan Fauzi). Penerbit Amzah, Jakarta.&#13;
+&#13;
+Mustafa Hasan &amp; Beni Ahmad Saebani. (2013). Hukum Pidana Islam: Fiqh Jinayah. Pustaka Setia, Bandung.&#13;
+&#13;
+Nola, L.F. (2017). Upaya Pelindungan Hukum Secara Terpadu Bagi Tenaga Kerja.&#13;
+&#13;
+Paus Apartando. (1994). Kamus Populer. PT Arkola, Surabaya.&#13;
+&#13;
+R. Sughandi. KUHP dan Penjelasannya. Usaha Nasional, Surabaya.&#13;
+&#13;
+Ramli Atnastasa. (1997). HAM dan Penegakan Hukum. Bandung.&#13;
+&#13;
+Takdir. Mengenal Hukum Pidana. Laskar Perubahan.&#13;
+&#13;
+Tirtakoesoemah, A.J. &amp; Arafat, M.R. Penerapan Teori Perlindungan Hukum Terhadap Hak Cipta Atas Penyiaran. Pena Justisia, Pekalongan.&#13;
+&#13;
+Undang-Undang Perlindungan Saksi dan Korban. (2006). Sinar Grafika Offset, Jakarta.&#13;
+&#13;
+&#13;
+Adesia Patulak. (2021). Tinjauan Hukum terhadap Perlindungan Hak Perempuan melalui Dinas Pemberdayaan Perempuan dan Perlindungan Anak Kota Palopo.&#13;
+&#13;
+Arif Tri Laksana. (2024). Perlindungan Hukum Terhadap Korban Kekerasan Seksual Ditinjau dari Perspektif Undang-Undang Nomor 12 Tahun 2022 Tentang Tindak Pidana Kekerasan Seksual. Skripsi, Universitas Lampung, Bandar Lampung.&#13;
+&#13;
+Daimatul Ihsan. (2010). Pandangan Hukum Islam Terhadap Perlindungan Saksi Korban dalam Perkara Pidana di Indonesia. Skripsi, Universitas Islam Negeri Syarif Hidayatullah, Jakarta.&#13;
+&#13;
+Fenita Dhea Ningrumsari. (2021). Perlindungan Hukum Terhadap Perempuan Korban Kekerasan Seksual. Program Magister Ilmu Hukum, Makassar.&#13;
+&#13;
+Helen Sondang Silvina Sihaloho. (2021). Kajian Normatif dan Empiris UU No. 39 Tahun 1999 tentang HAM. UIN SUSKA Riau.&#13;
+&#13;
+Khoirun Nisa’. (2023). Perlindungan Hukum Terhadap Perempuan sebagai Korban Tindak Pidana Kekerasan Seksual. Skripsi, Universitas Sultan Agung, Semarang.&#13;
+&#13;
+Ayu Safitri. (2023). Perlindungan Hukum Terhadap Korban Kekerasan Seksual di Perguruan Tinggi. Tesis, Universitas Hasanuddin, Makassar.&#13;
+&#13;
+Sandy Alun Samudra MB, dkk. (2023). Tinjauan Jarimah Qishash-Diyat Terhadap Suatu Tindak Pidana dalam Hukum Positif. Bandung.&#13;
+&#13;
+&#13;
+https://repository.unissula.ac.id/8443/5/BAB%20I_1.pdf&#13;
+&#13;
+https://www.hukumonline.com/berita/a/objek-penelitian-hukum-normatif-untuk-tugas-akhir-lt63a46376c6f72&#13;
+&#13;
+https://ruangjurnal.com/mengenal-teknik-analisis-data-hukum-normatif-dalam-penelitian&#13;
+&#13;
+&#13;
+Undang-Undang Nomor 39 Tahun 1999 tentang Hak Asasi Manusia.&#13;
+&#13;
+Undang-Undang Nomor 13 Tahun 2006 tentang Perlindungan Saksi dan Korban, Pasal 3, h. 3, h. 16.&#13;
+&#13;
+&#13;
+Al-Qur’an Surat Al-Baqarah (2) Ayat 178.&#13;
+&#13;
+Al-Qur’an Surat An-Nur Ayat 30–31.&#13;
+&#13;
+Q.S Al-Hajj Ayat 60.&#13;
+&#13;
+Q.S Al-Hujurat Ayat 11.&#13;
+&#13;
+Imam Yahya bin Syarofuddin. Kitab Arba’in An-Nawawi, Hadist ke-35.&#13;
+&#13;
+Dr. Syauqi Ibrahim Allam. Mā Hukmi ad Dīn fī At Taharusyi al Jinsi bil Athfāli, Dar Ifta Mesir.&#13;
+&#13;
+Syekh Wahbah al-Zuhaily. Kitab Al-Fiqh al-Islami.&#13;
+&#13;
+Syekh Taqiyuddin al-Syafi’i. Kitab Kifayatul Akhyar fi Hilli Ghayah al-Ikhtishar.&#13;
+&#13;
+Syeikh H. Abdul Halim Hasan Binajai, Azhari Akmal Taringan, Agus Khair. (2006). Tafsir Al-Ahkam. Jakarta, h. 298.&#13;
+&#13;
+Hasbi Ash-siddiqi. (1975). Filsafat Hukum Islam. Jakarta.&#13;
+&#13;
+Abdurrahman Umar. (1986). Kedudukan Saksi dalam Peradilan Menurut Hukum. Jakarta.&#13;
+M Syakur Dewa Roy Fadli, Terjemah Fathul Qarib masakini, Ponpes Darut Tauhid Probolinggo, 2015.</referencetext>
+</eprint>

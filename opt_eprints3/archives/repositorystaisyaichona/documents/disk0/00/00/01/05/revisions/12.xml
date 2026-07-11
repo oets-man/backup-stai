@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/105">
+  <eprintid>105</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2017">
+      <docid>2017</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2914">
+          <fileid>2914</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2017</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>13a96ffe0169c4ce88e8824ed71cc414</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1169185</filesize>
+          <mtime>2025-06-09 08:07:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2018">
+      <docid>2018</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2916">
+          <fileid>2916</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2018</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d43e3912b2789c355f8b6d9b6447dd3b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>255794</filesize>
+          <mtime>2025-06-09 08:07:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2019">
+      <docid>2019</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2918">
+          <fileid>2918</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2019</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7e563d420aa10a8d8e88693074a46ac2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>402672</filesize>
+          <mtime>2025-06-09 08:08:08</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2020">
+      <docid>2020</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2920">
+          <fileid>2920</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2020</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>925c302004e241b7a25c8d25d4c351ba</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>123321</filesize>
+          <mtime>2025-06-09 08:08:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2021">
+      <docid>2021</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2922">
+          <fileid>2922</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2021</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b3940f22578416b1d8322a93437a2f99</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>425049</filesize>
+          <mtime>2025-06-09 08:08:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2022">
+      <docid>2022</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2924">
+          <fileid>2924</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2022</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>82d8df44317b96e5c60ca7ea3ea03185</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>114410</filesize>
+          <mtime>2025-06-09 08:08:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2023">
+      <docid>2023</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2926">
+          <fileid>2926</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2023</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ccd4e25a173634dfb4ab8c59a6980b1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>154507</filesize>
+          <mtime>2025-06-09 08:08:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/105/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>105</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>43</userid>
+  <dir>disk0/00/00/01/05</dir>
+  <lastmod>2025-06-09 08:48:48</lastmod>
+  <status_changed>2025-06-09 08:06:46</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/105/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/105/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/105/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/105/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/105/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/105/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/105/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Rohman</family>
+        <given>Abd</given>
+      </name>
+      <id>abdrohman25996@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Nurhidayah (2938769670230372</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PELANGGARAN HUKUM UNTUK BERIBADAH BAGI PEKERJA DALAM PERSPEKTIF UNDANG-UNDANG KETENAGAKERJAAN PASAL 80 NOMOR 13 TAHUN 2003 DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Legal violations, Right to worship, Penalties</keywords>
+  <abstract>Abd Rohman. NIM: 11636210001. Analisis Yuridis Pelanggaran Hukum Untuk Beribadah Bagi Pekerja Dalam Perspektif Undang – Undang Ketenagakerjaan Pasal 80 Nomor 13 Tahun 2003 Dan Hukum Pidana Islam Program Prodi Hukum Pidana Islam Fakultas Hukum Dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan. Pembimbing: Nurhidayah, S.Sos., M.H.&#13;
+Pelanggaran hukum merupakan tindakan atau perbuatan yang tidak sesuai dengan ketentuan hukum yang berlaku. Hal ini mencakup perilaku yang bertentangan dengan undang-undang, peraturan, maupun norma hukum lainnya." Sedangkan pelanggaran hukum untuk beribadah merupakan tindakan yang bertentangan dengan hukum yang menjamin hak beribadah, seperti mengganggu pelaksanaan ibadah, menghina, atau merusak tempat ibadah. Selain itu, pelanggaran ini juga mencakup kelalaian pemerintah atau aparat penegak hukum dalam memberikan perlindungan terhadap hak tersebut.&#13;
+Penulis menerapkan beberapa pendekatan, yaitu pendekatan perundang-undangan untuk meninjau ketentuan hukum yang berlaku, pendekatan konseptual guna memahami teori-teori yang relevan, serta pendekatan komparatif untuk membandingkan berbagai sistem hukum. Sumber data hukum diperoleh dari bahan hukum primer seperti peraturan perundang-undangan, bahan sekunder seperti literatur hukum, serta bahan tersier seperti ensiklopedia hukum. Teknik pengumpulan data dilakukan melalui studi kepustakaan yang sistematis. Untuk memastikan validitas data, penulis menerapkan metode uji keabsahan berupa transferability, dependability, dan confirmability. Analisis data dilakukan melalui pendekatan interpretatif dan konstruktif guna memperoleh pemahaman yang mendalam. Hasilnya adalah kesimpulan mengenai pelanggaran hak beribadah oleh pekerja dalam perspektif hukum pidana dan hukum pidana islam.&#13;
+Berdasarkan hasil penelitian yang dilakukan, ditemukan bahwa tindakan menghalangi atau membatasi hak pekerja untuk menjalankan ibadah tergolong sebagai perbuatan melanggar hukum yang termasuk dalam kategori tindak pidana kejahatan menurut hukum pidana di Indonesia. Perbuatan tersebut tidak hanya mencederai hak asasi manusia, tetapi juga memenuhi unsur-unsur delik yang dapat dipidana. Oleh karena itu, pelaku pelanggaran dapat dijatuhi hukuman pidana berupa kurungan penjara dengan jangka waktu minimum satu tahun dan maksimum empat tahun. Selain pidana penjara, pelaku juga dapat dikenai sanksi berupa denda, yang besarannya berkisar antara Rp. 100.000.000 hingga Rp. 400.000.000. Dalam hukum pidana islam pelanggaran hukum untuk beribadah bagi pekerja masuk dalam ranah takzir karena tidak ada Nash hadist ataupun Al-Qur’an yang menjelaskan dengan tegas dan secara detail tentang sanksi pelanggaran hukum untuk beribadah bagi pekerja.&#13;
+&#13;
+Kata kunci: Pelanggaran hukum, Hak beribadah, Sanksi</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

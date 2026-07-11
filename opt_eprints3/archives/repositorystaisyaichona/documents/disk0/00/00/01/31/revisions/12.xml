@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/131">
+  <eprintid>131</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2629">
+      <docid>2629</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3767">
+          <fileid>3767</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2629</objectid>
+          <filename>skripsi liwa' HPI_PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>71db50cbe5ee9fefc473ca43573f7db0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1156892</filesize>
+          <mtime>2025-06-10 10:47:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/1/skripsi%20liwa%27%20HPI_PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2630">
+      <docid>2630</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3769">
+          <fileid>3769</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2630</objectid>
+          <filename>skripsi liwa' HPI_BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ec82b97debc2bcf5003b4a5543e7a001</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>289551</filesize>
+          <mtime>2025-06-10 10:48:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/2/skripsi%20liwa%27%20HPI_BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2631">
+      <docid>2631</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3771">
+          <fileid>3771</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2631</objectid>
+          <filename>skripsi liwa' HPI_BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>48ea4ad163b5eb0827ded13b4d7e1c3c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>240553</filesize>
+          <mtime>2025-06-10 10:48:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/3/skripsi%20liwa%27%20HPI_BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2632">
+      <docid>2632</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3773">
+          <fileid>3773</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2632</objectid>
+          <filename>skripsi liwa' HPI_BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9491e9f4999bf8a1e9d026bcf962277f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>341844</filesize>
+          <mtime>2025-06-10 10:48:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/4/skripsi%20liwa%27%20HPI_BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2634">
+      <docid>2634</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3777">
+          <fileid>3777</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2634</objectid>
+          <filename>skripsi liwa' HPI_BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>281c1ad938b0a3517566283ad1f5b171</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>385037</filesize>
+          <mtime>2025-06-10 10:48:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/5/skripsi%20liwa%27%20HPI_BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2636">
+      <docid>2636</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3781">
+          <fileid>3781</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2636</objectid>
+          <filename>skripsi liwa' HPI_BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4ed1f9059da1cd5a2457d7f1119c206</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>178538</filesize>
+          <mtime>2025-06-10 10:49:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/131/6/skripsi%20liwa%27%20HPI_BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>131</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>skripsi liwa' HPI_BAB V.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>27</userid>
+  <dir>disk0/00/00/01/31</dir>
+  <datestamp>2025-06-11 03:04:42</datestamp>
+  <lastmod>2025-06-11 03:04:42</lastmod>
+  <status_changed>2025-06-11 03:04:42</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/131/1/skripsi%20liwa%27%20HPI_PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/131/2/skripsi%20liwa%27%20HPI_BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/131/3/skripsi%20liwa%27%20HPI_BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/131/4/skripsi%20liwa%27%20HPI_BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/131/5/skripsi%20liwa%27%20HPI_BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/131/6/skripsi%20liwa%27%20HPI_BAB%20V.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Liwa'</family>
+        <given>Shohibul</given>
+      </name>
+      <id>Shohibulliwak030104@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Yakup</family>
+        <given>Muhammad</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Achmad</family>
+        <given>Achmad</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Achmad (2126108302</item>
+  </corp_creators>
+  <title>ANALISIS HUKUM PIDANA ISLAM DAN HUKUM &#13;
+POSITIF TERHADAP TINDAK PIDANA PENCURIAN YANG &#13;
+TIDAK DITINDAKLANJUTI (STUDI KASUS: KASUS &#13;
+PENCURIAN LERGUNONG)</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Islamic criminal law, positive law, theft, legal gap, maqasid shariah</keywords>
+  <abstract>Shohibul Liwa’. 2025. 11636210026. Analisis Hukum Pidana Islam dan Hukum &#13;
+Positif Terhadap Tindak Pidana Pencurian yang Tidak Ditindaklanjuti (Studi &#13;
+Kasus: Kasus Pencurian Lergunong). Program Studi Hukum Pidana Islam, &#13;
+Institut Agama Islam Fakultas Hukum Dan Syari’ah Institut Agama Islam &#13;
+Syaichona Moh. Cholil Bangkalan. Pembimbing: Achmad, M.H. &#13;
+Penelitian ini dilatarbelakangi oleh adanya kasus tindak pidana pencurian &#13;
+yang terjadi di Desa Lergunong, Kecamatan Klampis, Kabupaten Bangkalan, yang &#13;
+hingga kini tidak ditindaklanjuti oleh pihak kepolisian meskipun telah tersedia alat &#13;
+bukti permulaan yang cukup, seperti sidik jari pelaku dan kerusakan properti rumah &#13;
+korban. Fenomena ini memunculkan pertanyaan mengenai efektivitas penegakan &#13;
+hukum terhadap tindak pidana pencurian dalam sistem hukum positif Indonesia, &#13;
+serta bagaimana pandangan hukum pidana Islam terhadap kondisi tersebut. &#13;
+Penelitian ini bertujuan untuk menganalisis efektivitas sistem hukum positif &#13;
+dalam menangani kasus pencurian yang tidak ditindaklanjuti, serta mengkaji &#13;
+relevansi hukum pidana Islam sebagai alternatif sistem keadilan yang berbasis pada &#13;
+nilai keadilan substantif dan perlindungan terhadap hak milik. Dalam penelitian ini, &#13;
+wawancara terhadap pihak korban dilakukan secara terbatas sebagai ilustrasi &#13;
+pendukung untuk memperkuat urgensi permasalahan yang dikaji. &#13;
+Jenis penelitian ini adalah penelitian hukum normatif (doctrinal legal &#13;
+research), dengan pendekatan perundang-undangan dan pendekatan konseptual. &#13;
+Data diperoleh melalui studi pustaka terhadap peraturan perundang-undangan, &#13;
+doktrin hukum, literatur fikih, serta sumber hukum sekunder lainnya yang relevan &#13;
+dengan fokus pembahasan. Analisis dilakukan secara deskriptif-analitis terhadap &#13;
+norma hukum yang ada dan dikaitkan dengan prinsip keadilan dalam hukum Islam. &#13;
+Hasil penelitian menunjukkan bahwa pembiaran terhadap tindak pidana &#13;
+pencurian merupakan bentuk pelanggaran terhadap asas kepastian hukum dalam &#13;
+sistem hukum positif, serta bertentangan dengan prinsip keadilan dalam hukum &#13;
+Islam yang mewajibkan ditegakkannya hukuman apabila syarat hukum telah &#13;
+terpenuhi. Oleh karena itu, dibutuhkan penguatan etika penegakan hukum serta &#13;
+integrasi nilai-nilai hukum Islam dalam sistem hukum nasional agar tercipta &#13;
+keadilan yang tidak hanya legal-formal, tetapi juga bermuatan moral dan sosial</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Imstitut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

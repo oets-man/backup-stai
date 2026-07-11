@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/356">
+  <eprintid>356</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8419">
+      <docid>8419</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12298">
+          <fileid>12298</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8419</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>20ab953f03cbce7a192e7622562f7dd0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1349022</filesize>
+          <mtime>2025-07-11 05:15:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8420">
+      <docid>8420</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12300">
+          <fileid>12300</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8420</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0eef421151211434f90381161cb02964</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>289898</filesize>
+          <mtime>2025-07-11 05:15:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8428">
+      <docid>8428</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12309">
+          <fileid>12309</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8428</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2999a2d5408af95a564bbaec18c4dd66</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>519816</filesize>
+          <mtime>2025-07-11 05:15:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8433">
+      <docid>8433</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12315">
+          <fileid>12315</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8433</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d0e0cbe74786f62493594cdaf654ca65</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>317259</filesize>
+          <mtime>2025-07-11 05:15:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8435">
+      <docid>8435</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12318">
+          <fileid>12318</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8435</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0cfe39b15562b1f3d7aca7452ea08271</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>502125</filesize>
+          <mtime>2025-07-11 05:15:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8439">
+      <docid>8439</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12323">
+          <fileid>12323</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8439</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>76becb9f7d8f9b620bad1cfa5441907b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>180669</filesize>
+          <mtime>2025-07-11 05:15:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8446">
+      <docid>8446</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12331">
+          <fileid>12331</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8446</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6f9785530539c029a0297b0fddc9dea5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1812506</filesize>
+          <mtime>2025-07-11 05:16:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/356/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>356</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>126</userid>
+  <dir>disk0/00/00/03/56</dir>
+  <datestamp>2025-07-11 07:35:16</datestamp>
+  <lastmod>2025-07-11 07:35:16</lastmod>
+  <status_changed>2025-07-11 07:35:16</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/356/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/356/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/356/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/356/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/356/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/356/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/356/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Hasin</family>
+        <given>Salsabila</given>
+      </name>
+      <id>zakiasabda@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>M. Rofi'i</item>
+  </corp_creators>
+  <title>تحليل إتقان مهارة القراءة في دراسة كتاب التراث لدى طالبة الصف الثاني في مدرسة الدينية الثانوية روضة العلوم بمعهد شيخنا محمّد خليل للبنات &#13;
+سنة الدراسية 2024-2025.</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <abstract>ملخص البحث&#13;
+سلسبيلا حاسين، تحليل إتقان مهارة القراءة في دراسة كتاب التراث لدى طالبة الصف الثاني في مدرسة الدينية الثانوية روضة العلوم بمعهد شيخنا محمّد خليل للبنات سنة الدراسية 2024-2025.&#13;
+المشرف محمد رافعي الماجستير&#13;
+الكلمات الرئيسية : كتب الترث، إتقان مهارة القراءة.&#13;
+&#13;
+      يهدف هذا البحث إلى تحليل مدى إتقان مهارة القراءة في نشاط قراءة كتاب التراث، ومعرفة العوامل المؤثرة في إتقان هذه المهارة في معهد شيخنا محمد خليل، حيث تُعَدُّ كتاب التراث، بوصفها مصادر كلاسيكية باللغة العربية، من المصادر المهمة في عملية التعلم داخل المعاهد، لأنها لا تقتصر على تدريب الفهم العلمي فحسب، بل تسهم أيضًا في تعميق مهارة اللغة العربية، وخاصة مهارة القراءة .وأما المنهج المستخدم في هذا البحث فهو المنهج النوعي (المنهج الكيفي). وللحصول على بيانات صحيحة وموثوقة، تستخدم الباحثة تقنيات جمع البيانات مثل المقابلة، والملاحظة، والتوثيق. &#13;
+نتيجة هذا البحث هي أنه في تحليل إتقان مهارة القراءة في نشاط قراءة كتاب التراث، وُجدت طالبة تُتقن مهارة القراءة، وطالبة لا تُتقن هذه المهارة. فالطالبة التي تُتقن مهارة القراءة هي طالبة نشيطة تشارك في دروس قراءة كتاب التراث، وتتمتّع بقدرةٍ أعلى على القراءة بطلاقة وفهم أعمق للنصوص.&#13;
+وأما الطالبة التي لا تُتقن مهارة القراءة، فهي طالبة غير نشيطة في متابعة دروس قراءة كتاب التراث، وتُعاني غالبًا من صعوبة في قراءة النصوص العربية غير المشكولة وفهم معاني محتوى الكتاب.وأما العوامل المؤثرة في إتقان مهارة قراءة كتاب التراث، فهي تنقسم إلى عوامل مساعدة وعوامل معيقة .فالعوامل المساعدة للطالبة النشيطة التي تُتقن مهارة قراءة كتاب التراث هي: انتظام الدراسة، دعم المعلمات، التحفيز والانضباط الذاتي، وبيئة التعلم المشجعة .وأما العوامل المعيقة للطالبة غير النشيطة، التي لا تُتقن مهارة قراءة كتاب التراث، فهي: قلة المشاركة في التعلم، اضطراب الوقت وضعف التركيز، وقلة الدعم التربوي</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>public</full_text_status>
+  <institution>institut agama islam syaichona mohammad cholil</institution>
+  <department>S-1 Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/298">
+  <eprintid>298</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6952">
+      <docid>6952</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10030">
+          <fileid>10030</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6952</objectid>
+          <filename>pendahuluan nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fe32bb776e21527aef441c62d40088fa</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>941618</filesize>
+          <mtime>2025-07-06 03:37:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/1/pendahuluan%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6953">
+      <docid>6953</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10032">
+          <fileid>10032</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6953</objectid>
+          <filename>bab1 nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>963ad3236c303b4c30df8721c78944f4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>173922</filesize>
+          <mtime>2025-07-06 03:37:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/2/bab1%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab1 nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6954">
+      <docid>6954</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10034">
+          <fileid>10034</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6954</objectid>
+          <filename>bab2 nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9751c1eea08de27a3854ceebb634a94f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>410047</filesize>
+          <mtime>2025-07-06 03:37:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/3/bab2%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab2 nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6955">
+      <docid>6955</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10036">
+          <fileid>10036</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6955</objectid>
+          <filename>bab3 nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>abc3657dbc459de70a957d1060fec08f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>223971</filesize>
+          <mtime>2025-07-06 03:38:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/4/bab3%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab3 nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6956">
+      <docid>6956</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10038">
+          <fileid>10038</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6956</objectid>
+          <filename>bab4 nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>eacdc3f2956aca4e124e14e60f40ac00</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>275483</filesize>
+          <mtime>2025-07-06 03:38:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/5/bab4%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab4 nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6957">
+      <docid>6957</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10040">
+          <fileid>10040</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6957</objectid>
+          <filename>bab5 nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a429d1d0a30c2dab4caad1b654981b4c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>75783</filesize>
+          <mtime>2025-07-06 03:38:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/6/bab5%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab5 nuriya.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6958">
+      <docid>6958</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10042">
+          <fileid>10042</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6958</objectid>
+          <filename>lampiran nuriya.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>96e29fb8a0511c79628fb38d93a6d5ad</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>607285</filesize>
+          <mtime>2025-07-06 03:38:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/298/7/lampiran%20nuriya.pdf</url>
+        </file>
+      </files>
+      <eprintid>298</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran nuriya.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>91</userid>
+  <dir>disk0/00/00/02/98</dir>
+  <lastmod>2025-07-06 04:03:40</lastmod>
+  <status_changed>2025-07-06 04:03:40</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/298/1/pendahuluan%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/2/bab1%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/3/bab2%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/4/bab3%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/5/bab4%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/6/bab5%20nuriya.pdf|/style/images/fileicons/text.png;/id/eprint/298/7/lampiran%20nuriya.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Muyessaroh</family>
+        <given>Nuriyatun</given>
+      </name>
+      <id>nuriyamuyas@gmail.com</id>
+    </item>
+    <item>
+      <id>repository.iaisyaichona@gmail.com</id>
+    </item>
+    <item>
+      <id>repository.iaisyaichona@gmail.com</id>
+    </item>
+    <item>
+      <id>repository.iaisyaichona@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramitha</family>
+        <given>Indri</given>
+      </name>
+      <id>-</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Kuswadi</family>
+        <given>Mohammad</given>
+      </name>
+      <id>-</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahmat</family>
+        <given>-</given>
+      </name>
+      <id>-</id>
+    </item>
+    <item>
+      <id>repository.iaisyaichona@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Rahmat (21080998601)</item>
+  </corp_creators>
+  <title>STRATEGI PELAYANAN DALAM MENINGKATKAN &#13;
+LOYALITAS NASABAH PADA PEGADAIAN SYARIAH DI DESA KOMBANGAN &#13;
+KEC. GEGER KAB.BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>Strategi, Loyalitas Nasabah, Pegadaian Syariah</keywords>
+  <abstract>Pegadaian merupakan salah satu lembaga keuangan non bank yang melakukan pembiayaan atas dasar hukum gadai. Saat ini berbagai upaya yang dilakukan Pegadaian Syariah agar tetap bertahan dalam menghadapi persaingan bisnis salah satunya dengan menentukan strategi yang tepat dalam meningkatkan profitabilitasnya dengan meningkatkan loyalitas dan jumlah nasabah. Penelitian ini bertujuan untuk mengetahui strategi yang diterapakan pada Pegadaian Syariah dalam Langkah loyalitas nasabah, dengan langkah-langkah perencanaan, pelaksanaan, dan evaluasi.&#13;
+Penelitian ini merupakan jenis penditian deskriptif kualitatif. Sumber data yang digunakan yakni data primer dan sekunder. Teknik pengumpulan data yaitu observasi, wawancara dan dokumentasi. Kemudian teknik analisis digunakan yakni reduksi data, penyajian data, dan verifikasi data.&#13;
+Hasil penelitian menunjukkan bahwa: 1) Strategi pelayanan dalam meningkatkan loyalitas nasabah yang diterapkan pegadaian syariah Desa Kombangan adalah dengan memanfaatkan SDM yang memberikan layanan maksimal, ramah, dan juga dengan memanfaatkan kemajuan teknologi agar dapat memberikan kemudahan kepada nasabah dalam melakukan transaksi. 2) Kendala yang dihadapi dalam meningkatkan loyalitas nasabah pada Pegadaian Syariah di kombangan yaitu kurangnya pemahaman nasabah terhadap beberapa produk dan layanan syariah dalam segi teknologi, kurangnya sosialisasi dan edukasi, persepsi negatif tentang lembaga keuangan syariah, jaringan yang belum optimal bagi nasabah yang ada di pelosok desa, upaya dalam memperbaikinya adalah dengan terus memberikan pemahaman terkait produk dan aplikasi yang dapat memudahkan nasabah bertreansaksi dimanapun, mengedukasi nasabah baik di outlet pertemuan formal dan informal dan meningkatan sosialisasi, memperluas jaringan dengan masyarakat dengan memberikan edukasi tentang prinsip-prinsip syariah serta transparansi dalam beroperasional, memperluas jaringan seluler dan mengoptimalisasikan infrastruktur yang ada.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Adevìlia Devìa Puìtri,” Pevìran Stratevìgi Kuìalitas Pevìlayanan Dalam Mevìningkatkan Kevìpuìasan dan Lovyalitas Nasabah &amp; Revìlevìvansinya Devìngan Pevìlayanan Islam (Stuìdi Kasuìs Pada BPRS Movjovkevìrtov Kantovr Cabang Ngovrov Jovmbang) “(Skevìipsi, Instituìt Agama Islam Nevìgevìri, Kevìdiri 2022).&#13;
+&#13;
+Aguìsdiwana Suìarni,Muìhammad Najib Kasim,dan Asna Fevìbriana,”Pevìngaruìh Kuìalitas Pevìlayanan Pevìgadaian Syariah Tevìrhadap Lovyalitas Nasabah di Kovta Makassar,” Juìrnal Al-Tsarwah 6, nov.2 (Devìsevìmbevìr,2023).&#13;
+&#13;
+Aliyah, ”Stratevìgi Pevìlayanan PT Bank Buìkovpin Tbk Dalam Mevìningkatkan Lovyalitas Nasabah Di Makassar”, (Skripsi, Uìnivevìrsitas Hasanuìddin, 2019).&#13;
+&#13;
+Arikuìntov Suìharsimi. Provsevìduìr Pevìnevìlitian Suìatuì Pevìndevìkatan Praktevìk. (Jakarta: PT Rinevìka Cipta, 2010).&#13;
+&#13;
+Bevìnny Ovsta Nababan, Mevìnevìjmevìn Pevìlayanan Puìblik Dan Bisnis: Yevìsi Devìwita Sari, evìd. Muìjitov evìt al. (Sevìlat mevìdia:Devìsevìmbevìr 2023).&#13;
+&#13;
+Chuìsnuìl Rovfiah, Dwi Wahyuìni,”Kuìalitas Pevìlayanan  dan Pevìngaruìh Tevìrhadap Lovyalitas Pevìlanggan Yang di Mevìdiasi Ovlevìh Kevìpuìasan Di Bank Muìamalat Jovmbang,” jovuìrnal  12, nov.1 (April,2017).&#13;
+&#13;
+Evìkov Suìgiartov. Mevìnyuìsuìn Provpovsal Pevìnevìlitian Kuìalitatif. (Yovkyakarta: Suìaka Mevìdia 2015).&#13;
+&#13;
+Farizal Aguìstian,” Anlisis Stratevìgi Pevìlayanan BMT UìGT Sidovgiri Capevìm Sovkovbanah Dalam Mevìnghadapi Pevìrsaingan” Juìrnal Evìkovnovmi dan Bisnis 1, nov.2 ( Juìli,2012).&#13;
+&#13;
+Hasyim Hasanah, “Tevìkhnik-tevìkhnik Ovbsevìrvasi, sevìbuìah Altevìrnatif Mevìtovdevì Pevìnguìmpuìlan Data Kuìalitatif Ilmuì-ilmuì Sovsial,” (Juìrnal at-Taqadduìm, Vovluìmevì 8, Novmovr 1, 2016).&#13;
+&#13;
+Levìxy J. Movlevìovng, Mevìtovdovlovgi Pevìnevìlitian Kuìalitatif  (Banduìng: PT Revìmaja Rovsdakarya, 2016).&#13;
+&#13;
+Luìsi Anggri Evìny,” Analisis Pevìlayanan Jasa Dan Kevìragaman Provduìk Tevìrhadap Lovyalitas Nasabah Mevìnuìruìt Pevìrspevìktif Islam (Stuìdi Pada Pevìgadaian Syariah Uìnit Way Halim Bandar Lampuìng) “ (Skripsi, UìIN Radevìn Intan, Lampuìng 2020).&#13;
+&#13;
+Martin Fajar Suìma,”Analisis Pevìngaruìh Implevìmevìntasi Cuìstovmevìr Revìlatiovnship Manajevìmevìn Tevìrhadap Lovyalitas Nasabah Bank Syariah (Stuìdi Pada PT BPRS Mitra Agrov Uìsaha Bandar Lampuìng)”, (Skripsi, Uìnivevìrsitas Islam Nevìgevìri Radevìn intan Lampuìng, 2018).&#13;
+&#13;
+Muìhammad Najib Kasim,”Pevìngaruìh Kuìalitas Pevìlayanan Pevìgadaian Syariah Tevìrhadap Lovyalitas Nasabah Di Kovta Makassar,”Juìrnal Al-Tsarwah 6, nov.2 (Devìsevìmbevìr 2023).&#13;
+&#13;
+Nana Syaovdih Suìkmadinata. Mevìtovdevì Pevìnevìlitian Pevìndidikan. (Banduìng: PT Revìmaja Rovsdakarya, 2017).&#13;
+&#13;
+Nawawi. Mevìtovdevì Pevìnevìlitian Fiqh dan Evìkovnovmi Syari’ah. (Malang: Madani Mevìdia, 2019).&#13;
+&#13;
+Ovlivevìr.R.L,”  Will Covnsuìmevìrs’ Levìarning Movtivatiovn Affevìct Thevìir Brand Lovyalty? Revìsevìarch ovn Movdevìrating Rovlevì ovf Brand Covgnitiovn,"Amevìican Jovuìrnal Ovf Induìstrial And Buìsinevìss Managevìmevìnt 6, nov. 11 (Novvevìmbevìr,2016).&#13;
+&#13;
+Revìza Al-Hakim,” Pevìngaruìh Kuìalitas Pevìlayanan Kevìpuìasan Nasanbah Dalam Tevìrhadap Lovyalitas Nasabah Ditinjauì Pevìrspevìktif Evìkovnovmi Islam (Stuìdi Pada Pevìgadaian Syariah UìPS Uìlevìevì Karevìng)” (Skripsi, UìIN Ar-Raniry, Banda Acevìh, 2023).&#13;
+&#13;
+Sevìpti Handayani, Devìsi Isnaini, Novnievì Afrianty,”Stratevìagi Pevìlayana Uìntuìk Mevìningkatkan Kevìpuìasan Kovnsuìmevìn Di Tinjauì Dari Evìtika Bisnis Islam,” Jovuìrnal Evìkovmbis Revìvievìw 11, nov.2 (Juìli,2023).&#13;
+&#13;
+Suìgiyovnov. Mevìtovdevì Pevìnevìlitian Kantitatif, Kuìalitatif dan R &amp; D. Banduìng. (Alfabevìta, 2019).&#13;
+&#13;
+Suìgiyovnov. Mevìtovdevì Pevìnevìlitian Pevìndidikan. (Banduìng: Alfabevìta. 2014), 15.&#13;
+&#13;
+Syafnidawanty, Pevìnevìlitian Kuìalitatif (Tanggevìrang: Uìnivevìrsitas Raharja, 2020) &#13;
+&#13;
+Tim Pevìnyuìsuìn Pevìdovman Pevìnuìlisan Karya ilmiah (PPKI) Skripsi STAIS. Pevìdovman Pevìnuìlisan Skripsi Provgram Stuìdi Evìkovnovmi Syariah Tahuìn 2023-2024. (Bangkalan: STAIS Bangkalan. 2023).&#13;
+&#13;
+Tuìtuìt Wijayanti, ”Implevìmevìntasi Stratevìgi Pevìmasaran Dalam Mevìningkatkan Lovyalitas Kovnsuìmevìn Pada PT Induìstri Marmevìr Indovnevìsia Tuìluìngaguìng”(Skripsi, IAIN Tuìluìngaguìng, 2018).&#13;
+&#13;
+Winda Aruìmningsih, ” Implevìmevìntasi Stratevìgi Kaizevìn Dalam Mevìningkatkan Lovyalitas Nasabah Pada PT. BNI Syariah KC. Bevìngkuìluì”, (Skripsi, Instituìt Agama Islam Nevìgevìri Bevìngkuìluì, 2019).&#13;
+&#13;
+Yayang Marevìntisna Sina Bovci,”Stratevìgi Pevìlayanan Pevìgawai Frovtlinevìr Dalam Mevìningkatkan Lovyalitas Nasabah Bank Syariah Mandiri KC Cibinovng”, (Skripsi, Uìnivevìrsitas Islam Nevìgevìri Syarif Hidayatuìllah Jakarta, 2019).&#13;
+&#13;
+Yuìsrovn Muìsthafa Kamal,”Stratevìgi Pevìlayanan Cuìstovmevìr sevìrvicevì Dalam Mevìningkatkan Juìmlah Nasabah Pada PT .Bank Syariah Mandiri Kantovr Cabang Rawamanguìn” ( Skripsi, UìIN Syarif Hidayatuìllah, Jakarta 2016).&#13;
+&#13;
+Zevìni Ovktaviani,”Stratevìgi Layanan Digitalisasi Bank Syariah Indovnevìsia Kantovr Cabang Pevìmbantuì Cuìruìp Dalam Mevìnjaga Lovyalitas Nasabah”(Skripsi, IAIN Cuìruìp, Cuìruìp,2023).</referencetext>
+</eprint>

@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/413">
+  <eprintid>413</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10360">
+      <docid>10360</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15273">
+          <fileid>15273</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10360</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e047b7fe88c54067e28ae814f4f32c27</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1401701</filesize>
+          <mtime>2025-08-08 12:31:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10361">
+      <docid>10361</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15275">
+          <fileid>15275</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10361</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>72ddeee62ec770479690a1f8c625406a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>305686</filesize>
+          <mtime>2025-08-08 12:31:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10362">
+      <docid>10362</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15277">
+          <fileid>15277</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10362</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a85ac8728ca2676187a88077387c0e82</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>321996</filesize>
+          <mtime>2025-08-08 12:31:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10363">
+      <docid>10363</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15279">
+          <fileid>15279</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10363</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1c1d86635f451f655c93a4e9de8a0fe8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>337360</filesize>
+          <mtime>2025-08-08 12:32:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10364">
+      <docid>10364</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15281">
+          <fileid>15281</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10364</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2222204934797f40c4affe4b9d6ae8c5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4337816</filesize>
+          <mtime>2025-08-08 12:34:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10365">
+      <docid>10365</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15283">
+          <fileid>15283</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10365</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>40d72b2dcdd5c92dbfb55874c43c9468</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>233438</filesize>
+          <mtime>2025-08-08 12:34:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10366">
+      <docid>10366</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15285">
+          <fileid>15285</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10366</objectid>
+          <filename>Lampiran .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>551b7b81509bb9300fc871908e213f3b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>584021</filesize>
+          <mtime>2025-08-08 12:35:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/413/7/Lampiran%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>413</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>140</userid>
+  <dir>disk0/00/00/04/13</dir>
+  <lastmod>2025-08-08 13:53:38</lastmod>
+  <status_changed>2025-08-08 12:27:39</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/413/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/413/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/413/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/413/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/413/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/413/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/413/7/Lampiran%20.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>ROZI</family>
+        <given>FATHUR</given>
+      </name>
+      <id>elbattossai321@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>SOMAD</family>
+        <given>ABDUS</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ZAMAN</family>
+        <given>QOMARUZ</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>HINDUN</family>
+        <given>HINDUN</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Abdus Shomad (2114037701)</item>
+  </corp_creators>
+  <title>Efektivitas Interaksi dengan Native Speaker dalam Meningkatkan Kemampuan Berbicara Bahasa Arab pada Siswa tingkat tsanawiyah madrasah al maarif pondok pesantren syaichona moh cholil bangkalan&#13;
+فعالية التفاعل مع الناطق الأصلي لترقية مهارة الكلام العربي لدى طلاب مدرسة المعارف الثانوية بمعهد شيخنا محمد خليل بنكلان&#13;
+سنة الدراسة ٢٠٢٤ - ٢٠٢٥</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>فعالية التفاعل مع النطق الاصلي لترقية مهارة الكلام</keywords>
+  <abstract>ملخص البحث&#13;
+&#13;
+فتح الرازي، فعالية التفاعل مع الناطق الأصلي لترقية مهارة الكلام العربي لدى طلاب مدرسة المعارف الثانوية بمعهد شيخنا محمد خليل بنكلان سنة الدراسة ٢٠٢٤ - ٢٠٢٥&#13;
+&#13;
+الكلمات الأساسية : التفاعل النطق الاصلي، مهارة الكلام العربي&#13;
+&#13;
+يهدف هذا البحث إلى معرفة فعالية التفاعل مع الناطق الأصلي لترقية مهارة الكلام العربي لدى طلاب مدرسة المعارف الثانوية بمعهد شيخنا محمد خليل بنكلان، استخدم الباحث المنهج الكمي بتصميم شبه تجريبي، حيث تم تقسم العينة الى مجموعتين : المجموعة التجريبية طلاب الصف الثالث الثانوي والمجموعة الظابطة طلاب الصف الثاني الثانوي.&#13;
+&#13;
+وجمعت البيانات من خلال الملاحظة والاختبار الشفوي والمقابلة. أظهرت التحليلات الاحصائية وجود فرق دال احصائياً في نتائج تعلم الطلاب بين الذين استخدام الناطق الاصلي والذين لم يستخدامه، حيث بلغت قيمة المجموعة التجريبية ۷۷,۹۷ وهي اعلى من قيمة المجموعة الضابطة التي بلغت ۷۲,۹۳ ويدل ذلك على رفض الفرضية الصفرية (HO) وقبول الفرضية الاساسية (H1) مما يعني ان استخدام الناطق الاصلي في تعلم اللغة العربية كان فعالا وناجحا.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.jaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>62</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>المراجع&#13;
+&#13;
+Al-Attas, S. Μ. Ν. (۱۹۷۷), Islam and secularism. Kuala Lumpur: ISTAC.&#13;
+&#13;
+Ellis, R. (۱۹۹۱). Second language acquisition and language pedagogy. Multilingual Matters.&#13;
+&#13;
+Dörnyei, Z. (۲۰۰۵). The psychology of the language learner: Individual differences in second language acquisition. Lawrence Erlbaum Associates.&#13;
+&#13;
+Gardner, R. C. (۱۹۸۵) Social psychology and second language learning: The role of attitudes and motivation. Edward Arnold.&#13;
+&#13;
+Harmer, J. (۲۰۰۱). The practice of English language teaching. Longman.&#13;
+&#13;
+Krashen, S. (۱۹۸۲) Principles and practice in second language acquisition. Oxford: Pergamon.&#13;
+&#13;
+Long, M. H. (۱۹۹٦). The role of the linguistic environment in second language acquisition. In W. C. Ritchie &amp; T. K. Bhatia (Eds.), Handbook of second language acquisition (pp. ٤٦٨-٤١٣). Academic Press.&#13;
+&#13;
+Sapir, E. (۱۹۲۱). Language: An introduction to the study of speech. New York: Harcourt, Brace.&#13;
+&#13;
+Skehan, P. (۱۹۹۸). A cognitive approach to language learning. Oxford University Press.&#13;
+&#13;
+Swain, M. (۱۹۹۵), Three functions of output in second language learning. In G. Cook &amp; B. Seidlhofer (Eds.),&#13;
+Principle and practice in applied linguistics: Studies in honor of H.G. Widdowson (pp. ١٤٤-١٢٥). Oxford University Press.&#13;
+&#13;
+Thornbury, S. (۲۰۰۵) How to teach speaking. Pearson Longman.&#13;
+&#13;
+Vygotsky, L. S. (۱۹۷۸), Mind in society: The development of higher psychological processes. Harvard University Press.&#13;
+&#13;
+Zein, S. (۲۰۱۷). The teaching and learning of Arabic in non-Arabic speaking countries. London: Routledge.&#13;
+&#13;
+Sugiyono. (۲۰۱۵). Metode penelitian kuantitatif, kualitatif, dan R&amp;D. Bandung: Alfabeta.&#13;
+&#13;
+Riduwan. (۲۰۱۰). Dasar Dasar Statistik Untuk Penelitian, Bandung: Alfabeta.&#13;
+&#13;
+Bardovi-Harlig, K. (۲۰۰۱). Evaluating the empirical evidence:&#13;
+&#13;
+Grounds for instruction in pragmatics? In K. R. Rose &amp; G. Kasper (Eds.), Pragmatics in language teaching (pp. ۱۳-۳۲). Cambridge University Press.&#13;
+&#13;
+Canale, M., &amp; Swain, M. (۱۹۸۰). Theoretical bases of communicative approaches to second language teaching and testing. Applied Linguistics, (٤٧-١ )١&#13;
+&#13;
+Hidayat, A. (۲۰۲۱). Pembelajaran bahasa Arab di pesantren: Studi kasus di Indonesia. Jurnal Pendidikan Islam, ۱۵ (۲) ٦٠٠-٤٥&#13;
+&#13;
+Yun, E.-K. (٢٠٢٤). Developing communicative competence in spoken Arabic: A survey of Korean university students.Syaifudin, M., dkk. (۲۰۲۲) Implementasi lingkungan bahasa bagi penutur. Diakses dari repo.unida.gontor.ac.id.&#13;
+&#13;
+"BAB III Metode Penelitian," UPI Repository. Diakses dari https://repository.upi.edu/٢٨٥١٩/٥/S_PR_١٢٤٠٤٠_ hapter.pdf.&#13;
+&#13;
+"Bentuk Tes Kemahiran Berbicara Bahasa Arab: Tingkat Dasar. Menengah, dan Lanjutan, "ResearchGate. Diaksesdarihttps://www.resear chgate.net/publication/٣٦٥٠٣٩٨٦١_Bentuk_Tes_Kema hiran_Berbicara_Bahasa_Arab_Tingkat_Dasar_Meneng ah_dan_Lanjutan.&#13;
+&#13;
+"Rubrik Penilaian Berbicara Tugas ۱-۱," Scribd. Diakses dari https://id.scribd.com/document/٢٠١٨/RUBRIK-PENILAIAN-BERBICARA-TUGAS-۱-۱۰&#13;
+&#13;
+"Upaya Peningkatan Keterampilan Berbicara Siswa," E-Journal UIN MY Batusangkar. Diaksesdarihttps://ejournal.uinmybatusang kar.ac.id/ojs/index.php/takdib/article/download/١٥٦/١٥&#13;
+&#13;
+"Teknik Analisis Data Penelitian Kuantitatif," Repository UNG. Diakses dari https://repository.ung.ac.id/get/karyailmiah/٤٦١٠/Tekni k-Analisis-Data-Penelitian-Kuantitatif.pdf.</referencetext>
+</eprint>

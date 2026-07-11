@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/59">
+  <eprintid>59</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/722">
+      <docid>722</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1107">
+          <fileid>1107</fileid>
+          <datasetid>document</datasetid>
+          <objectid>722</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>517b98066adb963be3447ae35ce95624</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1530049</filesize>
+          <mtime>2025-06-03 10:56:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/723">
+      <docid>723</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1109">
+          <fileid>1109</fileid>
+          <datasetid>document</datasetid>
+          <objectid>723</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d9bf6b72d114593d170ee8e7c315596b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>433035</filesize>
+          <mtime>2025-06-03 10:56:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/724">
+      <docid>724</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1111">
+          <fileid>1111</fileid>
+          <datasetid>document</datasetid>
+          <objectid>724</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>38f62beec7abaf5825454d0a7d64bf06</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>445835</filesize>
+          <mtime>2025-06-03 10:58:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/725">
+      <docid>725</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1113">
+          <fileid>1113</fileid>
+          <datasetid>document</datasetid>
+          <objectid>725</objectid>
+          <filename>BAB III..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e745b664ab2b18fb089eb15ea23ce087</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>199954</filesize>
+          <mtime>2025-06-03 10:58:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/4/BAB%20III..pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/726">
+      <docid>726</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1115">
+          <fileid>1115</fileid>
+          <datasetid>document</datasetid>
+          <objectid>726</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3d62969f95fe92fc22029f8eb0cab60b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>655732</filesize>
+          <mtime>2025-06-03 10:58:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/727">
+      <docid>727</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1117">
+          <fileid>1117</fileid>
+          <datasetid>document</datasetid>
+          <objectid>727</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c0a84dd2f503fb202fc0cfb90d0acb0a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>245526</filesize>
+          <mtime>2025-06-03 10:58:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/728">
+      <docid>728</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1119">
+          <fileid>1119</fileid>
+          <datasetid>document</datasetid>
+          <objectid>728</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8f7ddb7716fe72646af77b77de5d13f1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>226822</filesize>
+          <mtime>2025-06-03 10:58:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/59/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>59</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>18</userid>
+  <dir>disk0/00/00/00/59</dir>
+  <lastmod>2025-06-03 11:10:00</lastmod>
+  <status_changed>2025-06-03 11:10:00</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/59/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/59/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/59/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/59/4/BAB%20III..pdf|/style/images/fileicons/text.png;/id/eprint/59/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/59/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/59/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>KAMILAH</family>
+        <given>SITI</given>
+      </name>
+      <id>kamilfauzi@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Shohib</family>
+        <given>Mubti</given>
+      </name>
+      <id>shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>El Rahma</family>
+        <given>Vicky Izza</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Muljohadi</family>
+        <given>R. Arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>R. Arif Muljohadi (2105096601)</item>
+  </corp_creators>
+  <title>STUDI KOMPARATIF TERHADAP TINDAKAN JUSTICE COLLABORATOR DALAM PERSPEKTIF UNDANG-UNDANG NOMOR 31 TAHUN 2014 TENTANG PERLINDUNGAN SAKSI DAN KORBAN DAN PERSPEKTIF HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Perbandingan, Justice Collaborator, Hukum Pidana Islam.</keywords>
+  <abstract>Siti Kamilah. 2025. 11636210041. Studi Komparatif Penerapan Justice Collaborator Dalam Perspektif Undang-Undang Nomor 31 Tahun 2014 tentang Perlindungan Saksi dan Korban dan Perspektif Hukum Pidana Islam. Program Studi Hukum Pidana Islam Institut Agama Islam Syaichona Mohammad Cholil Bangkalan, Madura. Pembimbing: Dr. R. Arif Mulyohadi, S. H., M. Hum. &#13;
+&#13;
+Seorang justice collaborator berperan sebagai kunci penting dalam penegakan hukum. Peran atau fingsi justice collaborator diantaranya untuk membantu aparat penegak hukum untuk mengungkap kasus kejahatan dengan cara memberikan kesaksian dan informasi, sehingga pengembalian aset dari hasil suatu tindak pidana bisa dicapai kepada negara. Sehingga dapat disimpulkan bahwa dengan adanya pelaku kejahatan yang bersedia bekerjasama dengan aparat penegak hukum dapat memudahkan memecahkan kasus kejahatan. Selain itu, tujuan dari penelitian ini untuk mengetahui bagaimana pandangan hukum Islam terhadap sistem penerapan justice collaborator, serta mengetahui perbedaan dan persamaan antara pandangan hukum positif dan hukum islam. &#13;
+&#13;
+Penelitian ini menggunakan metode komparasi normatif dengan pendekatan konseptual, pendekatan kasus, dan pendekatan perundang-undangan. Data yang diperoleh melalui studi pustaka, literatur hukum, Peraturan Perundang-Undangan, serta doktrin dan pandangan Ulama’. Analisis dilakukan guna mengkaji beberapa perbandingan dari sudu pandang hukum positif dan hukum positif terhadap tindakan justice collaborator. &#13;
+&#13;
+Hasil penelitian menunjukkan bahwa dalam sistem peradilan di Indonesia seorang justice collaborator tetap diterima kesaksiannya dengan syarat bukan merupakan pelaku uatama atau otak dari terjadinya tindak pidana berencana, Sebagaimana dijelaskan didalam UU Nomor 31 Tahun 2014. Sementara menurut hukum Islam, ketika seseorang melakukan suatu tindak kejahatan dan ingin dijadikan saksi, maka kesaksian tersebut tidak dapat diterima, karena tidak memenuhi syarat menjadi saksi, yaitu adil. &#13;
+&#13;
+Kata Kunci: Perbandingan, Justice Collaborator, Hukum Pidana Islam.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <official_url>https://petisi.co/perlindungan-hukum-bagi-justice-collaborator-dalam-sistem-peradilan-pidana/ Diakses pada 11 April 2025.  https://quran.nu.or.id/al-hujurat/6</official_url>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>91</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <related_url>
+    <item>
+      <url>https://petisi.co/perlindungan-hukum-bagi-justice- collaborator-dalam-sistem-peradilan-pidana/ Diakses pada 11 April 2025.</url>
+    </item>
+  </related_url>
+  <referencetext>Arif Mulyohadi, Perlindungan Hukum Bagi Jusice Collaborator dalam Sistem Peradilan Pidana, https://petisi.co/perlindungan-hukum-bagi-justice-collaborator-dalam-sistem-peradilan-pidana/ Diakses pada 11 April 2025.</referencetext>
+  <projects>
+    <item>Penelitian</item>
+  </projects>
+</eprint>

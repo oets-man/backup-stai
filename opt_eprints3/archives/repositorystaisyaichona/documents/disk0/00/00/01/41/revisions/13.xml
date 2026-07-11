@@ -1,0 +1,321 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/141">
+  <eprintid>141</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2883">
+      <docid>2883</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4130">
+          <fileid>4130</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2883</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d47462dce2ac28b5508a940b2e753cf7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1536945</filesize>
+          <mtime>2025-06-10 16:26:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2886">
+      <docid>2886</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4137">
+          <fileid>4137</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2886</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c67c01107c1084685d0215fc8aff9566</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375236</filesize>
+          <mtime>2025-06-10 16:26:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2892">
+      <docid>2892</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4149">
+          <fileid>4149</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2892</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>adb6da4502bafc9f16980abb2e685ab8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>422862</filesize>
+          <mtime>2025-06-10 16:27:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2893">
+      <docid>2893</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4151">
+          <fileid>4151</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2893</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>46f19f5eadd2779f9dbcbbab140adceb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>338568</filesize>
+          <mtime>2025-06-10 16:27:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2894">
+      <docid>2894</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4153">
+          <fileid>4153</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2894</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ebd8407abc95058213ba8d6ea6a158ac</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455861</filesize>
+          <mtime>2025-06-10 16:27:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2895">
+      <docid>2895</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4155">
+          <fileid>4155</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2895</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cae3c938e7b13b683eb2d971165eed8e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>207738</filesize>
+          <mtime>2025-06-10 16:27:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2896">
+      <docid>2896</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4157">
+          <fileid>4157</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2896</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>33752e3b582c5dac42e7bb2c613f9890</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1205045</filesize>
+          <mtime>2025-06-10 16:27:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/141/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>141</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>53</userid>
+  <dir>disk0/00/00/01/41</dir>
+  <lastmod>2025-06-10 17:40:37</lastmod>
+  <status_changed>2025-06-10 16:11:37</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/141/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/141/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/141/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/141/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/141/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/141/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/141/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>kholidah</family>
+        <given>faratul</given>
+      </name>
+      <id>faratulkholidah@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>moh</family>
+        <given>mardi</given>
+      </name>
+      <id>mardimoh@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>mohammad</family>
+        <given>ismail</given>
+      </name>
+      <id>ismailmohammad@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahmat</family>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Rahmat(2105068808)</item>
+  </corp_creators>
+  <title>ANALISIS PENGGUNAAN QRIS SEBAGAI ALAT PEMBAYARAN DALAM TRANSAKSI DIGITAL PERSPEKTIF EKONOMI SYARIAH (STUDI KASUS CAFE ARBAN)</title>
+  <ispublished>unpub</ispublished>
+  <keywords>QRIS, transaksi digital, ekonomi syariah, pembayaran non-tunai</keywords>
+  <abstract>QRIS (Quick Response Code Indonesian Standard) sebagai alat pembayaran non-tunai. Penelitian ini dilatarbelakangi oleh urgensi pemahaman terhadap efektivitas dan kesesuaian penggunaan QRIS dalam transaksi digital berdasarkan prinsip ekonomi syariah. Penelitian ini bertujuan untuk menganalisis mekanisme penggunaan QRIS di Cafe Arban serta mengevaluasi implementasinya dari perspektif ekonomi syariah, dengan menjawab dua pertanyaan utama: bagaimana mekanisme penggunaan QRIS dalam transaksi digital dan bagaimana kesesuaiannya dengan prinsip ekonomi syariah.&#13;
+&#13;
+Desain penelitian ini menggunakan metode kualitatif deskriptif dengan pendekatan studi kasus. Data dikumpulkan melalui wawancara, observasi, dan dokumentasi terhadap manajer, karyawan, dan pelanggan Cafe Arban di Bangkalan. Teknik triangulasi digunakan untuk menguji keabsahan data.&#13;
+&#13;
+Hasil penelitian menunjukkan bahwa penggunaan QRIS memberikan kepraktisan dan efisiensi dalam transaksi, terutama bagi pelanggan yang akrab dengan teknologi digital. Namun, tantangan masih ditemukan dalam bentuk keterbatasan akses internet, kebiasaan pelanggan yang lebih menyukai uang tunai, serta rendahnya literasi digital. Dari perspektif ekonomi syariah, QRIS dinilai sesuai selama transaksi dilakukan dengan transparansi, tanpa unsur riba, gharar, dan maisir, sebagaimana diatur dalam fatwa DSN-MUI.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>72</pages>
+  <institution>Intitut agama Islam Syaichona Moh Cholil</institution>
+  <department>S1-Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Anggrean Witanti Putri,Christian Wiradendi Wolor,Marsofiyatil, “Analisis Penerapan Sistem Pembayaran QRIS Pada Kantin Baru Universitas Negeri Jakarta” Jurnal Ekonomi dan Keuangan Islam,Volume 1 no 5 Oktober 2023, https://doi.org/10.61132/santri.v1i5.44 &#13;
+&#13;
+Dwijayanti Andina,dkk.” Manfaat Quick Response Code Indonesian Standard (QRIS) Pada Nasabah Di Bank Jabar Banten (BJB)” Vol. 8, No. 2 Desember 2022, https://doi.org/10.38204/atrabis.v8i2.1155 &#13;
+&#13;
+Fajrul Aqil, “Respon Pengusaha Tentang Fitur Qris Sebagai Media Transaksi Dalam Perspektif Keuangan Syariah Di Kota Watampone”, Vol 3, No 02 (2024), https://doi.org/10.57210/j-ebi.v3i02.309&#13;
+&#13;
+Fathon Hamdan, “Peran Pasar Modal Syariah Dalam Laju Pertumbuhan Ekonomi Di Indonesia” Vol 2, No 1 (2021), https://doi.org/10.15575/km.v2i1.11635&#13;
+&#13;
+Izzan Ahmad dkk, “Konsep Uang Digital Di Aplikasi Dana Perspektif Hukum Ekonomi Syariah” Vol. 01; No. 01; 2022, https://doi.org/10.37968/jhesy.v1i1.199 &#13;
+&#13;
+Irjayayanti Maya “DIGITAL TECHNOLOGY ADOPTION FOR MICRO, SMALL AND MEDIUM ENTERPRISES IN THE CITY OF BANDUNG “, Vol. 6 (2023 , https://doi.org/10.37695/pkmcsr.v6i0.2122 &#13;
+&#13;
+Jayanti Putri,dkk. “Penggunaan Qris Oleh Umkm Sebagai Praktik Usaha Dengan Gaya Hidup Cashless Di Era Digitalisasi” Vol: 2 No: 5 Mei 2024, https://doi.org/10.62504/jimr491 &#13;
+&#13;
+Jayanti Putri, “Penggunaan QRIS Oleh UMKM Sebagai Praktik Usaha Dengan Gaya Hidup Cashless Di Era Digitalisasi”,Vol. 2 No. 5 Mei 2024, https://doi.org/10.62504/jimr491 &#13;
+&#13;
+Laila Nuri Fathul,Yuni Firayanti,Fidia Wulansari” Faktor Yang Mempengaruhi Pedagang Untuk Menggunakan Qris Di Desa Kapur Kabupaten Kubu Raya” Jurnal Riset Ilmu Pertananian Dan Ekonomi. 1(1), 36-41, 2024, https://journal.unukalbar.ac.id/index.php/jripe/article/view/58/11&#13;
+&#13;
+Mufrih Adi Nurhani, “Progresifitas Fatwa dan Regulasi Ekonomi Syariah terhadap Pembangunan Ekonomi Nasional”,Volume 3, No. 2, Agustus 2022, https://doi.org/10.52620/jeis.v1i2.7 &#13;
+&#13;
+Nirwasita Khanza Sutan, Rurin Khairul Jannah, dkk. “Preferensi Mahasiswa Dalam Penggunaan Qris Sebagai Alat Pembayaran Di Kantin Universitas  &#13;
+Pembangunan Nasional Veteran Jakarta” Accounting Student Research Journal, Vol. 3, No. 1, 2024, https://doi.org/10.62108/asrj.v3i1.7276 &#13;
+&#13;
+Norrahman Rezki Akbar “Pembatalan Kontrak Perspektif Hukum Ekonomi Syariah”  Vol. 3 No. 3 (2023), https://doi.org/10.52249/ilr.v3i3.206 &#13;
+&#13;
+Ni Made Puriat, “Efektivitas Penerapan Sistem Pembayaran Quick Response Code Indonesia Standard (QRIS) Pada Umkm Di Kabupaten Karangasem”, Vol. 13 No. 3 (2023) , https://doi.org/10.23887/jiah.v13i3.70942&#13;
+&#13;
+Natasiya Intan, “Efektivitas Penggunaan Quick Response Code Indonesian Standard (Qris) Sebagai Metode Pembayaran Nontunai Bus Trans Mamminasata Di Kota Makassar” (skripsi, universitas muhammadiyah makassar, 2024)&#13;
+&#13;
+Norrahman Rezki Akbar, “Syndrom Pembiayaan Akad Salam Dalam Perbankan Syariah”,Vol. 1 No. 4  April (2024), https://doi.org/10.62421/jibema.v1i4.48 &#13;
+&#13;
+Raco, Metode Penelitian Kualitatif Jenis, Karakteristik, Dan Keunggulannya,( Jakarta: PT Grasindo, Anggota IKAPI),62.&#13;
+&#13;
+Rahman Lina Aulia dkk,”Analisis Transaksi Perbankan Syariah Melalui Sistem Bank Indonesia–Real Time Gross Settlement (Sistem BI-RTGS) Terhadap Pertumbuhan Ekonomi”,vol.6 No.4 Juni 2024, https://doi.org/10.38035/rrj.v6i4.838 &#13;
+&#13;
+Rahmani Zikri, “Penguatan Ekonomi Desa Melalui Penerapan Konsep Ekonomi Syariah Di Desa Kayu Besi, Kecamatan Puding Besar, Kabupaten Bangka” Vol. 10 No. 3 (2023), https://doi.org/10.29303/abdiinsani.v10i3.1063 &#13;
+&#13;
+Rina Anasti, “Analisis Persepsi Pedagang Pada Penggunaan QRIS Sebagai Alat Trans” ( skripsi, UIN, Sumetara timur, 2021)&#13;
+&#13;
+Sartika Putri Surya, “Implementasi Aplikasi Quick Response Code Indonesian Standard (Qris) Pada Nasabah Bank Syariah Indonesia Di Aceh (studi pada bank syariah indonesia kantor cabang daud beureueh 1)” (skripsi, UIN ar-raniry, banda aceh, 2022)&#13;
+&#13;
+Sendalni ALnugralh ALyu, “Pengertialn Walwalncalral” di alkses dalri https://liputaln 6.com/hot/reald/5307945/pengertialn-walwncalral paldal talnggall 21 jalnualri 2024 pukul 22:&#13;
+&#13;
+SEWAGATI, Jurnal Pengabdian Kepada Masyarakat, 7(4), 2023 (e-ISSN:2613-9960) https://doi.org/10.12962/j26139960.v7i4.521 &#13;
+&#13;
+Sugiono, Metode Penelitian Kuantitatif Kualitatif Dan R &amp; D,( Bandung: Alfabelta Bandung. 2016), hlm. 85&#13;
+&#13;
+Siregar Nuzul Ihsan, Saparuddin. “Analisis Implementasi Sistem Pembayaran Quick Respond Indonesia Standard (Qris) Di Pasar Bhakti Kisaran”. Jurnal Darma Agung Volume: 32, Nomor: 2, (2024), April,  https://dx.doi.org.10.46930/ojsuda.v32i2.4279&#13;
+&#13;
+Sugiyono. Metodelogi Penelitialn Kualntitaltif, Kuallitaltif daln R&amp;D. (Balndung: ALlfalbetal. 2016), 33&#13;
+&#13;
+Sugiyono, Metodelogi Penelitialn Kualntitaltif, Kuallitaltif daln R&amp;D. (Balndung: ALlfalbetal. 2016), 225&#13;
+&#13;
+Sugiyono. Metodelogi Penelitialn Kualntitaltif, Kuallitaltif daln R&amp;D. (Balndung: ALlfalbetal. 2016), 33&#13;
+&#13;
+Sugiyono, Metode Penelitian Kuantitatif, Kualitatif, Dan Kombinasi ( mixeld mithods),(bandung,alfabeltaa,2013), 369 Wardhana Zainuddin Iba,Aditya, (Wawancara, Kuesioner&#13;
+&#13;
+Supriadi Supriadi, “Implementasi Prinsip-Prinsip Perbankan Syariah untuk Mempertahankan Loyalitas Nasabah”, Vol 3, No 1 (2020),https://doi.org/10.57210/j-ebi.v3i02.309&#13;
+&#13;
+SUYITNO, Metode Penelitian Kualitatif: Konsep, Prinsip Dan Operasionalnya, (Tulungagung: Akademia Pustaka,2018),82.  Dan Observasi), eureka media aksara, november 2023 anggota ikapi jawa tengah,293&#13;
+&#13;
+Trisna Dewi Ni Made, Ni Made Rai Sukardi “Kekuatan Hukum Tanda Tangan Digital Dalam Pembuktian Sengketa Perdata Menurut Undang-Undang Nomor 11 Tahun 2008 Tentang Informasi Dan Transaksi Elektronik” Vol 6, No 2 (2023), https://doi.org/10.47532/jirk.v6i2.927&#13;
+&#13;
+Wijaya Alif Sukhairi, Raditya Yodha Nugroho, “Penggunaan Metode E-Payment Terhadap Kegiatan Jual Beli Pada Mahasiswa Di Jakarta” JURNALKU Volume 3 No.2, 2023, https://doi.org/10.54957/jurnalku.v3i2.370 &#13;
+&#13;
+Wulandari Septi Tri, “Menelisik Perbedaan Mekanisme Sistem Peer to Peer Lending pada Fintech Konvensional dan Fintech Syariah di Indonesia” , Vol. 1 No. 2: Oktober 2021,   https://doi.org/10.52620/jeis.v1i2.7 &#13;
+&#13;
+Umam Khotibul dkk, “Peran Kpjks Dalam Legislasi Fatwa Dsn-Mui Di Bidang Regulasi Keuangan Syariah”,  Vol 50, No 1 (2021), http://creativecommons.org/licenses/by-nc/4.0</referencetext>
+</eprint>

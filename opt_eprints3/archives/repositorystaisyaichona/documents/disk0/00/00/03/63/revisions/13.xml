@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/363">
+  <eprintid>363</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8771">
+      <docid>8771</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12777">
+          <fileid>12777</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8771</objectid>
+          <filename>pendahuluan faiqqqq.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>943650088838843ce80871f1a72397cf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3917483</filesize>
+          <mtime>2025-07-11 08:27:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/1/pendahuluan%20faiqqqq.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan faiqqqq.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8777">
+      <docid>8777</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12784">
+          <fileid>12784</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8777</objectid>
+          <filename>Bab 1 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>56f02bc16a74162a6f8810ffef3d2c5d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2344325</filesize>
+          <mtime>2025-07-11 08:30:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/2/Bab%201%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 1 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8778">
+      <docid>8778</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12786">
+          <fileid>12786</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8778</objectid>
+          <filename>Bab 2 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>027f51efcb5e8cf42e897742d4fa02b8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2633239</filesize>
+          <mtime>2025-07-11 08:30:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/3/Bab%202%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 2 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8779">
+      <docid>8779</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12788">
+          <fileid>12788</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8779</objectid>
+          <filename>Bab 3 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>05f52851be11e9717973cf8ef529ad9b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2390340</filesize>
+          <mtime>2025-07-11 08:31:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/4/Bab%203%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 3 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8780">
+      <docid>8780</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12790">
+          <fileid>12790</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8780</objectid>
+          <filename>Bab 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7f53218308f2bc0c576d8ad81c0f660a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2543469</filesize>
+          <mtime>2025-07-11 08:31:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/5/Bab%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8781">
+      <docid>8781</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12792">
+          <fileid>12792</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8781</objectid>
+          <filename>Bab 5 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3007a346dff0d0d056e92fc97b2d9c60</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2339141</filesize>
+          <mtime>2025-07-11 08:31:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/6/Bab%205%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 5 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8782">
+      <docid>8782</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12794">
+          <fileid>12794</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8782</objectid>
+          <filename>LAMPIRAN FAIQ.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ebf07a004fb64b457c82723913230c5e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3642741</filesize>
+          <mtime>2025-07-11 08:31:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/363/7/LAMPIRAN%20FAIQ.pdf</url>
+        </file>
+      </files>
+      <eprintid>363</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN FAIQ.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>133</userid>
+  <dir>disk0/00/00/03/63</dir>
+  <datestamp>2025-07-11 08:48:14</datestamp>
+  <lastmod>2025-07-11 08:48:14</lastmod>
+  <status_changed>2025-07-11 08:48:14</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/363/1/pendahuluan%20faiqqqq.pdf|/style/images/fileicons/text.png;/id/eprint/363/2/Bab%201%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/363/3/Bab%202%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/363/4/Bab%203%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/363/5/Bab%204.pdf|/style/images/fileicons/text.png;/id/eprint/363/6/Bab%205%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/363/7/LAMPIRAN%20FAIQ.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Aulan Romadhan</family>
+        <given>Faiq</given>
+      </name>
+      <id>faiqar071102@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Rofi'i</family>
+        <given>Muhammad</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Mutmainnah</family>
+        <given>Mutmainnah</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Ali Ghofir</family>
+        <given>Muhammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Muhammad rofi'i (2121049006)</item>
+  </corp_creators>
+  <title>Peran Program Lajnah Turots Ilmi Lil Madrasah Al-Ma'arif (TIEMAS) dalam Meningkatkan Maharah Kitabah Bahasa Arab di Pondok Pesantren Syaichona Moh. Cholil Bangkalan Tahun Ajaran 2024-2025&#13;
+&#13;
+دور برنامج لجنة التراث العلمي للمدرسة المعارف (TIEMAS) في تحسين مهارة الكتابة باللغة العربية في معهد شيخنا محمّد خليل بنكلان سنة الدراسية 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <abstract>ملخص البحث&#13;
+      فائق أولا رمضان، دور برنامج لجنة التراث العلمي للمدرسة المعارف شيخنا محمّد خليل (TIEMAS) في تحسين مهارة الكتابة اللغة العربية بمعهد شيخنا محمّد خليل بنكلان سنة الدراسة ٢٠٢٤–٢٠٢٥. المشرف محمّد رافعي الماجستير. الكلمات الأساسية: لجنة التراث العلمي للمدرسة المعارف شيخنا محمّد خليل (TIEMAS) ، مهارة الكتابة، طلاب المعهد، تطوير مهارة الكتابة.&#13;
+	تُعَدُّ مهارة الكتابة باللغة العربية في أوساط الطلبة (الطلبة الدينيين/الطلبة في المعاهد الإسلامية) لا تزال ضعيفة نسبيًّا. وهناك عوامل كثيرة تؤثر في هذا الضعف، منها: اعتماد طرق التدريس التقليدية، وقلّة التمارين الكتابية المنهجية، ونقص الوسائل الداعمة المناسبة، وقلّة الوسائل التي تتيح للطلبة تنمية مهاراتهم الكتابية بشكل عملي ومستمر. ولمواجهة هذه التحديات، جاءت لجنة التراث العلمي في مدرسة المعارف ببرامج متعددة، كدورات تدريبية في الكتابة، ونشر النشرات أو مجلات الطلبة، لتكون وسيلة فعّالة في تحسين مهاراتهم الكتابية، سواء من ناحية القواعد اللغوية، أو أسلوب الكتابة، أو فهم محتوى النصوص.&#13;
+	منهجية هذا البحث نوعية، وتعتمد على الملاحظة والمقابلة وتحليل الوثائق. وقد أظهرت النتائج الدور المهم الذي تؤديه لجنة التراث العلمي من خلال التدريب، والمرافقة، والتكليفات الكتابية المنظّمة، مما كان له أثر إيجابي في تنمية مهارات الكتابة والتحصيل الأكاديمي لدى الطلبة.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaikhona Muhammad Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

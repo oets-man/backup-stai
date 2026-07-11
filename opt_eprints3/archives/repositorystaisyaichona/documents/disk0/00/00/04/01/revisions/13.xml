@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/401">
+  <eprintid>401</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10031">
+      <docid>10031</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14814">
+          <fileid>14814</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10031</objectid>
+          <filename>PENDAHULUAN .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1ffde42e3fa5de0cd00e86a524cff7db</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1438222</filesize>
+          <mtime>2025-07-17 08:30:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/1/PENDAHULUAN%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10032">
+      <docid>10032</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14816">
+          <fileid>14816</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10032</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1fd31dae9f02211a11fbc080391f2f2f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1032727</filesize>
+          <mtime>2025-07-17 08:30:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10033">
+      <docid>10033</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14818">
+          <fileid>14818</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10033</objectid>
+          <filename>BAB II (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>df16aab8c2263ea7e1af27f0c692632a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1422239</filesize>
+          <mtime>2025-07-17 08:30:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/3/BAB%20II%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10034">
+      <docid>10034</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14820">
+          <fileid>14820</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10034</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>de9c8f898bb2da6430936f130ec923ed</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>961578</filesize>
+          <mtime>2025-07-17 08:30:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10035">
+      <docid>10035</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14822">
+          <fileid>14822</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10035</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>15c3bcb178711bdf28fe5c965445d373</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1200671</filesize>
+          <mtime>2025-07-17 08:31:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10036">
+      <docid>10036</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14824">
+          <fileid>14824</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10036</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5f76962f2c832c151581f64b66203a00</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>951711</filesize>
+          <mtime>2025-07-17 08:31:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10037">
+      <docid>10037</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14826">
+          <fileid>14826</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10037</objectid>
+          <filename>LAMPIRAN .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fc6618b299232f6377ad35abd6cbf0d4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1600863</filesize>
+          <mtime>2025-07-17 08:31:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/401/7/LAMPIRAN%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>401</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>135</userid>
+  <dir>disk0/00/00/04/01</dir>
+  <lastmod>2025-07-17 08:54:27</lastmod>
+  <status_changed>2025-07-17 08:29:50</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/401/1/PENDAHULUAN%20.pdf|/style/images/fileicons/text.png;/id/eprint/401/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/401/3/BAB%20II%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/401/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/401/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/401/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/401/7/LAMPIRAN%20.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>IRFAN</family>
+        <given>MANAHILUL</given>
+      </name>
+      <id>manahilulirfan69@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>IRFAN</family>
+        <given>MANAHILUL</given>
+      </name>
+      <id>manahilulirfan69@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <id>manahilulirfan69@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Abdus Shomad(2114037701)</item>
+  </corp_creators>
+  <title>تحليل تطبيق طريقة السروكان في تحسين جودة قراءة  الكتب التراث&#13;
+ لدى طلاب صف التخصص في معهد شيخنا محمد خليل بنكلان&#13;
+سنة الدراسة 2024-2025(ANALISIS PENERAPAN METODE SOROGAN DALAM MENINGKATKAN KUALITAS BACAAN KITAB KUNING SANTRI DI KELAS TAHOSSUS PONDOK PESANTREN SYAICHONA CHOLIL BANGKALAN TAHUN AJARAN 2024-2025)</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+    <item>LA</item>
+    <item>LD</item>
+  </subjects>
+  <keywords>Metode Sorogan, Bacaan Kitab Kuning</keywords>
+  <abstract>Manahilul Irfan&#13;
+11602210011&#13;
+Analisis Penerapan Metode Sorogan dalam Meningkatkan Kualitas Bacaan Kitab Kuning pada Santri Kelas Tahassus di Ma'had Syaikhuna Muhammad Khalil Bangkalan Tahun Ajaran 2024–2025&#13;
+Penelitian Ilmiah&#13;
+Jurusan Pendidikan Bahasa Arab&#13;
+Fakultas Tarbiyah&#13;
+Universitas Islam Syaikhona Muhammad Khalil Bangkalan&#13;
+Dosen Pembimbing: Abdul Shomad, M.A.&#13;
+&#13;
+Kata Kunci: Metode Sorogan, Kitab Kuning, Kualitas Bacaan, Santri Tahassus, Pesantren&#13;
+&#13;
+Penelitian ini bertujuan untuk menganalisis penerapan metode sorogan dalam meningkatkan kualitas bacaan kitab kuning pada santri kelas tahassus di Ma'had Syaikhona Khalil Bangkalan. Metode sorogan merupakan salah satu metode pembelajaran tradisional yang menekankan interaksi langsung antara santri dan ustadz dalam membaca dan memahami teks-teks klasik berbahasa Arab. Penelitian ini menggunakan pendekatan kualitatif jenis studi kasus. Pengumpulan data dilakukan melalui observasi, wawancara mendalam, dan dokumentasi.&#13;
+&#13;
+Hasil penelitian menunjukkan bahwa penerapan metode sorogan di kelas tahassus memberikan kontribusi besar dalam meningkatkan kemampuan membaca kitab kuning, khususnya dalam hal ketepatan harakat, pemahaman struktur nahwu dan sharaf, serta penafsiran makna teks. Sesi sorogan memberikan kesempatan bimbingan individual secara intensif, di mana ustadz dapat langsung membetulkan kesalahan dan menjelaskan isi teks dalam konteksnya. Meskipun terdapat beberapa tantangan seperti keterbatasan waktu dan kesiapan santri, terbukti bahwa metode ini efektif dalam meningkatkan kualitas bacaan. Penelitian ini menyimpulkan bahwa metode sorogan tetap relevan untuk diterapkan secara berkelanjutan demi menjaga warisan keilmuan pesantren dan meningkatkan kompetensi santri dalam membaca kitab kuning.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>77</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+ &#13;
+Buku dan Literatur:&#13;
+Al-Attas, S. M. N. (1980). Islam and Secularism. Kuala Lumpur: ISTAC.&#13;
+&#13;
+Arifin, Z. (2012). Evaluasi Pembelajaran: Prinsip, Teknik, dan Prosedur. Bandung: PT Remaja Rosdakarya.&#13;
+&#13;
+Azra, A. (1999). Esei-esei Intelektual Muslim dan Pendidikan Islam. Jakarta: Logos Wacana Ilmu.&#13;
+&#13;
+Bashori, K. (2018). Kitab Kuning dan Tradisi Pesantren: Dinamika Pendidikan Islam di Indonesia. Yogyakarta: LKiS.&#13;
+&#13;
+Djunaidi, M. (2017). Metode Sorogan dalam Pendidikan Islam Tradisional. Malang: UIN-Maliki Press.&#13;
+&#13;
+Hamzah, B. (2014). Metode Pengajaran Kitab Kuning. Jakarta: Kencana Prenada Media.&#13;
+&#13;
+Madjid, N. (2000). Bilik-Bilik Pesantren: Sebuah Potret Perjalanan. Jakarta: Dian Rakyat.&#13;
+&#13;
+Moleong, L. J. (2017). Metodologi Penelitian Kualitatif. Bandung: PT Remaja Rosdakarya.&#13;
+&#13;
+Zuhri, S. (2006). Tradisi Pesantren: Studi tentang Pandangan Hidup Kiai. Jakarta: LP3ES.&#13;
+Azra, A. (2012). Tradisi Pesantren: Studi Tentang Perkembangan Pendidikan Islam di Indonesia. Jakarta: Prenada Media.&#13;
+&#13;
+Fauzi, Ahmad. (2018). "Strategi Pengajaran Kitab Kuning di Pesantren Salafiyah: Studi Kasus di Pesantren Darussalam, Ciamis." Jurnal Pendidikan Islam, 6(1), 45-59.&#13;
+&#13;
+Hadi, Syamsul. (2017). "Penerapan Metode Sorogan di Pondok Pesantren Al-Falah Surabaya." Jurnal Ilmu Pendidikan Islam, 5(2), 90-104.&#13;
+&#13;
+Haedari, H. M., dkk. (2010). Metodologi Pembelajaran Pesantren: Kajian Tradisional dan Modernisasi Pendidikan Islam. Bandung: Mizan.&#13;
+&#13;
+Hidayah, Nurul. (2019). "Efektivitas Pembelajaran Kitab Kuning di Pesantren Modern." Jurnal Pendidikan Islam Kontemporer, 7(1), 33-47.&#13;
+&#13;
+Murtadho, A. (2015). "Efektivitas Metode Sorogan dalam Pembelajaran Kitab Kuning di Pesantren X Jawa Timur." Jurnal Studi Islam Tradisional, 4(3), 123-140.&#13;
+&#13;
+Rahmawati, Siti. (2020). "Peran Metode Sorogan dalam Meningkatkan Pemahaman Fikih pada Santri Kelas Lanjutan di Pesantren Al-Munawir Yogyakarta." Jurnal Fikih dan Pendidikan Islam, 8(1), 67-81.&#13;
+&#13;
+Usuluddin, Win. (2005). Model Pembelajaran di Pesantren Salafiyah. Yogyakarta: Pustaka Pesantren.&#13;
+&#13;
+Zainuddin. (2021). "Penerapan Pembelajaran Kitab Kuning pada Pesantren Berbasis Digital di Era Modern." Jurnal Teknologi dan Pendidikan Islam, 9(2), 50-72.&#13;
+&#13;
+&#13;
+Artikel dan Jurnal:&#13;
+Fauzi, A. (2020). "Efektivitas Metode Sorogan dalam Meningkatkan Kemampuan Membaca Kitab Kuning Santri." Jurnal Pendidikan Islam, 15(2), 123-135.&#13;
+&#13;
+Haryono, M. (2018). "Analisis Pemahaman Santri terhadap Kitab Kuning melalui Metode Bandongan dan Sorogan." Jurnal Studi Islam dan Pesantren, 10(1), 45-59.&#13;
+&#13;
+Rahmawati, D. (2019). "Kendala dan Solusi dalam Penerapan Metode Sorogan di Pesantren Salaf." Tarbiyah: Jurnal Pendidikan Islam, 7(3), 87-98.&#13;
+&#13;
+Zainuddin, M. (2021). "Peran Kelas Tahassus dalam Meningkatkan Pemahaman Kitab Kuning di Pesantren Modern dan Salaf." Jurnal Pendidikan Pesantren, 9(4), 67-82.&#13;
+&#13;
+Dokumen dan Arsip:&#13;
+Pondok Pesantren Syaichona Cholil Bangkalan. (2022). Profil dan Program Pendidikan Pesantren. Bangkalan: Arsip Pesantren.&#13;
+&#13;
+Kementerian Agama Republik Indonesia. (2019). Pedoman Pendidikan Pesantren. Jakarta: Direktorat Jenderal Pendidikan Islam.&#13;
+&#13;
+Sumber Online:&#13;
+Kemenag.go.id. (2020). "Metode Sorogan: Tradisi Pembelajaran Klasik Pesantren." Diakses dari https://www.kemenag.go.id.&#13;
+&#13;
+Liputan6.com. (2022). "Kelas Tahassus dan Metode Pembelajaran Pesantren." Diakses dari https://www.liputan6.com.</referencetext>
+</eprint>

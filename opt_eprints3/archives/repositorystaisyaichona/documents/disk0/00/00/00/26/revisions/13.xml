@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/26">
+  <eprintid>26</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/65">
+      <docid>65</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/160">
+          <fileid>160</fileid>
+          <datasetid>document</datasetid>
+          <objectid>65</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8e85b22b3cf240d83cff11c821730380</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1342064</filesize>
+          <mtime>2025-05-30 08:09:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/66">
+      <docid>66</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/162">
+          <fileid>162</fileid>
+          <datasetid>document</datasetid>
+          <objectid>66</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>819ccd505831c1fe6cf483dbf367ea81</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>461463</filesize>
+          <mtime>2025-05-30 08:10:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/67">
+      <docid>67</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/166">
+          <fileid>166</fileid>
+          <datasetid>document</datasetid>
+          <objectid>67</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>63e145a4ea09cb68a90922b5d19039ae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>691416</filesize>
+          <mtime>2025-05-30 08:24:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/68">
+      <docid>68</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/168">
+          <fileid>168</fileid>
+          <datasetid>document</datasetid>
+          <objectid>68</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4101344012d83c3b4254b2b34a3cc1a4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>674647</filesize>
+          <mtime>2025-05-30 08:28:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/69">
+      <docid>69</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/170">
+          <fileid>170</fileid>
+          <datasetid>document</datasetid>
+          <objectid>69</objectid>
+          <filename>BABIV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>995f137bda15a41a881336150a000258</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>933463</filesize>
+          <mtime>2025-05-30 08:32:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/5/BABIV.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BABIV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/70">
+      <docid>70</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/172">
+          <fileid>172</fileid>
+          <datasetid>document</datasetid>
+          <objectid>70</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cd598de4a2d71966cf55f6bb3d5198e4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>439689</filesize>
+          <mtime>2025-05-30 08:32:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/71">
+      <docid>71</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/174">
+          <fileid>174</fileid>
+          <datasetid>document</datasetid>
+          <objectid>71</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a3a3cca4bbda87530700d58111a3c8dd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1216866</filesize>
+          <mtime>2025-05-30 08:34:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/26/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>26</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>17</userid>
+  <dir>disk0/00/00/00/26</dir>
+  <lastmod>2025-05-30 08:57:21</lastmod>
+  <status_changed>2025-05-30 08:57:21</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/26/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/26/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/26/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/26/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/26/5/BABIV.pdf|/style/images/fileicons/text.png;/id/eprint/26/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/26/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>rohmah</family>
+        <given>anisatur</given>
+      </name>
+      <id>anisaturrohmah35@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>indri paramithasari (2113058704)</item>
+  </corp_creators>
+  <title>PENGARUH LITERASI KEUANGAN TERHADAP PENGELOLAAN KEUANGAN PERSPEKTIF EKONOMI SYARI'AH PONDOK PESANTREN DARUSSALAM DESA LANGKAP KECAMTAN BURNEH KABUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HG</item>
+    <item>HJ</item>
+  </subjects>
+  <keywords>Literasi Keuangan, Pengelolaan keuangan, Ekonomi syariah, Pondok Pesantren Darussalam Putri Desa Langkap Burneh</keywords>
+  <abstract>Abstract&#13;
+This study examines the influence of financial literacy on the financial management of the Islamic economic perspective of the Darussalam Putri Islamic Boarding School in Langkan Burmeh Village. The research method used is a quantitative research type with a sample of 60 and the data collection technique in the study was carried out by observation and questionnaires. Data analysis used is descriptive analysis, simple linear regression test, determination test and hypothesis test. The results of the study on the influence of financial literacy on the financial management of the Islamic boarding school in the perspective of Islamic economics, obtained the results of the financial literacy variable (X) t count value of 6.552&gt; t table value of 1.67065 and a significant value of 0.000 &lt;0.05, then Ho is rejected and Ha is accepted. This means that there is an influence of financial literacy (X) on financial management (Y). Based on the results of the calculation of the square determination coefficient or R square of 0.652. Thus it can be explained that financial literacy (X) has an effect on financial management (Y) on female students of the Darussalam Islamic Boarding School in Langkap Village, Burneh District, Bangkalan Regency. This study reveals that female students who have good financial literacy are influenced by various factors, including knowledge of finance, including general knowledge of personal finance. When an individual has a lot of knowledge about things related to finance, this knowledge is used as a factor for good financial management.&#13;
+&#13;
+Keywords: Financial Literacy. Financial Management, Sharia Economics, Darussalam Putri Islamic Boarding School, Langkap Burneh Village&#13;
+&#13;
+Abstrak&#13;
+Penelitian ini mengkaji pengaruh literasi keuangan terhadap pengelolaan keuangan perspekrif ekonomi syariah pondok pesantren Darussalam putri Desa Langkap Burneh. Metode penelitian yang digunakan adalah jenis penelitian kuantitatif dengan sampel 60 dan Teknik pengumpulan data dalam penelitian dilakukan dengan observasi dan kuensioner Analisis data yang digunakan adalah analisis deskriptif uji regersi linear sederhana uji determinasi dan uji hipotesis. Hasil penelitian pengaruh literasi keuangan terhadap pengelolaan keuangan pondok dalam perspektif ekonomi syariah, diperoleh hasil variabel literasi keuangan (X) nilai thitung sebesar 6,552 &gt; nilai ttabel 1,67065 dan nilai signifikan 0,000 &lt; 0,05, maka dinyatakan H0 ditolak dan Ha diterima. Artinya terdapat pengaruh literasi keuangan (X) terhadap pengelolaan keuangan (Y). Berdasarkan hasil bperhitungan koefiisien determinasi square atau R square sebesar 0,652. Dengan begitu dapat dijelaskan bahwa literasi keuangan (X) berpengaruh terhadap pengelolaan keungan (Y) pada santriwati pondok pesantren Darussalam Desa Langkap Kecamtan Burneh Kabupaten Bangkalan. Penelitian ini mengungkapkan bahwasanya santriwati yang memiliki literasi keuangan yang baik maka dilatar belakangi oleh berbagai macam faktor diantaranya adalah faktor pengetahuan mengenai keuangan diantaranya pengatahuan umum keuangan pribadi, ketika seseorang individu memiliki banyak pengetahuan mengenai hal-hal yang berkaitan dengan keuangan, maka pengetahuan tersebut dijadikan salah satu faktor untuk pengelolaan keuangan dengan baik.&#13;
+&#13;
+Kata kunci: Literasi Keuangan, Pengelolaan Keuangan, Ekonomi Syari’ah, Ponndok Pesantren Darussalam Putri Desa Langkap Burneh.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>reposity.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>Ekonomi syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

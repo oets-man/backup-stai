@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/114">
+  <eprintid>114</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2162">
+      <docid>2162</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3127">
+          <fileid>3127</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2162</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1de95169dbbcbaea109b1cddafb9d32d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1294070</filesize>
+          <mtime>2025-06-10 01:12:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2163">
+      <docid>2163</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3129">
+          <fileid>3129</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2163</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>141367e87ada9623b5460f19a1d3e5a2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>332240</filesize>
+          <mtime>2025-06-10 01:13:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2164">
+      <docid>2164</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3131">
+          <fileid>3131</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2164</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>21285b97e6c59c38d1c1d080bbbb9687</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>536017</filesize>
+          <mtime>2025-06-10 01:13:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2165">
+      <docid>2165</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3133">
+          <fileid>3133</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2165</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3ab2dcd4e51d5ed9b2b53fa949a0bc6f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>465374</filesize>
+          <mtime>2025-06-10 01:14:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2166">
+      <docid>2166</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3135">
+          <fileid>3135</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2166</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2e18d4358510750311e5145c7b36c948</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>759202</filesize>
+          <mtime>2025-06-10 01:14:08</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2167">
+      <docid>2167</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3137">
+          <fileid>3137</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2167</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>86b864bed45838f11456572eac1556fb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>226403</filesize>
+          <mtime>2025-06-10 01:14:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2168">
+      <docid>2168</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3139">
+          <fileid>3139</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2168</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7edc121455ebbb978849036f23e411b9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2009412</filesize>
+          <mtime>2025-06-10 01:14:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/114/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>114</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>46</userid>
+  <dir>disk0/00/00/01/14</dir>
+  <datestamp>2025-06-10 01:57:00</datestamp>
+  <lastmod>2025-06-10 01:57:00</lastmod>
+  <status_changed>2025-06-10 01:57:00</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/114/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/114/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/114/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/114/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/114/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/114/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/114/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Hasanah</family>
+        <given>Nurul</given>
+      </name>
+      <id>nurulhasanahzw123@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Qomaruzzaman (2101089101)</item>
+  </corp_creators>
+  <title>فعالية طريقة التعلم التعاوني لترقية مهارة الكلام&#13;
+لدى طلاب الصف السابع في المدرسة المتوسطة الإسلامية الحكومية بنكلان&#13;
+سنة الدراسة 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>التعلم التعاوني، مهارة الكلام</keywords>
+  <abstract>لا تزال مهارة الكلام لدى طلاب الصف السابع في المدرسة المتوسطة الإسلامية الحكومية بنكلان يوجهون صعوبات في فهم اللغة العربية خاصة فيما يتعلق بمهارة الكلام، والملل، وطريقة التعلم غير الفعالية وغير التفا علية والرتيبة، مما يتطلب استخدام طريقة التعلم التعاوني كبديل فعال لتحسين مهارة الكلام باللغة العربية. يهدف هذا البحث إلى قياس فعالية طريقة التعلّم التعاوني لترقية مهارة الكلام لدى طلاب الصف السابع في المدرسة المتوسطة الإسلامية الحكومية بنكلان. ينتمي هذا البحث إلى البحث الكمّي، باستخدام التصميم التجريبي من خلال اختبار قبلي وبعدي لمجموعة واحدة، وتم تحليل البيانات باستخدام اختبار (T-Test) عبر برنامج  SPSS . أظهرت نتائج هذا البحث أنّ طريقة التعلم التعاوني فعّالة في ترقية مهارة الكلام لدى طلاب الصف السابع في المدرسة المتوسطة الإسلامية الحكومية بنكلان. وقد انعكس ذلك من خلال تحسن ملحوظ في المفردات والطلاقة والفهم بعد تطبيق هذه الطريقة. كما بيّنت نتائج اختبار (T-Test) وجود فروق ذات دلالة إحصائية بين نتائج الاختبار القبلي والبعدي (Sig. &lt; 0.05)، مما يدل على فعالية الطريقة بشكل واضح.كشفت نتائج اختبار (T-Test) أن القيمة المحسوبة (t = 53.587) تفوق بدرجة كبيرة القيمة الجدولية (2.045) عند مستوى دلالة 0.05، مع قيمة احتمالية (p-value) أقل من 0.05، مما يدل على وجود تأثير حقيقي وليس ناتجًا عن الصدفة. كما بلغ معامل الثبات (كرونباخ ألفا) 0.807، متجاوزًا الحد الأدنى المقبول وهو 0.6، ما يعكس مصداقية أداة البحث. وأظهرت اختبارات الصلاحية أن جميع البنود تجاوزت قيمة (r) الجدولية (0.361)، مما يثبت صلاحية البنود المستخدمة.&#13;
+أما اختبار (Kolmogorov-Smirnov) فقد بيّن أن البيانات تتبع التوزيع الطبيعي (Sig. = 0.200)، مما أتاح تطبيق التحليل الإحصائي الاستنتاجي. وبناء على هذه النتائج، يمكن الاستنتاج أنّ طريقة التعلم التعاوني فعالة ومناسبة لترقية مهارة الكلام لدى طلاب الصف السابع.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>84</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

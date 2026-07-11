@@ -1,0 +1,286 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/251">
+  <eprintid>251</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5905">
+      <docid>5905</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8440">
+          <fileid>8440</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5905</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a638db843265d7d960bf8f7c492364e8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1323703</filesize>
+          <mtime>2025-07-03 03:46:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5906">
+      <docid>5906</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8442">
+          <fileid>8442</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5906</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4711a496ce5a40be1cc41b6254f9c58c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>216573</filesize>
+          <mtime>2025-07-03 03:46:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5907">
+      <docid>5907</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8444">
+          <fileid>8444</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5907</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bb8ad0a4bde1e2c2c0fc1c19d1b8cdc0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>404043</filesize>
+          <mtime>2025-07-03 03:47:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5908">
+      <docid>5908</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8446">
+          <fileid>8446</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5908</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>20ae6849014dc34ac4c501f74cd3172c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>222932</filesize>
+          <mtime>2025-07-03 03:47:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5909">
+      <docid>5909</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8448">
+          <fileid>8448</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5909</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b9f928d207bd6fc4842078ad68b48b49</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>365932</filesize>
+          <mtime>2025-07-03 03:47:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5910">
+      <docid>5910</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8450">
+          <fileid>8450</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5910</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c5b13823150157ebd12fd27524cb271c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>65867</filesize>
+          <mtime>2025-07-03 03:47:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5911">
+      <docid>5911</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8452">
+          <fileid>8452</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5911</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1ad661f29a6fc78b1a21c3e4711e5cc3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>319644</filesize>
+          <mtime>2025-07-03 03:48:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/251/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>251</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>76</userid>
+  <dir>disk0/00/00/02/51</dir>
+  <datestamp>2025-07-03 07:41:24</datestamp>
+  <lastmod>2025-07-03 07:41:24</lastmod>
+  <status_changed>2025-07-03 07:41:24</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/251/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/251/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/251/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/251/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/251/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/251/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/251/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Muzakki</family>
+        <given>Muzakki</given>
+      </name>
+      <id>Rinoobii14@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Kuswadi</family>
+        <given>Kuswadi</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>iparamithasari@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahmat</family>
+        <given>Rahmat</given>
+      </name>
+      <id>rahmatullah.albaweany@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Rahmat (2105068808)</item>
+  </corp_creators>
+  <title>ANALISIS MANAJEMEN PERSEDIAAN BARANG DALAM MENINGKATKAN EFISIENSI TOKO ARCOM MANDIRI SEJAHTERA DI NILAM BANGKALAN PERSPEKTIF EKONOMI SYARIAH</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>AC</item>
+  </subjects>
+  <keywords>inventory management, store efficiency, Islamic economics</keywords>
+  <abstract>Muzakki, 2025, NIM: 11629210027. Analisis manajemen persediaan barang dalam meningkatkan efisiensi toko Arcom Mandirisejahtera di nilam bangkalan perspektif ekonomi syariah.Program Studi Ekonomi Syari’ah Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan Madura. Pembimbing: Rahmat, S.sy., M.H&#13;
+&#13;
+		Kata kunci: manajemen persediaan barang, efisiensi toko, ekonomi syariah&#13;
+Manajemen persediaan yang efektif sangat penting dalam meningkatkan efisiensi toko. Dengan pengelolaan persediaan yang baik, toko dapat mengurangi biaya penyimpanan, menghindari kerugian akibat barang rusak atau kedaluwarsa, dan meningkatkan kepuasan pelanggan. Dengan menerapkan manajemen persediaan yang efektif, toko dapat meningkatkan efisiensi operasional, mengurangi biaya, meningkatkan kepuasan pelanggan, dan pada akhirnya meningkatkan kemampuan menghasilkan keuntungan. Tujuan penelitian ini adalah untuk menjelaskan bagaimana analisis manajemen persediaan dalam meningkatkan efisiensi toko Arcom Mandiri Sejahtera dan analisis manajemen persediaan dalam meningkatkan efisiensi toko dalam perspektif ekonomi syariah.&#13;
+	Desain penelitian ini adalah penelitian kualitatif dengan pendekatan studi lapangan.  Subjek penelitain adalah pemilik toko Arcom Mandiri Sejahtera, karyawan dan konsumen. metode penelitiannya menggunakan snowball sampling.  Metode pengumpulan datanya dilakukan dengan wawancara, observasi dan dokumentasi. Analisis datanya menggunakan deskriptif kualitatif dengan tahapan orientasi, tahap reduksi, tahap seleksi. sedangkan pengecekan keabsahannya menggunakan triagulasi sumber, triagulasi teknik, triagulasi waktu&#13;
+	Hasil penelitian menunjukkan bahwasannya Manajemen persediaan dalam meningkatkan efisiensi toko pada toko Arcom Mandiri Sejahtera menggunakan manajemen persediaan dengan buku stok agar persediaan pada toko tersebut teratur jadi menghindari kelebihan stok yang akan menyebabkan kerugian. Manajemen persediaan sangat penting karena memastikan ketersediaan barang, menghindari kekurangan stok dan mengurangi biaya penyimpanan. Dengan manajemen persediaan yang baik, toko dapat menjaga kelancaran operasional, memenuhi permintaan pelanggan dan meningkatkan efisiensi toko. Manajemen persediaan dalam meningkatkan efisiensi toko Arcom Mandiri Sejahtera sesuai dangan ketentuan yang ada didalam ekonomi syariah, yaitu  menghindari praktik riba dalam pembelian dan penjualan. Disamping itu, toko Arcom sangat  memperhatikan kualitas barang kepada pelanggan dan juga pelayanan yang baik dan kejujuransehingga pelanggan merasa puas dan nyaman untuk belanja di toko Arcom</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>76</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+Aditama, Angger, Roni Pengantar Manajemen: Teori Dan Aplikasi ( Malang: AE Publishing, 2020 ). &#13;
+Bachtiar, MendesainPenelitian Hukum ( yogyakarta: CV Budi Utama, 2021 ),&#13;
+Endang, Apriati Prihatini DKK, Azaz-Azaz Manajemen ( Yogyakarta: CV. ISTANA AGENCY, 2021 ), &#13;
+Penyusun, Tim PPKI LP2M STAIS, Pedoman penulisan Skripsi Stai Syaichona Moh Cholil Bangkalan ( Bangkalan: Lembaga penelitian pengabdian Masyarakat (LP2M), 2024) &#13;
+&#13;
+Subagyo, Agus dan Indra kristiani, Metodologi Penelitian kualitatif (Garut: CV Aksara Global Akademia, 2021), 120&#13;
+&#13;
+Sugiyono, Metode PenelitianKuantitatif, Kualitatif, Dan Kombinasi(mixed mithods),(Bandung, Alfabeta,2016).&#13;
+Sugiyono. MetodelogiPenelitianKuantitatif, Kualitatif dan R&amp;D. (Bandung: Alfabeta. 2016).&#13;
+Felicita, Bella Rambitan Jacky S.B., Sumarauw Arrazi H. Jan, “Analisis Penerapan Manajemen Persediaan Pada Cv. Indospice Manado,” EMBAvol 06, no 03, (Juli,2018): 1449,  https://doi.org/10.35794/emba.6.3.2018.20228&#13;
+Gesi, Burhanudin, Rahmat Laan, Fauziyah Lamaya, “ Manajemen Dan Eksekutif,” manajemen 03, no 02 ( Oktober2019 ).&#13;
+Hadi, Nuryan , Uswah Hasanah,” Analisis Manajemen Persediaan Barang Dagangan Dalam Perspektif Etika Bisnis Islam Pada Medan Mart,” AKMAMI 03, No.03 ( 2022 ).&#13;
+Aprilianti Wanda, diaksesdarihttps://monologis.id/manajemen-persediaan-dalam-perspektif-keuangan-syariah pada tanggal 07 Mei 2025 pukul 22:20&#13;
+&#13;
+Ayu, Anugrah Sendani, “PengertianWawancara” di aksesdari https://liputan 6.com/hot/read/5307945/pengertian-wawncara pada tanggal 21 Januari 2024 pukul 22:06&#13;
+Herawati, Nuryan “Persediaan Barang: Pengertian, Jenis, dan Metode Penilaiannya,”kledo, diaksesdarihttps://kledo.com/blog/persediaan- &#13;
+barang-pengertian-jenis-dan-metode-penilaiannya/ pada tanggal 02 Januari 2025 pukul 04:41 WIB&#13;
+Pintu Blog, Pengertian Manajemen Persediaan, Metode dan Faktor yang MempengaruhiDi akses dari https://pintu.co.id/blog/manajemen-persediaan pada tanggal 19 Februari 2025 Jam 00:07&#13;
+&#13;
+PPM SoM, Manajemen persediaan: pengertian, fungsi dan contoh, diakses dari https://ppmschool.ac.id/manajemen-persediaan/&#13;
+&#13;
+Syarif Ahmad, diakses dari https://idmetafora.com/news/read/3425/Manajemen-Persediaan-Strategi-Efektif-untuk-Meningkatkan-Efisiensi-Operasional-Bisnis.html pada tanggal 04 Mei 2025 pukul 22:18&#13;
+Sevilla, “Efisiensi: Pengertian, Konsep, Jenis, Manfaat, Dan Tolak Ukurnya,” self improvement,diakses darihttps://www.gramedia.com/bestseller/efisiensi/?srsltid=AfmBOopMIjNH1IeYmnmfspDFv0Con#2_Ekonomispada tanggal 02 Januari 2025 pukul 05:20 WIB&#13;
+Pertiwi, Adhe Mareta, “AnalisisManajemenPersediaan Pada Usaha Mikro Kecil Dan Menengah Dalam PerspektifAkuntansi Syariah” (Skripsi, Universitas Pakuan Bogor 2021)&#13;
+Febriansyah, Muhammad “AnalisisPersediaan Bahan Baku Dalam MeningkatkanEfisiensiPengelolaanPersediaan Bahan Baku Pada Cv. Rumah Sehat Tempe Super” (skripsi Universitas Pakuan Bogor 2021)&#13;
+Siska Febriyanti, Kajian dan hadis tentang manajemen, (skripsi,FEBI IAIN Tulung Agung, 2017)&#13;
+Susanti, “Analisis Pengelolaan Persediaan Barang Dagang Dalam Meminimalisir Kerusakan Pada Pt. Masmedia Buana Pustaka Cabang Palembang” (Skripsi, Fakultas Ekonomi Dan Bisnis 2017)&#13;
+Muhkliz, karyawan toko Arcom Mnadiri Sejahtera, wawancara secara langsung (4 Mei 2025)&#13;
+Qomariyah, Pemilik toko Arcom Mandiri Sejahtera, wawancara secara online (26 April 2025)</referencetext>
+</eprint>

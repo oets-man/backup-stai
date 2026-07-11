@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/319">
+  <eprintid>319</eprintid>
+  <rev_number>8</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7345">
+      <docid>7345</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10680">
+          <fileid>10680</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7345</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>57aaa865e57d1d13d3bf73e6de4eb731</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1708093</filesize>
+          <mtime>2025-07-09 04:29:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7346">
+      <docid>7346</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10682">
+          <fileid>10682</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7346</objectid>
+          <filename>Bab I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>15470a3f2dda5cd3762eebdfbbadf5c1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>385349</filesize>
+          <mtime>2025-07-09 04:30:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/2/Bab%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7347">
+      <docid>7347</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10684">
+          <fileid>10684</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7347</objectid>
+          <filename>Bab II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>08447cec584d7e93a3b7a0495b89120e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>492044</filesize>
+          <mtime>2025-07-09 04:30:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/3/Bab%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7348">
+      <docid>7348</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10686">
+          <fileid>10686</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7348</objectid>
+          <filename>Bab III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>db176f082250622a2168e16422d3aa4b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>339179</filesize>
+          <mtime>2025-07-09 04:30:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/4/Bab%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7349">
+      <docid>7349</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10688">
+          <fileid>10688</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7349</objectid>
+          <filename>Bab IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>007650504437bb3cd2bca792338a6f5e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>503760</filesize>
+          <mtime>2025-07-09 04:31:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/5/Bab%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7350">
+      <docid>7350</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10690">
+          <fileid>10690</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7350</objectid>
+          <filename>Bab v.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3269d6a26ad28d6c0885753aa63f807f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>301223</filesize>
+          <mtime>2025-07-09 04:31:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/319/6/Bab%20v.pdf</url>
+        </file>
+      </files>
+      <eprintid>319</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab v.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>94</userid>
+  <dir>disk0/00/00/03/19</dir>
+  <lastmod>2025-07-09 04:31:20</lastmod>
+  <status_changed>2025-07-09 04:27:49</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/319/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/319/2/Bab%20I.pdf|/style/images/fileicons/text.png;/id/eprint/319/3/Bab%20II.pdf|/style/images/fileicons/text.png;/id/eprint/319/4/Bab%20III.pdf|/style/images/fileicons/text.png;/id/eprint/319/5/Bab%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/319/6/Bab%20v.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

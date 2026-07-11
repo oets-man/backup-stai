@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/69">
+  <eprintid>69</eprintid>
+  <rev_number>18</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1003">
+      <docid>1003</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1502">
+          <fileid>1502</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1003</objectid>
+          <filename>Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e0d190026bc46d8b5ff31f5f37eb9d58</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1567570</filesize>
+          <mtime>2025-06-04 05:08:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/1/Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1004">
+      <docid>1004</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1504">
+          <fileid>1504</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1004</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e7cad890c7f1a7bbe6ff020948d38166</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>250701</filesize>
+          <mtime>2025-06-04 05:10:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1005">
+      <docid>1005</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1510">
+          <fileid>1510</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1005</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8fc4112e3f775fdb5b35ef4c8360b54c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>283763</filesize>
+          <mtime>2025-06-04 05:11:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1006">
+      <docid>1006</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1512">
+          <fileid>1512</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1006</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5f44e3428df6439aaadbdac8a2e62c88</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>144014</filesize>
+          <mtime>2025-06-04 05:11:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1007">
+      <docid>1007</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1514">
+          <fileid>1514</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1007</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1770b3b5d3e02b6d1fafae46e6074714</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>339034</filesize>
+          <mtime>2025-06-04 05:12:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1008">
+      <docid>1008</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1516">
+          <fileid>1516</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1008</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bd0c80903ea545345319fd3a1897366e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>164137</filesize>
+          <mtime>2025-06-04 05:12:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1009">
+      <docid>1009</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1518">
+          <fileid>1518</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1009</objectid>
+          <filename>Lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>56b7ff5fdb758b8034df90be229c2ac8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>95093</filesize>
+          <mtime>2025-06-04 05:12:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/69/7/Lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>69</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>28</userid>
+  <dir>disk0/00/00/00/69</dir>
+  <datestamp>2025-06-04 06:41:35</datestamp>
+  <lastmod>2025-06-04 06:41:35</lastmod>
+  <status_changed>2025-06-04 06:41:35</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/69/1/Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/69/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/69/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/69/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/69/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/69/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/69/7/Lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Taufikur Rohman</family>
+        <given>Aziz</given>
+      </name>
+      <id>aziztaufikurrohman18@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Achmad</family>
+        <given>Achmad</given>
+      </name>
+      <id>achmad@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+      <id>nurhidayah@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Yakup</family>
+        <given>Muhammad</given>
+      </name>
+      <id>muhamadyakup@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Achmad (2126108302)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS TERHADAP SANKSI HUKUMAN PENJARA SEUMUR HIDUP DAN MAKSIMAL 20 TAHUN BAGI PELAKU PEMBUNUHAN: PERSPEKTIF PASAL 339 KUHP DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Analisis Yuridis, Sanksi Hukuman, Pembunuhan, KUHP, Hukum Pidana Islam</keywords>
+  <abstract>Aziz Taufikur Rohman. 2025. 1163621009. Analisis Yuridis Terhadap Sanksi Hukuman Penjara Seumur Hidup Dan Maksimal 20 Tahun Bagi Pelaku Pembunuhan:  Perspektif Pasal 339 KUHP Dan Hukum Pidana Islam Program Studi Hukum Pidana Islam IAI Syaichona Mohammad Cholil Bangkalan Madura. Pembimbing:  Achmad, S.Pd.I., M.H&#13;
+&#13;
+Penelitian ini membahas tentang analisis yuridis terhadap sanksi hukuman penjara seumur hidup dan maksimal 20 tahun bagi pelaku pembunuhan dalam perspektif Pasal 339 KUHP dan Hukum Pidana Islam, dengan fokus pada analisis keadilan dan efektivitas sanksi hukuman, perbandingan dengan Hukum Pidana Islam, serta implikasi dan rekomendasi untuk perbaikan sistem hukum pidana di Indonesia.&#13;
+Penelitian ini menggunakan metode penelitian hukum normatif dengan pendekatan analisis yuridis dan perbandingan hukum untuk mengetahui analisis yuridis terhadap sanksi hukuman penjara seumur hidup dan maksimal 20 tahun bagi pelaku pembunuhan dalam perspektif Pasal 339 KUHP dan Hukum Pidana Islam. Dalam penelitian ini, analisis yuridis dilakukan untuk mengetahui kesesuaian sanksi hukuman dengan prinsip-prinsip keadilan dan hak asasi manusia, serta untuk mengetahui efektivitas sanksi hukuman dalam menangani kasus pembunuhan.&#13;
+Pendekatan perbandingan hukum digunakan untuk membandingkan sanksi hukuman dalam KUHP dengan Hukum Pidana Islam, serta untuk mengetahui kelebihan dan kekurangan masing-masing sistem hukum dalam menangani kasus pembunuhan. Dengan menggunakan metode penelitian ini, penelitian ini dapat memberikan gambaran yang lebih komprehensif tentang analisis yuridis dan perbandingan hukum dalam menangani kasus pembunuhan, serta dapat memberikan rekomendasi untuk perbaikan sistem hukum pidana di Indonesia.&#13;
+Hasil penelitian menunjukkan bahwa sanksi hukuman penjara seumur hidup dan maksimal 20 tahun bagi pelaku pembunuhan dalam Pasal 339 KUHP dapat dijustifikasi secara yuridis, namun perlu dipertimbangkan dalam perspektif Hukum Pidana Islam yang menekankan pada prinsip keadilan dan keseimbangan. Penelitian ini juga menemukan bahwa terdapat perbedaan pendekatan antara KUHP dan Hukum Pidana Islam dalam menangani kasus pembunuhan, sehingga perlu dilakukan kajian lebih lanjut untuk meningkatkan efektivitas penegakan hukum pidana di Indonesia. Penelitian ini diharapkan dapat memberikan kontribusi pada pengembangan hukum pidana di Indonesia dan meningkatkan kesadaran masyarakat tentang pentingnya penegakan hukum yang adil dan berkeadilan.&#13;
+&#13;
+Kata Kunci: Analisis Yuridis, Sanksi Hukuman, Pembunuhan, KUHP, Hukum Pidana Islam</abstract>
+  <date>2025-05-25</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>82</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+BUKU&#13;
+Abd al-Qadir ‘Awdah, At-Tasyri’ al-Jina’i al-Islami, Jilid II&#13;
+Ali, Z. (2018) Hukum Pidana Islam, PT Bumi Aksara, Jakarta,&#13;
+Al-Mawardi, Al-Ahkam al-Sultaniyyah,&#13;
+Diantha I, P, (2017) Metodologi Penelitian Hukum Normatif Dalam Justifikasi Teori Hukum, Kencana, Jakarta.&#13;
+Ibn Qayyim al-Jawziyyah, Al-Turuq al-Hukmiyyah fi al-Siyasah al-Syar’iyyah&#13;
+Lamintang    dan    Theo    Lamintang, (2010) Kejahatan Terhadap  Nyawa,  Tubuh  dan  Kesehatan,  Sinar  Grafika, Jakarta.&#13;
+Marsaid. (2020).Al-Fiqh Al-Jinayah (Hukum Pidana Islam),Rafah Press, Palembang.&#13;
+Muladi dan Barda Nawawi Arief, (2010) Teori-teori dan Kebijakan Pidana, Edisi Revisi. Alumni. Bandung.&#13;
+Moeljatno, (2016) Kitab Undang-undang Hukum Pidana,PT Bumi Aksara,Jakarta.&#13;
+Syukron, H. M. (2011). Aspek Pidana Dalam Pasal 2Undang-Undang Nomor 21 Tahun 2007 Tentang Tindak Pidana Perdagangan Orang Dalam Perspektif Hukum Pidana Islam.&#13;
+Tim Tsalisah, Ensiklopedia Hukum Pidana Islam III, Bogor&#13;
+Wahbah Zuhaili, Al-Fiqh al-Islami wa Adillatuhu, Jilid 6 Yusuf al-Qaradawi, Fiqh al-Jinayah fi al-Islam&#13;
+Wahyuni, F. (2017). Dasar-Dasar Hukum Pidana Di Indonesia. PT Nusantara Persada Utama, Tangerang Selatan.&#13;
+Wenas, H., Sepang, M. dan Pangkerego, O. A. (2023).Kajian Yuridis Terhadap Tindak Pidana Pembunuhan Dengan Unsur Yang Memberatkan Dan Unsur Yang Meringankan Berdasarkan Kitab Undang- Undang Hukum Pidana.&#13;
+Yunarti, S. (2018). Fiqh Jinayah. CV.Suryani Indah, Padang.&#13;
+Yusuf al-Qaradawi, Fiqh al-Daulah&#13;
+Yusuf al-Qaradawi, Fiqh al-Jinayah fi al-Islam&#13;
+JURNAL&#13;
+Apriyani,R. (2021). Sstem Sanksi Dalam Hukum Islam. In Journal of Islamic Law Studies (Vol. 2, Issue 2). https://scholarhub.ui.ac.id/jilsAvailableat:https:// scholarhub.ui.ac.id/ jils/vol2/iss2/2&#13;
+Benuf, K dan Azhar, M. (2020) Metodologi Penelitian Hukum sebagai Instrumen Mengurai Permasalahan Hukum Kontemporer, Jurnal Gema Keadilan.&#13;
+Fatmawati, A., Putri, D., &amp; Prasetyo, H. (2021). Kebijakan Hukum  Pidana  Dalam Penanggulangan Tindak Pidana Di Bidang Pertambangan, Jurnal Pembangunan Hukum.&#13;
+Frangky Maitulung, (2013) Penanganan Terhadap Pelaku Tindak Pidana Pembunuhan Yang Dilakukan Psikopat, Ejournal.Unsrat.Ac.Id, Vol. 2, No. 7.&#13;
+Husain. (2020) Implementasi Hukuman Seumur Hidup dalam Praktik di Indonesia Menurut KUHP. ejournal.unsrat.ac.id, Vol. 2 No. 1.&#13;
+Jeswin Ariyanto Duha. (2023) Disparitas Putusan Pemidanaan Terhadap Tindak Pidana Pencurian Dengan Pemberatan, Jurnal Pamah Hukum, Vol. 2 No. 2.&#13;
+Kamea, H. C. (2013)Pidana Penjara Seumur Hidup dalam Sistem Hukum Pidana di Indonesia. ejournal.unsrat.ac.id , Vol. 2 No. 2 .&#13;
+Marentek, J. I. (2019).Pertanggungjawaban Pidana Pelaku Tindak Pidana Pembunuhan Berencana Ditinjau Dari Pasal 340 KUHP, Ejournal. Unsrat.Ac.Id.&#13;
+Mathar, A. (2023). Sanksi Dalam Peraturan Perundang-Undangan. Jurnal Hukum Keluarga Islam.&#13;
+Nabila, S., Rahma, S., &amp; Larosa, S. Z. (2023).Pancasila Sebagai Paradigma Pembangunan Nasional. Jurnal Kewarganegaraan.&#13;
+Renjaan, H., Reviewer Halyani Bt Hassan, Mp., Ibrahim Kulliyyah Of Laws, &amp; Don Bosco Watu. (2018). Teguh Prasetya, Kriminalisasi dalam Hukum Pidana,. http://jurnal.untag-sby.ac.id/&#13;
+Royanto, yayan, mardiyanto, joko, &amp; putra, tegar harbiyana. (2022).Studi Komparatif Sanksi Tindak Pidana Pembunuhan Dalam Perspektif Kitab UndangUndang Hukum Pidana Dan Hukum Islam, Jurnal Bedah Hukum.&#13;
+Santoso, B., &amp; Sagala, P. (2017) Analisis Yuridis Vonis Pidana Seumur Hidup dalam Kasus Tindak Pidana Korupsi, ejournal.unis.ac.id, Vol. 1 No. 1.&#13;
+Tri Wahyu Widiastuti, (2010) Prinsip Individualisasi Pidanadalam Hukum Pidana Dan Hukum Pidana Islamdi Indonesia, Ejurnal.Unisri.Ac.Id, Vol 09 No. 2&#13;
+Widiastuti, (2010) Prinsip Individualisasi Pidanadalam Hukum Pidana Dan Hukum Pidana Islamdi Indonesia, Ejurnal.Unisri.Ac.Id, Vol 09 No. 2.&#13;
+Yustina, L. (2018) Keadilan dalam Penegakan Hukum Pidana. Jurnal Hukum IUS, Vol. 6 No. 1.&#13;
+Yustisi.(2020) Efektivitas Pidana Penjara Seumur Hidup dalam Sistem Hukum Pidana Indonesia, ejournal.uika-bogor.ac.id, Vol. 11 No. 2.&#13;
+Yusuf, I. (2013).Pembunuhan Dalam Perspektif Hukum Islam,Jurnal Kajian Syari’ah dan Masyarakat.&#13;
+SKRIPSI&#13;
+Febri Ayu Wulandhari, (2016) Disparitas Pidana Terhadap Pelaku Tindak Pidana Pembunuhan Melanggar Pasal 339 KUHP,  Skripsi, Program Sarjana, Universitas Atma Jaya, Yogyakarta&#13;
+Mahandana, S, Y. (2015)Analisis Yuridis Tindak Pidana Pembunuhan Berencana Yang Dilakukan Secara Bersama-Sama(Studi Putusan Pengadilan Nomor: 08/Pid.B/2013/PN.GS), Skripsi, Program Sarjana, Universitas Jember, Jember&#13;
+Puput, J. (n.d.). (2021)Tinjauan Yuridis Sanksi Pidana Pembunuhan Berencana  Dalam Kitab Undang Hukum Pidana Dan Hukum Islam  Pengadilan Negeri Medan (Nomor 1249/Pid/2020/PT/MDN). Skripsi, Program Sarjana Fakultas Hukum Universitas Medan Area, Medan&#13;
+Rosabella Wahyuditya, Analisis Putusan Nomor. 25/Pid.B/2020/Pn.Btm Tentang Sanksi Tindak Pidana Pemerkosaan  Disertai Dengan Keadaan Pemberatan Pencurian  Perspektif Hukum Pidana Islam, Skripsi, Program Sarjana, Universitas Islam Negeri Sunan Gunung Djati,  Bandung&#13;
+Syafrido, A. (2020). Injauan Yuridis Terhadap Pembunuhan Dengan Cara Mutilasi Menurut Hukum Positif Dan Hukum Pidana Islam. Skripsi, Program Sarjana, UIN Sumatera Utara, Medan.&#13;
+Yuliana, N. (2017). Analisis Hukum Islam Tentang Pembunuhan Dengan Pemberatan (Studi Pasal 339 Kitab Undang-undang Hukum Pidana), Skripsi, Program Sarjana Universitas Islam Negeri Raden Intan,Lampung.&#13;
+PUTUSAN PENGADILAN&#13;
+Putusan Mahkamah Agung RI No. 1086 K/Pid/2013&#13;
+Putusan PN Masamba No. 210/Pid.B/2012/PN.Masamba&#13;
+Putusan PT Makassar No. 113/PID.B/2012/PT.MKS&#13;
+INTERNET&#13;
+Kejahatan Terhadap Tubuh Dengan Tidak Sengaja Firma Hukum Konspirasi Keadilan diakses pada 13 April 2025&#13;
+Kejahatan Terhadap Tubuh Dengan Tidak Sengaja Firma Hukum Konspirasi Keadilan diakses pada 13 April 2025&#13;
+Mengenal SanksiHukum Pidana, Perdata, dan Administratif | Klinik Hukumonline diakses 30 Desember 2024&#13;
+Q.S Al-Baqarah Ayat 178 https://tafsirweb.com/677-surat-al-baqarah-ayat-178.html diakses pada 25 Desember 2024&#13;
+Q.S Al-Baqarah Ayat 179: Arab, Latin,Terjemah dan Tafsir Lengkap | Quran NU Online, diakses pada 30 desember 2024&#13;
+Q.S Al-Isra’ Surat Al-Isra' Ayat 33: Arab, Latin,Terjemah dan Tafsir Lengkap | Quran NU Online, diakses pada 29 desember 2024</referencetext>
+</eprint>

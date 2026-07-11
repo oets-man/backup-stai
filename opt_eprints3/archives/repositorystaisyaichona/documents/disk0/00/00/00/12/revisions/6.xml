@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/12">
+  <eprintid>12</eprintid>
+  <rev_number>6</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/26">
+      <docid>26</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/71">
+          <fileid>71</fileid>
+          <datasetid>document</datasetid>
+          <objectid>26</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>60725d727180eccc72f2165fd5b1837e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>228854</filesize>
+          <mtime>2025-04-10 04:26:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/12/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>12</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/27">
+      <docid>27</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/73">
+          <fileid>73</fileid>
+          <datasetid>document</datasetid>
+          <objectid>27</objectid>
+          <filename>bab II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>612e16ab781e6ca3eeb85e05bc7e3f6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375746</filesize>
+          <mtime>2025-04-10 04:28:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/12/2/bab%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>12</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/28">
+      <docid>28</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/75">
+          <fileid>75</fileid>
+          <datasetid>document</datasetid>
+          <objectid>28</objectid>
+          <filename>bab III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8c32bf7dd038dbd0407449384bb89691</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>686872</filesize>
+          <mtime>2025-04-10 04:28:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/12/3/bab%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>12</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab III.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>1</userid>
+  <dir>disk0/00/00/00/12</dir>
+  <lastmod>2025-04-10 04:29:17</lastmod>
+  <status_changed>2025-04-10 04:23:32</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/12/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/12/2/bab%20II.pdf|/style/images/fileicons/text.png;/id/eprint/12/3/bab%20III.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>r</family>
+        <given>e</given>
+      </name>
+      <id>w</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>r</item>
+  </corp_creators>
+  <title>r</title>
+  <ispublished>unpub</ispublished>
+  <abstract>r</abstract>
+  <date>0032-11-13</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>yt</institution>
+  <department>r</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

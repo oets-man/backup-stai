@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/453">
+  <eprintid>453</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10703">
+      <docid>10703</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15928">
+          <fileid>15928</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10703</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>24ec11a07b862e57d63142a7bf385d36</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1016790</filesize>
+          <mtime>2026-07-05 15:10:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10704">
+      <docid>10704</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15930">
+          <fileid>15930</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10704</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ccd31036cd64969f271461495b8b3ec2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>254518</filesize>
+          <mtime>2026-07-05 15:10:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10705">
+      <docid>10705</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15932">
+          <fileid>15932</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10705</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5e6dc4a9ff1e78e739903bab0351893c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>439426</filesize>
+          <mtime>2026-07-05 15:10:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10706">
+      <docid>10706</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15934">
+          <fileid>15934</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10706</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>122b1d9ef725b28a997a6cdccfc82fa9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>304513</filesize>
+          <mtime>2026-07-05 15:10:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10707">
+      <docid>10707</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15936">
+          <fileid>15936</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10707</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7ad3cb6dd8d89b7efdde563ec43ffa35</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>378484</filesize>
+          <mtime>2026-07-05 15:11:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10708">
+      <docid>10708</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15938">
+          <fileid>15938</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10708</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f3171f6224a6c93cc6c004295e5faa79</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>210970</filesize>
+          <mtime>2026-07-05 15:11:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/453/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>453</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>158</userid>
+  <dir>disk0/00/00/04/53</dir>
+  <lastmod>2026-07-05 15:33:59</lastmod>
+  <status_changed>2026-07-05 14:40:08</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/453/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/453/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/453/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/453/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/453/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/453/6/BAB%20V.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Rohman</family>
+        <given>Holilur</given>
+      </name>
+      <id>holilurrohman049@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+      <id>nurhidayah.insya@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fitria</family>
+        <given>Nurul</given>
+      </name>
+      <id>nurulfitriamarsyup@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>munali</family>
+        <given>munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>munali (1938771672130412)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS TINDAK PIDANA PENCAMPURAN BAHAN BAKAR DENGAN ETANOL DI SPBU BERDASARKAN PASAL 492 DAN PASAL 474  TAHUN 2023 KUHP SERTA PERSPEKTIF HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Fuel Blending, Ethanol, 2023 Criminal Code, Islamic Criminal Law, Ghasy</keywords>
+  <abstract>Penelitian ini memiliki tujuan untuk mengeksplorasi tindak pidana pencampuran bahan bakar minyak (BBM) dengan etanol di SPBU melalui perspektif yuridis sesuai dengan Pasal 492 dan Pasal 474 UU No. 1 Tahun 2023 KUHP, serta meninjaunya dari sudut pandang Hukum Pidana Islam. Praktik pencampuran yang tidak sah ini merupakan masalah yang merugikan masyarakat karena dapat menurunkan kualitas bahan bakar dan membahayakan keselamatan konsumen. &#13;
+Pendekatan yang diambil dalam penelitian ini adalah yuridis normatif dengan menggunakan pendekatan perundang-undangan dan pendekatan konseptual, melalui analisis kualitatif terhadap literatur yang berkaitan dengan hukum positif dan doktrin hukum Islam.&#13;
+Temuan dari penelitian ini mengungkapkan bahwa menurut kerangka KUHP 2023, tindakan tersebut memenuhi kriteria sebagai tindak pidana penipuan (Pasal 492) karena melibatkan tipu daya untuk mendapatkan keuntungan, serta bisa diangggap sebagai kelalaian yang mengancam keselamatan umum atau nyawa (Pasal 474) apabila menyebabkan kerusakan atau kecelakaan. Dari sudut Hukum Pidana Islam, tindakan ini termasuk dalam kategori ghasy (penipuan) dan gharar (ketidakpastian) dalam transaksi muamalah. Tindakan ini secara jelas dilarang karena bertentangan dengan prinsip kejujuran dan melanggar tujuan syariat (Maqasid al-Shari’ah), terutama dalam hal perlindungan harta (hifdz al-mal) dan perlindungan jiwa (hifdz al-nafs). &#13;
+Sebagai kesimpulan, praktik pencampuran bahan bakar secara ilegal adalah tindakan yang tidak dapat dipertanggungjawabkan baik secara hukum maupun moral, sehingga pelaku dapat dikenakan sanksi pidana positif maupun sanksi ta’zir menurut hukum Islam demi tercapainya keadilan dan kesejahteraan publik.&#13;
+</abstract>
+  <date>2026-06-05</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>74</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Adit, C. (2021). DAMPAK PENGGUNAAN BAHAN BAKAR MINYAK DENGAN KANDUNGAN ETANOL 10% PADA KENDARAAN.&#13;
+Afriyeni, F., &amp; Perdana, O. W. (2025a). ANALISIS HUKUM TERHADAP TINDAK PIDANA  PENGOPLOSAN BBM DAN EFEKTIVITAS UU  MIGAS. 20.&#13;
+Afriyeni, F., &amp; Perdana, O. W. (2025b). Analisis hukum terhadap tindak pidana pengoplosan BBM dan efektivitas UU Migas. Dharma Pendidikan, 20(2), 165–175. https://doi.org/10.69866/dp.v20i2.609&#13;
+Al-Hasan, M. (2003). Effect of ethanol–unleaded gasoline blends on engine performance and exhaust emission. Energy conversion and management, 44(9), 1547–1561.&#13;
+Ali, M. (2022a). Dasar-Dasar Hukum Pidana. Sinar Grafika.&#13;
+Ali, M. (2022b). Dasar-dasar hukum pidana. Sinar Grafika.&#13;
+Al-Mawardi. (2022). Penguasaan Ilmu Sebagai Syarat Pemimpin Negara Menurut Al-Mawardi dan Imam Al-Ghazali. Jurnal Al-Mizan, 9(1), 94–108. https://doi.org/10.54621/jiam.v9i1.249&#13;
+Al-Shatibi, A. I. (2003). Al-muwafaqat fi usul al-Shariah. Al-Maktabah Al-Tawfikia.&#13;
+Al-Suyūṭī, J. al-Dīn. (1998). Al-Ashbāh wa’l-Naẓā’ir. Beirūt: Dār al-Kutub al-’Ilmiyyah.&#13;
+Al-Zuhayli, W. (1997). Al-Fiqh al-Islami wa-Adillatuh. Dar al-Fikr.&#13;
+Amalia, M., Rays, H. M. I., Hosnah, A. ul, &amp; Fajrina, R. M. (2024). Asas-Asas Hukum Pidana. PT. Sonpedia Publishing Indonesia.&#13;
+Anderson, J., DiCicco, D., Ginder, J., Kramer, U., Leone, T., Raney-Pablo, H., &amp; Wallington, T. (2012). High octane number ethanol–gasoline blends: Quantifying the potential benefits in the United States. Fuel, 97, 585–594.&#13;
+Ar, A. M., Wirda, W., Rusbandi, A. S., Zulhendra, M., Bahri, S., &amp; Fajri, D. (2024). Peran Niat (Mens rea) dalam Pertanggungjawaban Pidana di Indonesia. Jimmi: Jurnal Ilmiah Mahasiswa Multidisiplin, 1(3), 240–252.&#13;
+Atmasasmita, R. (2017). Rekonstruksi asas tiada pidana tanpa kesalahan. Gramedia Pustaka Utama.&#13;
+Az-Zuhaili, W. (2011a). Fiqih Islam wa adillatuhu, terj. Abdul Hayyie Al-Kattani, Dkk, Jakarta: Gema Insani.&#13;
+Az-Zuhaili, W. (2011b). Fiqih Islam wa adillatuhu, terj. Abdul Hayyie Al-Kattani, Dkk, Jakarta: Gema Insani.&#13;
+Chairul Huda, S. (2015). Dari’Tiada Pidana Tanpa Kesalahan’, Menuju’Kepada Tiada Pertanggungjawaban Pidana Tanpa Kesalahan’. Kencana.&#13;
+Dawud, S. A., Abî Dâwud, S., &amp; Juz, I. (2001). Beirut: Dar Al-Kutub Al-Ilmiyyah. Abu Al-Hasan Muhammad As-Sindiyy, 1348.&#13;
+Disemadi, H. S. (2022). Lenses of Legal Research: A Descriptive Essay on Legal Research Methodologies. Journal of Judicial Review, 24(2), 289–304. https://doi.org/10.37253/jjr.v24i2.7280&#13;
+Djazuli, H. (2000). Fiqh jinayah: Upaya menanggulangi kejahatan dalam Islam. RajaGrafindo Persada.&#13;
+Djazuli, H. (2019). Kaidah-kaidah fikih. Prenada Media.&#13;
+Djazuli, H. A. (2000). Fiqh jinayah: Upaya menanggulangi kejahatan dalam Islam. RajaGrafindo Persada.&#13;
+Dwiyanti, A., Citranu, C., Sari, O. N., Budiyanto, B., Muntazar, A., Girsang, H., Kusumawardhani, D. L. L. H. N., &amp; Amalia, M. (2024). Pengantar Hukum Pidana: Teori, Prinsip, dan Implementasi. PT. Green Pustaka Indonesia.&#13;
+Faizal, R., Holijah, H., &amp; Bukhari, K. (2025). The Constitutional Position of the Public Prosecutor’s Office in Implementing Restorative Justice: A Constitutional Law Perspective and the Concept of Maslahah in Fiqh Siyasah. Jurnal Mediasas: Media Ilmu Syari’ah dan Ahwal Al-Syakhsiyyah, 8(4), 974–1007.&#13;
+Ginting, J. S. (2025). Makna dan karakteristik frasa “Penipuan” dalam perspektif Kitab Undang-undang Hukum Pidana dan Undang-undang pemberantasan Tindak Pidana Perdagangan Orang. Nautical : Jurnal Ilmiah Multidisiplin Indonesia, 4(1), 13–22. https://doi.org/10.55904/nautical.v4i1.1503&#13;
+Hakim, L. (2020). Asas-asas hukum pidana buku ajar bagi mahasiswa. Deepublish.&#13;
+ILHAM, M. (2025). UPAYA HUKUM TERHADAP PUTUSAN DALUWARSA PENUNTUTAN PADA PERKARA PENIPUAN DAN/ATAU PENGGELAPAN (Studi Putusan Perkara Nomor: 869/Pid. B/2021/PN. Jkt. Sel).&#13;
+Iqbal. (2016). Fiqh Siyasah Konstekstualisasi Doktrin Politik Islam. Kencana.&#13;
+Istiqomah, I. (1997). Tinjauan hukum Islam terhadap hukuman tindak pidana penipuan dalam pasal 378 KUHP [Undergraduate]. IAIN Sunan Ampel Surabaya.&#13;
+Kansil, F. I. (2014). Sanksi pidana dalam sistem pemidanaan menurut KUHP dan di luar KUHP. Lex Crimen, 3(3), 3186.&#13;
+Kristiyanti, C. T. S. (2022). Hukum Perlindungan Konsumen. Sinar Grafika.&#13;
+Lamintang, P. A. F. (2022). Dasar-Dasar Hukum Pidana di Indonesia. Sinar Grafika.&#13;
+Lamintang, P. A. F., &amp; Lamintang, F. T. (2022). Dasar-Dasar Hukum Pidana di Indonesia. Sinar Grafika.&#13;
+Mallarangeng, A. B., &amp; Ali, I. (2023). Pembuktian unsur niat dikaitkan dengan unsur mens rea dalam tindak pidana korupsi. Legal Journal of Law, 2(2), 11–24.&#13;
+Miski, Y. R. A., Putra, S. M., Purwanto, M. I., &amp; Luthfiyyah, S. (2025). EKSISTENSI TINDAK PIDANA PENIPUAN (BEDROG) DALAM PASAL 378 KUHP DI ERA DIGITAL. JOURNAL EQUITABLE, 10(2), 369–389. https://doi.org/10.37859/jeq.v10i2.9072&#13;
+Nugroho, R. (2022). Foreign Policy. Elex Media Komputindo.&#13;
+Rahman, F. (2024). Islam &amp; Modernity: Transformation of an Intellectual Tradition. University of Chicago Press.&#13;
+RIJAH, M. (2025). TINJAUAN HUKUM ISLAM TERHADAP TRANSAKSI JUAL BELI MIRAS PERSPEKTIF SYEKH ALI JUM’AH.&#13;
+Rimbawa, I. M. A., Pradnyana, I. W. A. N., Fajar, N. M. A. P., Priscyllia, F.-, &amp; Dewi, C. I. D. L. (2025). PELAKSANAAN PENEGAKAN HUKUM DALAM TINDAK PIDANA PENIPUAN (378 KUHP). Kanjut Kanjut, 21(2), 1–12. https://doi.org/10.62279/yustitia.v21i2.1674&#13;
+Rusdin, A. (2022). PRODUKSI ENERGI LISTRIK DAN BIOETANOL DARI ALGA MERAH (Gracilaria verrucosa) DAN MOLASE MENGGUNAKAN SACCHAROMYCES CEREVISIAE BERBASIS TEKNOLOGI SEL BAHAN BAKAR MIKROBA [Masters]. Universitas Hasanuddin.&#13;
+Sari, N., No, J., &amp; Timur, C. (2017). Penerapan Asas Ultimum Remedium Dalam Penegakan Hukum Tindak Pidana Penyalahgunaan Narkotika. 17. Jurnal Penelitian Hukum e-ISSN, 2579, 8561.&#13;
+Syarifuddin, A. (2003). Garis-garis besar fiqih.&#13;
+Tambing, S. (2013). ANALISIS PENGARUH PEMAKAIAN CAMPURAN BAHAN BAKAR PREMIUM DAN ETANOL(96% PABRIKAN) TERHADAP KINERJA MOTOR BENSIN.&#13;
+Tamboto, K. J. (2018). PENGATURAN DAN PRAKTIK PENERAPAN PASAL 378 KUHP TENTANG PENIPUAN (KAJIAN PUTUSAN MAHKAMAH AGUNG NOMOR 519 K/PID/2017). LEX ET SOCIETATIS, 6(7). https://doi.org/10.35796/les.v6i7.21606&#13;
+Wulandari, N. (2016). Pidana Tambahan Pengumuman Putusan Hakim di Indonesia dan Prancis. Jakarta: Lembaga Kajian dan Advokasi Independensi Peradilan.&#13;
+</referencetext>
+</eprint>

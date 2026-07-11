@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/155">
+  <eprintid>155</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3289">
+      <docid>3289</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4715">
+          <fileid>4715</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3289</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>150138d4010879fec38b03d832b679a2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1797891</filesize>
+          <mtime>2025-06-11 05:58:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3290">
+      <docid>3290</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4717">
+          <fileid>4717</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3290</objectid>
+          <filename>SKRIPSI BAB I-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>269b54ec8c1beb7140d34179ee70b59a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>579593</filesize>
+          <mtime>2025-06-11 05:58:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/2/SKRIPSI%20BAB%20I-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB I-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3291">
+      <docid>3291</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4719">
+          <fileid>4719</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3291</objectid>
+          <filename>SKRIPSI BAB II-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>662a9da3af96d5762859776b628292cb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1380293</filesize>
+          <mtime>2025-06-11 05:59:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/3/SKRIPSI%20BAB%20II-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB II-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3292">
+      <docid>3292</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4721">
+          <fileid>4721</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3292</objectid>
+          <filename>SKRIPSI BAB III-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f237ec42fcd001e329477817c99402ed</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>945451</filesize>
+          <mtime>2025-06-11 05:59:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/4/SKRIPSI%20BAB%20III-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB III-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3293">
+      <docid>3293</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4724">
+          <fileid>4724</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3293</objectid>
+          <filename>SKRIPSI BAB IV-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a332b1c9bf7383a795f199f005b3a3f5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>980365</filesize>
+          <mtime>2025-06-11 06:00:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/5/SKRIPSI%20BAB%20IV-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB IV-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3294">
+      <docid>3294</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4726">
+          <fileid>4726</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3294</objectid>
+          <filename>SKRIPSI BAB V-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>69ea3dda4f769122c57fb4abb86c923b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>534432</filesize>
+          <mtime>2025-06-11 06:00:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/6/SKRIPSI%20BAB%20V-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB V-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3295">
+      <docid>3295</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4728">
+          <fileid>4728</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3295</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5b81ae62d1c5181dd2149c10231a96bc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1662659</filesize>
+          <mtime>2025-06-11 06:01:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/155/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>155</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>39</userid>
+  <dir>disk0/00/00/01/55</dir>
+  <lastmod>2025-06-11 06:13:26</lastmod>
+  <status_changed>2025-06-11 05:56:31</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/155/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/155/2/SKRIPSI%20BAB%20I-1.pdf|/style/images/fileicons/text.png;/id/eprint/155/3/SKRIPSI%20BAB%20II-1.pdf|/style/images/fileicons/text.png;/id/eprint/155/4/SKRIPSI%20BAB%20III-1.pdf|/style/images/fileicons/text.png;/id/eprint/155/5/SKRIPSI%20BAB%20IV-1.pdf|/style/images/fileicons/text.png;/id/eprint/155/6/SKRIPSI%20BAB%20V-1.pdf|/style/images/fileicons/text.png;/id/eprint/155/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ningsih </family>
+        <given>Supriati </given>
+      </name>
+      <id>nsupriati220@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Buhari </family>
+        <given>Taufiq </given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Ihsan</family>
+        <given>Ihsan </given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Kuswadi </family>
+        <given>Mohammad </given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Kuswadi (8877601019)</item>
+  </corp_creators>
+  <title>PENGARUH PERSEPSI KONSUMEN TERHADAP KEPUTUSAN PEMBELIAN PRODUK Y.O.U ACNEPLUS COMPLETE SOLUTION SERUM DALAM PERSPEKTIF EKONOMI ISLAM &#13;
+DI MANDA KOSMETIK DESA TENGKET KECAMATAN AROSBAYA &#13;
+KABUPATEN BANGKALAN &#13;
+TAHUN 2024</title>
+  <ispublished>unpub</ispublished>
+  <abstract>Supriati Ningsih, 2025. NIM.11629210073. Pengaruh Persepsi Konsumen  Terhadap Keputusan Pembelian Produk Y.O.U Acneplus Complete Solution Serum Dalam Perspektif Ekonomi Islam Di Manda Kosmetik Desa Tengket kecamatan Arosbaya kabupaten Bangkalan Tahun 2024. Skripsi. Program Studi Ekonomi Syari’ah Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan. Dr. M. Kuswadi, M.Pd.&#13;
+	Kata Kunci : Persepsi Konsumen, Keputusan Pembelian&#13;
+	Perkembangan pesat industri kosmetik mengubah standar kecantikan dan mendorong produsen memahami perilaku konsumen dalam pengambilan keputusan pembelian. Dalam ekonomi Islam, konsumen mempertimbangkan kehalalan, keadilan, dan tidak berlebihan. Produk Y.O.U Acneplus Complete Solution Serum diminati karena efektif mengatasi jerawat, namun tetap menghadapi persaingan. Adapun tujuan penelitian ini untuk mengetahui pengaruh persepsi konsumen terhadap keputusan pembelian produk Y.O.U  acneplus complete solution serum dalam perspektif ekonomi Islam di Manda Kosmetik desa Tengket kecamatan Arosbaya kabupaten Bangkalan Tahun 2024.&#13;
+	Penelitian ini menggunakan pendekatan kuantitatif dengan pola korelasi kausalitas (pengaruh), menganalisis pengaruh antara 2 variabel atau lebih. Jumlah sampel dalam penelitian ini berjumlah 42 orang responden dengan menggunakan sampel jenuh. Teknik pengumpulan data dilakukan dengan menyebarkan angket kepada para konsumen produk Y.O.U Acneplus Complete Solution Serum di Manda Kosmetik desa Tengket kecamatan Arosbaya kabupaten Bangkalan Tahun 2024. Sedangkan untuk pengujian instrumen data menggunakan uji validitas, reabilitas, uji normalitas, uji korelasi product moment, uji hipotesis, dan uji regresi linier sederhana serta uji koefisien determinasi.&#13;
+	Hasil Identifikasi tentang pemahaman persepsi konsumen (X) dari 42 responden menunjukkan 29 responden (69,05%) memahami tentang persepsi konsumen, dan sisanya 13 responden (30,95%) tidak begitu memahami tentang persepsi konsumen. Identifikasi tentang pemahaman keputusan pembelian (Y) menunjukkan 38 responden (90,48%) dari 42 responden memahami tentang keputusan pembelian, dan sisanya 4 responden (9,52%) tidak begitu memahami tentang keputusan pembelian. Persepsi konsumen berpengaruh positif terhadap keputusan pembelian  produk Y.O.U Acneplus Complete Solution Serum di Manda Kosmetik desa Tengket kecamatan Arosbaya kabupaten Bangkalan ditunjukkan dengan nilai koefisien variabel persepsi konsumen (X) bernilai positif yaitu 0,510. Hasil uji t nilai thitung sebesar 3,747  nilai ttabel 2,021 dan nilai signifikan diperoleh 0,001  0,05 berarti berpengaruh positif dan signifikan terhadap keputusan pembelian (Y). Hasil koefisien determinasi diperoleh sebesar 0,260, hal ini menunjukkan bahwa persepsi konsumen terdapat pengaruh terhadap keputusan pembelian sebesar 26,0%, kemudian sisanya  sebesar 74,0% dijelaskan oleh variabel atau fakor lainnya.</abstract>
+  <date>2025-06-11</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil </institution>
+  <department>Ekonomi Syariah </department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

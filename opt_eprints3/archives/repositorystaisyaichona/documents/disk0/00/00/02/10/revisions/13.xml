@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/210">
+  <eprintid>210</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4857">
+      <docid>4857</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6968">
+          <fileid>6968</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4857</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8973ce23ab18a5bc3f8197420da3be36</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>677946</filesize>
+          <mtime>2025-06-17 10:00:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4858">
+      <docid>4858</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6970">
+          <fileid>6970</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4858</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7083987bb6e43c6d68702c664cc2e130</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>255142</filesize>
+          <mtime>2025-06-17 10:00:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4859">
+      <docid>4859</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6972">
+          <fileid>6972</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4859</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7c6e6c1ec376736660a4bb1ef2617ee3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>474385</filesize>
+          <mtime>2025-06-17 10:00:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4860">
+      <docid>4860</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6974">
+          <fileid>6974</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4860</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>30d6303c749b167f607e6fd95a6ba646</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>239026</filesize>
+          <mtime>2025-06-17 10:00:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4861">
+      <docid>4861</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6976">
+          <fileid>6976</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4861</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>96a976300f1e3aed83cfda70b6e42bae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>534170</filesize>
+          <mtime>2025-06-17 10:00:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4862">
+      <docid>4862</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6978">
+          <fileid>6978</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4862</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f8c05e73b319ceed6fc540880306b306</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>206400</filesize>
+          <mtime>2025-06-17 10:01:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4863">
+      <docid>4863</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6980">
+          <fileid>6980</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4863</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a53c35a0eb74de70a41bb96867c15cdf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1208550</filesize>
+          <mtime>2025-06-17 10:01:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/210/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>210</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>66</userid>
+  <dir>disk0/00/00/02/10</dir>
+  <lastmod>2025-06-17 10:27:13</lastmod>
+  <status_changed>2025-06-17 10:27:13</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/210/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/210/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/210/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/210/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/210/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/210/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/210/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Maulana</family>
+        <given>Erwin</given>
+      </name>
+      <id>erwinmaulana@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Andriyani</family>
+        <given>Fera</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Fera Andriyani Djakfar (2123108001)</item>
+  </corp_creators>
+  <title>"@arabiyahtalks”  تحليل استراتيجية الرقمية في حساب إنستجرام &#13;
+على اتقان مهارة الكلام</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>Digital strategy, @arabiyahTalks Instagram account, speaking skills</keywords>
+  <abstract>يهدف هذا البحث إلى تحليل الاستراتيجيات الرقمية التي يستخدمها حساب إنستَجرام @arabiyahTalks في تعزيز مهارة الكلام لدى متابعيه. وتنبع خلفية هذا البحث من الانتشار الواسع لاستخدام وسائل التواصل الاجتماعي كوسيلة تعليمية مرنة وتفاعلية وقادرة على الوصول إلى جمهور واسع. ويُعد حساب @arabiyahTalks من المنصات التعليمية في مجال اللغة العربية، حيث جذب أكثر من ١٥٥ ألف متابع من خلال محتويات متنوعة تهدف إلى دعم مهارة الكلام. استخدم هذا البحث المنهج الوصفي النوعي بأسلوب دراسة الحالة. وتم جمع البيانات من خلال الملاحظة لنشاطات الحساب، والمقابلات المعمقة مع صاحب الحساب وبعض المتابعين النشطين، بالإضافة إلى توثيق المحتوى المنشور. وتم تحليل البيانات وفق نظرية مايلز وهوبرمان، التي تتضمن تقليص البيانات، وعرضها، واستخلاص النتائج. أظهرت نتائج البحث أن الاستراتيجيات الرقمية التي تم تطبيقها تشمل إعداد محتوى مبني على الحاجات التواصلية، واستخدام تعليقات مكتوبة باللغة العربية مع الترجمة، والتفاعل النشط من خلال التعليقات والبث المباشر، بالإضافة إلى عرض مقاطع فيديو قصيرة تحتوي على حوارات سياقية. وقد ساعدت هذه الاستراتيجيات على زيادة تفاعل المتابعين وتوفير محفزات تعليمية غير مباشرة. فإن المحتوى المعروض يساعد على تعزيز الثقة بالنفس، وتوسيع المفردات، وتسهيل الفهم في ممارسة التحدث باللغة العربية. وبذلك، يتبين أن وسائل التواصل الاجتماعي يمكن أن تكون بديلاً استراتيجياً فعالاً في دعم تعلم اللغة، وخاصة في تنمية مهارة الكلام.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abdul Basith, Yusuf Setiawan. "Implementasi Biah Lughowiyyah Dalam Meningkatkan Maharah Kalam." Jurnal Al-Ma'rifah: Jurnal Pendidikan Islam, Vol. 2, No. 1, Januari 2022.&#13;
+Amalia Tauhidah, Nadifah, dan Azhar Arij Abiyyah. "Strategi Konten Pembelajaran Bahasa Arab pada Instagram: Analisis Komparatif Akun Edukasi." Volume 5, No. 3 (September 2024).&#13;
+Ambarsari, Zukhruf. "Penggunaan Instagram Sebagai Media Pembelajaran Bahasa dan Sastra Indonesia Pada Era 4.0." Tahun (2020).&#13;
+Arikunto, S. Prosedur Penelitian: Suatu Pendekatan Praktik, ed. revisi VI (Jakarta: Rineka Cipta, 2007).&#13;
+Fauziah Sri Indrapura, Putri, dan Uus Mohammad Darul Fadli. "Analisis Strategi Digital Marketing di Perusahaan Cipta Grafika." Volume 2, Nomor 8, Agustus 2023.&#13;
+Fahmi Abu Bakar. Mencerna Situs Jejaring Sosial (Jakarta: Elex Media Komputindo, 2011).&#13;
+Fuja Siti Fujiawati dan Reza Mauldy Raharja. "Pemanfaatan Media Sosial (Instagram) sebagai Media Penyajian Kreasi Seni dalam Pembelajaran." Vol. 6, No. 1 (April 2021).&#13;
+Hadi, Ahmad Syaiful. "Pengaruh Penggunaan Media Interaktif terhadap Peningkatan Maharotul Kalam." Arabiyat: Jurnal Pendidikan Bahasa Arab, 2023.&#13;
+Hadi Saputra, Marsiah, dan Cecep Zakarias El Bilad. "Analisis Kualitas Instagram @kursus_Arab_Alazhar dalam Pembelajaran Bahasa Arab Online." Vol. 20, No. 1 (2021).&#13;
+Hidayat, T. dan R. Agustin. "Rancangan Strategi Pendidikan Berbahasa Santun dalam Pembelajaran Berbicara." Literasi: Jurnal Ilmiah Pendidikan Bahasa, Sastra Indonesia dan Daerah, Vol. 9, No. 2, 2019, hlm. 61-66.&#13;
+Indah Khairany, Maghfirah Chairunnisa, dan Muhammad Arifin. "Peran Strategi Pembelajaran dan Implementasinya Pada Era Digital." Vol. 3, No. 1 (Januari 2024): 8-14.&#13;
+Jannah, N. A. S., dan K. Safitri. "Model Pembelajaran Kontekstual sebagai Strategi Pembelajaran Bahasa Arab." Prosiding Konferensi Nasional Bahasa Arab, No. 7, 2021, hlm. 272-286.&#13;
+Kotler, Philip, dan Gary Armstrong. Principle of Marketing, edisi ke-15 (New Jersey: Pearson Prentice Hall, 2014).&#13;
+Kuswoyo. "Konsep Dasar Pembelajaran Maharah Al-Kalam", An-Nuha, No 1 Volume Juli, 2017.&#13;
+Laela, Nur, Muh. Adzam, dan Dwi Putri Vidiastuti. "Strategi Transformasi Digital," 2024.&#13;
+Latifah, Nur Laela Dian, Muh. Adzam, dan Dwi Putri Vidiastuti. "Strategi Transformasi Digital," 2024.&#13;
+Mappiara, Zahra Atika, Muh. Arif, Mukhtar I. Miolo, Suleman D. Kadir. “Isu dan Problematika dalam Pembelajaran Maharah Kalam.” Al-Kilmah: Jurnal Pendidikan Bahasa Arab dan Humaniora.&#13;
+Moleong, Lexy J. Metodologi Penelitian Kualitatif (Bandung: Remaja Rosdakarya, 2005).&#13;
+Mustofa, Syaifu. Strategi Pembelajaran Bahasa Arab Inovatif, Malang: UIN Maliki Press, 2017.&#13;
+Ningsih, Elisa Pitria. "Implementasi Teknologi Digital dalam Pendidikan: Manfaat dan Hambatan." 2023.&#13;
+Ni'mah, Khoirotun, Ida Latifatul Umroh, dan Ayu Rohmana. “Penerapan Media Pembelajaran Roda Mufrodat untuk Meningkatkan Maharah Kalam Siswa Kelas 1 MTs Tanwirul Qulub Sungelebak Karanggeneng Lamongan,” Vol 2 No 1 (2021).&#13;
+Nugraha, P. "Dikotomi Pembelajaran Bahasa Arab: Antara Knowledge dan Performance," dalam Arabiya: Jurnal Pendidikan Bahasa Arab, Vol. 8, No. 1, 2016, hlm. 119-139.&#13;
+Pitria Ningsih, Elisa. "Implementasi Teknologi Digital dalam Pendidikan: Manfaat dan Hambatan." 2023.&#13;
+Puntoadi, Danis. Menciptakan Penjualan Melalui Social Media (Jakarta: PT. Elex Media Komputindo, 2011).&#13;
+Putri Fauziah Sri Indrapura, Putri, dan Uus Mohammad Darul Fadli. “Analisis Strategi Digital Marketing di Perusahaan Cipta Grafika.” Volume 2, Nomor 8, Agustus 2023.&#13;
+Qori’ah, Evi Eliya, M. Abdul Jalal, Rahmadani Lubis. "Penggunaan Media Instagram @Arabiyahtalk Dalam Maharah Kitabah Mahasiswa Bahasa Arab." Vol. 11, No. 1, Juni 2023.&#13;
+Rahmawati, A., dan A. N. Laila. “Model Pembelajaran Bahasa Arab di SMPUT Bumi Kartini dalam Meningkatkan Kemampuan Siswa Berbahasa Arab,” dalam Al-Fikri: Jurnal Studi dan Penelitian Pendidikan Islam, Vol. 2, No. 2, 2019, hlm. 55-65.&#13;
+Rafiq, A. Dampak Media Sosial terhadap Perubahan Sosial Suatu Masyarakat, vol. 1, no. 1 (2020).&#13;
+Rismawati, Rifa Sabila Yunia. "Pembelajaran Bahasa Arab Berbantuan Media Instagram untuk Meningkatkan Minat Belajar Siswa Madrasah Tsanawiyah." Vol. 9, No. 2, 2023: 817-825.&#13;
+Safitri, K., dan N. A. S. Jannah. "Model Pembelajaran Kontekstual sebagai Strategi Pembelajaran Bahasa Arab." Prosiding Konferensi Nasional Bahasa Arab, No. 7, 2021, hlm. 272-286.&#13;
+Sagala, S. Manajemen Strategik Dalam Peningkatan Mutu Pendidikan: Pembuka Ruang Kreativitas, Inovasi dan Pemberdayaan Potensi Sekolah dalam Sistem Otonomi Daerah (Bandung: Alfabeta, 2007).&#13;
+Sallis, E. Total Quality Management in Education. Manajemen Mutu Pendidikan, alih bahasa oleh A. A. Riyadi dan Fahrurrozi (2010).&#13;
+Saputra, Prayoga, Ifkar Rasyid, dan Mamluatul Hasanah. "Analysis of Arabic Language Learning on the Arabiyah Talks Instagram from a Constructivist Approach Perspective." Volume 5, No. 2 (2023).&#13;
+Saputra, Hadi, Marsiah, dan Cecep Zakarias El Bilad. "Analisis Kualitas Instagram @kursus_Arab_Alazhar dalam Pembelajaran Bahasa Arab Online." Vol. 20, No. 1 (2021).&#13;
+Setiawan, Yusuf, dan Abdul Basith. "Implementasi Biah Lughowiyyah Dalam Meningkatkan Maharah Kalam." Jurnal Al-Ma'rifah: Jurnal Pendidikan Islam, Vol. 2, No. 1, Januari 2022.&#13;
+Sugiyono. Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan R&amp;D (Bandung: Alfabeta, 2011).&#13;
+Sugiyono. Metode Penelitian Kuantitatif, Kualitatif, dan R&amp;D (Bandung: Alfabeta, 2013).&#13;
+Sule, E. T., dan K. Saefullah. Pengantar Manajemen (Jakarta: Prenada Media, 2006).&#13;
+Takdir, Takdir, dan Amran AR. "Penugasan Pembuatan Media Audio Visual Percakapan Bahasa Arab Untuk Meningkatkan Keterampilan Berbahasa Mahasiswa Pendidikan Bahasa Arab IAI Muhammadiyah Sinjai." Tadrib: Jurnal Pendidikan Agama Islam, Vol. 2, No. 2, Oktober 2020.&#13;
+Tita Gracela Ham. Pengukuran Efektivitas Media Promosi dengan Pendekatan EPIC Model (Yogyakarta, 2014).&#13;
+Zuliatin Nafisah. “Peningkatan Keterampilan Berbicara (Maharah Kalam) Bahasa Arab Melalui Media Gambar,” dalam EduGlobal: Jurnal Pendidikan Islam, Vol. 2, No. 4, 2022.&#13;
+Zahra Atika Mappiara, Muh. Arif, Mukhtar I. Miolo, Suleman D. Kadir. “Isu dan Problematika dalam Pembelajaran Maharah Kalam,” dalam Al-Kilmah: Jurnal Pendidikan Bahasa Arab dan Humaniora.&#13;
+Zukhruf Ambarsari. "Penggunaan Instagram Sebagai Media Pembelajaran Bahasa dan Sastra Indonesia Pada Era 4.0." Tahun (2020)</referencetext>
+</eprint>

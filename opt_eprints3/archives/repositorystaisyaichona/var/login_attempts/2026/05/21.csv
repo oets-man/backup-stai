@@ -1,0 +1,6 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2026-05-21T09:25:14Z","admin","","36.74.105.64","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","b328318bf9a60f2e7742a2a618dca8f3"
+"2026-05-21T09:28:26Z","faiqur ridwan","","36.74.105.64","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","151","4099a98a66f299c2aedb4550d2fe7da2"
+"2026-05-21T09:34:25Z","admin","","36.74.105.64","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","ab2a847662b250f26284993d10772339"
+"2026-05-21T09:34:48Z","faiqur ridwan","","114.5.105.155","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.2 Mobile/15E148 Safari/604.1","http://repository.iaisyaichona.ac.id/cgi/users/home","success","151","952dba61183ba7cc61b6cfb06dcbf4d6"
+"2026-05-21T09:36:05Z","abdul karim","","36.74.105.64","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:150.0) Gecko/20100101 Firefox/150.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","152","7b28596e049122578d7051a2537b0f64"

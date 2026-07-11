@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/382">
+  <eprintid>382</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9353">
+      <docid>9353</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13730">
+          <fileid>13730</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9353</objectid>
+          <filename>Pendahuluan  (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>402bc9c6e37fc43abc322a26c40657a2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1282593</filesize>
+          <mtime>2025-07-12 12:32:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/1/Pendahuluan%20%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan  (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9354">
+      <docid>9354</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13732">
+          <fileid>13732</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9354</objectid>
+          <filename>BAB 1 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>035f033c38bb85e2647915812a8a70ef</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>699628</filesize>
+          <mtime>2025-07-12 12:33:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/2/BAB%201%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9355">
+      <docid>9355</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13734">
+          <fileid>13734</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9355</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>77827e373ff122d03b8b1a782f38710b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>730745</filesize>
+          <mtime>2025-07-12 12:33:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9356">
+      <docid>9356</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13736">
+          <fileid>13736</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9356</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d286e79c132100b2e669114395410f18</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>686378</filesize>
+          <mtime>2025-07-12 12:33:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9357">
+      <docid>9357</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13738">
+          <fileid>13738</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9357</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>61b65f64c717f05755210001a9cfa573</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>762900</filesize>
+          <mtime>2025-07-12 12:34:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9358">
+      <docid>9358</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13740">
+          <fileid>13740</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9358</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a9a10c5508b32df333cfe93ac8144dc4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>669106</filesize>
+          <mtime>2025-07-12 12:34:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9359">
+      <docid>9359</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13742">
+          <fileid>13742</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9359</objectid>
+          <filename>LAMPIRAN .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>52e71b1c35ec53001832a6d503dbf8c3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>706245</filesize>
+          <mtime>2025-07-12 12:35:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/382/7/LAMPIRAN%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>382</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>130</userid>
+  <dir>disk0/00/00/03/82</dir>
+  <datestamp>2025-07-12 12:57:42</datestamp>
+  <lastmod>2025-07-12 12:57:42</lastmod>
+  <status_changed>2025-07-12 12:57:42</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/382/1/Pendahuluan%20%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/382/2/BAB%201%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/382/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/382/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/382/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/382/6/BAB%205.pdf|/style/images/fileicons/text.png;/id/eprint/382/7/LAMPIRAN%20.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Mujib</family>
+        <given>Mujib</given>
+      </name>
+      <id>mujibspy@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>EL RAHMA</family>
+        <given>Vicky</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Dr. R. Arif mulyohadi(2105096601)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PENERAPAN PRINSIP RESTORATIVE&#13;
+ JUSTICE DALAM PERSEPEKTIF UNDANG UNDANG PERPOL NO 08 TAHUN 2021 DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>Restorative Justice, Perpol No. 8 Tahun 2021</keywords>
+  <abstract>Skripsi ini bertujuan untuk menganalisis penerapan prinsip restorative justice dalam Peraturan Kepolisian Negara Republik Indonesia Nomor 8 Tahun 2021, yang mengatur penanganan tindak pidana berdasarkan keadilan restoratif. Pendekatan keadilan restoratif menawarkan alternatif penyelesaian perkara pidana yang menekankan pada pemulihan hubungan antara pelaku, korban, dan masyarakat, dibandingkan dengan pendekatan hukuman konvensional yang cenderung lebih bersifat retributif. Restorative justice bukan hanya mengedepankan hukuman, tetapi lebih pada perbaikan sosial yang melibatkan korban, pelaku, dan masyarakat sebagai pihak yang memiliki peran penting dalam pemulihan kondisi pasca-perkara&#13;
+Penelitian ini menggunakan pendekatan yuridis-normatif dengan melakukan analisis terhadap substansi hukum yang terdapat dalam Perpol No. 8 Tahun 2021, serta mengkaji relevansinya dengan prinsip-prinsip hukum pidana Islam. Hasil penelitian menunjukkan bahwa Perpol No. 8 Tahun 2021 memberikan dasar hukum yang jelas bagi penerapan restorative justice oleh kepolisian, khususnya dalam kasus pidana ringan. Proses restorative justice ini diharapkan dapat mengurangi beban sistem peradilan pidana dan memberikan ruang bagi pelaku untuk menebus kesalahan mereka melalui mediasi dengan korban. Proses ini juga diharapkan mempercepat penyelesaian perkara yang tidak terlalu berat dan mencegah penumpukan kasus di pengadilan.&#13;
+Namun, dalam implementasinya, terdapat tantangan berupa tumpang tindih kewenangan antara kepolisian dan kejaksaan dalam penerapan restorative justice, serta kendala terkait pemahaman dan pelaksanaan prosedur di lapangan oleh aparat penegak hukum. Tidak semua penyidik atau aparat kepolisian memiliki pemahaman yang sama mengenai prosedur dan tujuan restorative justice, yang dapat menyebabkan ketidaksesuaian dalam penerapannya. Di samping itu, keberhasilan restorative justice sangat tergantung pada kesediaan dan kesepakatan damai dari korban, yang terkadang sulit tercapai.&#13;
+Selain itu, penerapan restorative justice juga dapat memberikan peluang untuk meningkatkan partisipasi masyarakat dalam proses penegakan hukum, mempercepat penyelesaian perkara, serta memperbaiki hubungan antara pelaku dan korban dalam perspektif sosial. Dengan kata lain, pendekatan ini memungkinkan terciptanya kedamaian dalam masyarakat dan mengurangi angka kejahatan berulang. Namun, masih diperlukan penguatan pengawasan dan pelatihan bagi aparat penegak hukum untuk memastikan prinsip keadilan restoratif dapat diterapkan dengan efektif dan sesuai dengan norma yang berlaku di Indonesia.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>Repository.iaisysichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Ahmad munir, “Resistensi Masyarakat terhadap Restorative Justice: Studi Kasus di Pengadilan Negeri Surakarta,” Jurnal Kriminologi Indonesia, Vol. 15, No. 1, 2024, h. 30-33.&#13;
+AL-Qadarawi yusuf  fiqh maqashid syariah. cairo dar al-shuruq 2006&#13;
+Barda Nawawi Arief, Mediasi Penal: Penyelesaian Perkara di Luar Pengadilan, Jakarta: Genta Publishing, 2018, hlm. 92.&#13;
+Barda Nawawi Arief, Mediasi Penal: Penyelesaian Perkara di Luar Pengadilan, Jakarta: Genta Publishing, 2018, hlm. 92.&#13;
+Departemen Agama RI, Al-Qur’an dan Terjemahannya, Jakarta: Kementerian Agama RI, 2019. Lihat: QS. Al-Hujurat: 10 dan QS. Al-Baqarah: 178.&#13;
+E.Y. Kanter dan S.R. Sianturi, Asas-Asas Hukum Pidana di Indonesia dan Penerapannya, Jakarta: Storia Grafika, 2002, hlm. 137&#13;
+E.Y. Kanter dan S.R. Sianturi, Asas-Asas Hukum Pidana di Indonesia dan Penerapannya, Jakarta: Storia Grafika, 2002, hlm. 137&#13;
+Eva Achjani zulfa 2010 ”keadilan restorative justice dan revitalisasi lembaga adat” jurnal kriminologi Indonesia, volume 6 N II h.184&#13;
+Hiariej, E. O. S., Prinsip-Prinsip Dasar Hukum Pidana, Yogyakarta: Cahaya Atma Pustaka, 2021, hlm. 221&#13;
+Howard Zehr, The Little Book of Restorative Justice (New York: Good Books, 2002), h. 19. Peraturan Kapolri Nomor 08 Tahun 2021, Pasal 1.&#13;
+Ibid., Pasal 11 dan 12.&#13;
+Ibid., Pasal 2 dan 3.&#13;
+Ibid., Pasal 5.&#13;
+Kamus besar bahasa indonesia, https:/kbbi.web.id&#13;
+kepolisian Negara republic Indonesia, peraturan kapolri No 08 tahun 2021 tentang restorative justice,pasal 1 ayat 3&#13;
+Kitab Undang-Undang Hukum Acara Pidana (KUHAP), Pasal 5.&#13;
+Luthfi Rahman, "Harmonisasi Restorative Justice dalam Hukum Islam dan Hukum Positif," Jurnal Ilmu Hukum, 2021, h. 45-46.&#13;
+Mahkamah Agung (Perma No. 4 Tahun 2014), Kejaksaan (SE Jaksa Agung No. 15 Tahun 2020), serta Kementerian Hukum&#13;
+Mohammad Kuswadi, dkk. Pedoman penulisan skripsi Hukum Pidana Islam. Bangkalan: STAIS, 2020. H. 11&#13;
+Muhaimin, metode penelitian hukum, (mataram: mataram University Press, 2020&#13;
+Muhammad abu zahra AL-Jarima wa al –uqubah fiq alfiqih al islami (bayrut: dar al-fikr , 1998) hal 123-125&#13;
+Muladi, Kapita Selekta Sistem Peradilan Pidana, Semarang: Badan Penerbit Universitas Diponegoro, 1995, hlm. 70.&#13;
+Peter Mahmud Marzuki, S,H. Penelitian Hukum. Jakarta : Kencana, 2005, hal. 60.&#13;
+Peraturan Kepala Kepolisian Negara Republik Indonesia Nomor 8 Tahun 2021&#13;
+Peraturan Kepolisian Negara Republik Indonesia Nomor 8 Tahun 2021, Pasal 1 angka 3.&#13;
+Peraturan Kepolisian Negara Republik Indonesia Nomor 8 Tahun 2021 tentang Penanganan Tindak Pidana Berdasarkan Keadilan Restoratif, Pasal 1 dan 5.&#13;
+Peter Mahmud Marzuki. Penelitian hukum. Jakarta: kencana. 20219. Hlm 35.&#13;
+Raharjo satjipto. hukum dalam persepektif moral dan politik. Jakarta; kompas, 2009 &#13;
+Rekonsiliasi Afthonul Afif, Pemaafan, dan Restoraive Justice Yogyakarta, Pustaka Pelajar, 2015, hlm. 341 350&#13;
+Sukardi, Konsep Penyidikan Restorative Justice, PT Raja Grafindo Persada, Jakarta, 2020, hal 95.&#13;
+Undang-Undang Nomor 2 Tahun 2002 tentang Kepolisian Negara Republik Indonesia, khususnya Pasal 18 ayat (1)&#13;
+Undang-Undang Republik Indonesia Nomor 2 Tahun 2002 tentang Kepolisian Negara Republik Indonesia, Pasal 18 ayat (1)&#13;
+Wahhab Al-zuhaili, Al fiqh al-islami wa adillatuhu, jilid VII (Damaskus: Dar al-fikr 1998) h. 541&#13;
+Yustinus Suhardi Ruman, “Keadilan Hukum dan Penerapannya dalam Pengadilan”, Jurnal Humaniora, Volume 3 Nomor2, Oktober 2012, hal 348.</referencetext>
+</eprint>

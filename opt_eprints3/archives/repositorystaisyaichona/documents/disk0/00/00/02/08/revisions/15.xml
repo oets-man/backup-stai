@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/208">
+  <eprintid>208</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4812">
+      <docid>4812</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6915">
+          <fileid>6915</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4812</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d0b0c9adb45aece951c40a378ab2dc50</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>752915</filesize>
+          <mtime>2025-06-17 09:38:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/208/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>208</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4813">
+      <docid>4813</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6917">
+          <fileid>6917</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4813</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f64661b6f6d0466e18be0e98afa1de17</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>277519</filesize>
+          <mtime>2025-06-17 09:38:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/208/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>208</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>62</userid>
+  <dir>disk0/00/00/02/08</dir>
+  <lastmod>2025-06-20 04:49:07</lastmod>
+  <status_changed>2025-06-17 09:48:23</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/208/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/208/6/BAB%205.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>miranti</family>
+        <given>miranti</given>
+      </name>
+      <id>miranti0908@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Moh</family>
+        <given>Rofi'i</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <title>تعليم مهارة الكتابة على أساس تعليم فن الخط العربي ومشكلاته لدى طالبات دورة اللغة العربية بمعهد شيخنا محمّد خليل&#13;
+ سنة الدراسة 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <abstract>يهدف هذا البحث إلى دراسة تعليم مهارة الكتابة باللغة العربية من خلال فنّ الخط العربي لدى الطالبات في دورة اللغة العربية بمعهد شيخنا محمد خليل للعام الدراسي 2024-2025. استخدمت الباحثة المنهج الوصفي النوعي مع أدوات الملاحظة والمقابلة والتوثيق، معتمدةً خط النسخ كنموذج رئيسي لسهولته وملاءمته للمبتدئات. توصّلت الدراسة إلى أنّ عملية التعليم تمرّ بأربع مراحل: التعرّف على أنواع الخط وتدريب الحروف، وصل الحروف، نسخ الآيات القصيرة، ثم التدريب للمسابقات. وقد أظهرت النتائج فاعلية هذا الأسلوب في تحسين تنظيم الكتابة وجمالها، إلى جانب تعزيز تقدير الطالبات للفنّ الإسلامي. رغم الإيجابيات، ظهرت عدة مشكلات مثل نقص الأدوات، ضيق الوقت، قلة المدرّبين، وضعف الحافز. لذا توصي الباحثة بتوفير اللوازم، عقد دورات تدريبية للمدرّسين، وإعداد كتاب إرشادي، على أمل تطوير تعليم اللغة العربية المدمج بالخط العربي في البيئة التعليمية الدينية.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <pages>59</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

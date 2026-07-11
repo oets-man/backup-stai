@@ -1,0 +1,7 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-02-26T01:19:20Z","admin","","182.1.107.134","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","4e8ccb89c0f648bfe5c00a3e28b65e31"
+"2025-02-26T02:17:05Z","admin","","182.1.107.134","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","6c61f626fe7f8ccae6846770f40d6998"
+"2025-02-26T02:21:34Z","admin","","182.1.107.134","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","db2b515ec2fa6f6f19fa6c79733690a8"
+"2025-02-26T02:43:02Z","admin","","182.1.107.134","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","171b6034d90f94a7e9744f158819f9fd"
+"2025-02-26T02:48:41Z","pustakawan","","182.1.107.134","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","9","9c7bcfe1d6b397c1d3593f82deeb3b46"
+"2025-02-26T06:28:28Z","admin","","180.253.42.67","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","24259a98aabf914ca3ef6e6d4c884453"

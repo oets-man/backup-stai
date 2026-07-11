@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/367">
+  <eprintid>367</eprintid>
+  <rev_number>57</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9401">
+      <docid>9401</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13803">
+          <fileid>13803</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9401</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f7a6ef41b720508e8ea0bd2493346b79</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>454449</filesize>
+          <mtime>2025-07-14 05:00:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>7</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9437">
+      <docid>9437</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13848">
+          <fileid>13848</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9437</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>46fdd3b6f84fb45ea822b6380be12c69</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>971719</filesize>
+          <mtime>2025-07-14 12:23:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/43/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>43</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9438">
+      <docid>9438</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13850">
+          <fileid>13850</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9438</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7a0b10668665acce41123678db553fdb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>382802</filesize>
+          <mtime>2025-07-14 12:23:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/44/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>44</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9439">
+      <docid>9439</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13852">
+          <fileid>13852</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9439</objectid>
+          <filename>BAB III (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f765aae1580ff240b3c3a324af54a578</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>191425</filesize>
+          <mtime>2025-07-14 12:23:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/45/BAB%20III%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>45</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9440">
+      <docid>9440</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13854">
+          <fileid>13854</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9440</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4611c3469374514577d0ff978047251d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>546275</filesize>
+          <mtime>2025-07-14 12:24:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/46/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>46</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9441">
+      <docid>9441</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13856">
+          <fileid>13856</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9441</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3813e06a9dd45e7bfc14c33b9dbf76bf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>181144</filesize>
+          <mtime>2025-07-14 12:24:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/47/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>47</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9442">
+      <docid>9442</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13858">
+          <fileid>13858</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9442</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5af8dfdd1fa804a0f60fbf9d552dd6ff</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>448193</filesize>
+          <mtime>2025-07-14 12:25:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/367/48/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>367</eprintid>
+      <pos>48</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>104</userid>
+  <dir>disk0/00/00/03/67</dir>
+  <lastmod>2025-07-14 12:26:00</lastmod>
+  <status_changed>2025-07-14 07:16:09</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/367/43/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/367/44/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/367/7/LAMPIRAN.pdf|/style/images/fileicons/text.png;/id/eprint/367/48/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/367/45/BAB%20III%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/367/46/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/367/47/BAB%20V.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>muniri</family>
+        <given>muniri</given>
+      </name>
+      <id>munirialmakwi</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>el rahma</family>
+        <given>vicky izza</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>molyohadi</family>
+        <given>arif</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>achmad</family>
+        <given>achmad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Vicky Izza el rahma (21010448901)</item>
+  </corp_creators>
+  <title>ANALISIS HUKUM PIDANA ISLAM TERHADAP PUTUSAN MAJELIS HAKIM PENGADILAN NEGERI BANGKALAN NOMOR 137/PID/SUS/2024/PN.BKL.TENTANG PENDISTRIBUSIAN VIDEO ASUSILA &#13;
+OLEH AKELOY PRODUCTION</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Kata Kunci: Hukum Pidana Islam, Video Asusila, UU ITE, Takzir, Putusan Pengadilan</keywords>
+  <abstract>ABSTRAK&#13;
+Muniri, NIM: 11636210023. Analisis Hukum Pidana Islam Terhadap Putusan Majelis Hakim Negeri Bangkalan Nomor 137/Pid.Sus/Pn.Bkl. Tentang Pendistribusian Video Asusila Oleh Akeloy Produktion, Program Studi Hukum Pidana Islam, Institut Syaichona Moh. Cholil Bangkalan, Madura. Dosen Pembimbing: Dr. Vicky Izza EL Rahmah M.Th.I&#13;
+&#13;
+Perkembangan teknologi informasi di era digital membawa dampak positif sekaligus memunculkan tantangan hukum baru, terutama terkait penyebaran konten asusila di media digital, yang menjadi fokus dalam skripsi ini melalui analisis hukum pidana Islam terhadap putusan Pengadilan Negeri Bangkalan Nomor 137/Pid.Sus/2024/PN.Bkl atas kasus pendistribusian video asusila oleh Akeloy Production, dengan tujuan menelaah dasar pertimbangan yuridis hakim serta kesesuaian hukumannya menurut perspektif hukum pidana Islam, melalui metode penelitian hukum normatif yang menggabungkan pendekatan perundang-undangan, konseptual, dan kasus, serta bersumber dari studi pustaka dan dokumentasi putusan pengadilan, yang hasilnya menunjukkan bahwa terdakwa terbukti melanggar Pasal 27 ayat (1) jo. Pasal 45 ayat (1) UU ITE dan dijatuhi pidana penjara lima bulan serta denda Rp10.000.000,00, sementara dalam hukum pidana Islam perbuatan tersebut tergolong takzir—yakni pelanggaran yang sanksinya tidak ditentukan secara eksplisit dalam Al- Qur’an dan Hadis sehingga menjadi kewenangan hakim—dan putusan hakim dalam perkara ini mencerminkan keterpaduan antara hukum positif dan prinsip-prinsip hukum pidana Islam dalam menangani kasus penyebaran konten asusila di era digital, yang diharapkan dapat memberikan kontribusi akademik dan praktis dalam pengembangan sistem hukum yang bermoral dan berkeadilan.&#13;
+&#13;
+Kata Kunci: Hukum Pidana Islam, Video Asusila, UU ITE, Takzir, Putusan Pengadilan</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>57</pages>
+  <institution>Institut Agama Islam SyaichonaMohammad Cholil Bangkalan</institution>
+  <department>S1 -Hukum pidana islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+Abu Bakr, Jabir al-Jazairi. Ensiklopedi Muslim.	&#13;
+Ahmad bin Faris. 1991. Mu'jam Maqāyīs al-Lughah, ed. Abd al-Salām Muḥammad Hārūn. Beirut: Dār al-Fikr.&#13;
+Ahmad Syarbaini. 2023. “Konsep Takzir Menurut Perspektif Hukum Pidana Islam.” Jurnal Tahqiqo, Vol. 17, No. 2.&#13;
+Agarwal, R. A. 2020. Teknologi Informasi dalam Dunia Modern. Yogyakarta: Pustaka Ilmu.&#13;
+Ali, Muhammad Daud. 1898. Hukum Islam: Pengantar Hukum Islam dan Tata Hukum Islam di Indonesia. Jakarta: Rajawali Press.&#13;
+Ali, Zainuddin. 2007. Hukum Pidana Islam. Jakarta: Sinar Grafika.&#13;
+Anwar. 2020. Perkembangan Teknologi dan Dampaknya terhadap Kehidupan Modern. Jakarta: Pustaka Teknologi.&#13;
+Atiga, Quraish Shihab, M. Tafsir al-Mishbah, Jilid 6. Jakarta: Lentera Hati, 2002.&#13;
+Audah, Abdul Al-Qadir. 2013. At-Tasyri’ al-Jinā’ī al-Islāmy. Dari al-Kitāb al-‘Araby.&#13;
+Al-Ghazali. 2005. Iḥyā’ ‘Ulūm al-Dīn, Jilid 4. Beirut: Dār al-Ma‘rifah&#13;
+Bambang. 2023. Penyalahgunaan Teknologi dan Dampaknya terhadap Moral Masyarakat. Jakarta: Pustaka Media.&#13;
+Benut, Komeliut dan Muhammad Azhar. 2020. “Metodologi Penelaian Hukum sebagai Instrumen Mengurai Permasalahan Hukum Kontemporer.” Jurnal Gema Keadilan, Vol. 7, Edisi 1.&#13;
+Daifulla. 2023. Tindak Pidana Penyebaran Konten Asusila dan Sanksinya (Perbandingan UU No. 19 Tahun 2016 dan Qanun Aceh No. 6 Tahun 2014). Banda Aceh: Universitas Islam Negeri Ar-Raniry.&#13;
+Deriktori Putusan Mahkamah Agung Republik Indonesia. Nomor Registrasi Perkara: 137/Pid.Sus/2024/PN Bkl. Diakses melalui: https://www.mahkamahagung.go.id/id&#13;
+Djazuli. 2015. Fiqh Jinayah (Upaya Menanggulangi Kejahatan dalam Islam). Jakarta: PT Raja Grafindo Persada.&#13;
+Eendi, Junaidi dan Jhoni Ibrahim. 2018. Metode Penelitian Hukum: Normatif dan Empiris. Jakarta: Kencana.&#13;
+Fuady, Munir. 2007. Teori Hukum dan Penerapannya. Bandung: Citra Aditya Bakti..&#13;
+Haq, Islamul. 2020. Fiqh Jinayah. Sulawesi Selatan: IAIN Parepare Nusantara Press.&#13;
+Mardani. 2019. Hukum Pidana Islam. Jakarta: Kencana (Divisi dari Prenada Media Group).&#13;
+Nasution. 1986. Pokok-pokok Hukum Pidana Islam. Jakarta: Bulan Bintang.&#13;
+Nugroho, Yanuar. 2019. Pemanfaatan Teknologi Informasi dan Komunikasi untuk Pembangunan Sosial. Depok: Universitas Indonesia.&#13;
+Peter, John. 2020. Transformasi Digital dan Masyarakat: Peran Teknologi Informasi dan Komunikasi. Cambridge: Cambridge University Press.&#13;
+Ramli, S. 2021. Dampak Penyalahgunaan Teknologi dalam Kehidupan Sosial. Bandung: Media Akademika.&#13;
+Rosidin. 2020. Pendidikan Agama Islam. Malang: CV Media Sutra.&#13;
+www.kbbi.lektur.id. “Arti Penyebaran di Kamus Besar Bahasa Indonesia (KBBI).” Diakses pada 25 Desember 2024 melalui: https://kbbi.lektur.id/menyebarkan&#13;
+www.kbbi.lektur.id. “Arti Asusila di Kamus Besar Bahasa Indonesia (KBBI).” Diakses pada 25 Desember 2024 melalui: https://kbbi.lektur.id/susila&#13;
+Yuliati Amperaningsih &amp; Almurhan. 2012. “Fenomena Perilaku Seks Remaja di Kecamatan Punggur Kabupaten Lampung Tengah.” Diakses melalui: http://www.ejurnal.poltekkes-tjk.ac.id/, pada 11 November 2020.&#13;
+Zulkarnain, Ali Abu Bakar. 2019. Hukum Jinayat Aceh. Jakarta: Kencana.</referencetext>
+</eprint>

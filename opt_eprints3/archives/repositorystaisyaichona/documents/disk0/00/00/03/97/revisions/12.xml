@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/397">
+  <eprintid>397</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9976">
+      <docid>9976</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14732">
+          <fileid>14732</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9976</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4d62be752d83eea8cf513942fd355de7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1215929</filesize>
+          <mtime>2025-07-16 08:39:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9977">
+      <docid>9977</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14734">
+          <fileid>14734</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9977</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f659c74832999ca22ead1d58ca7fd457</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>310950</filesize>
+          <mtime>2025-07-16 08:40:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9978">
+      <docid>9978</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14736">
+          <fileid>14736</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9978</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>518cf8cb2e7e18b8dbe9d69d93d373f1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>581074</filesize>
+          <mtime>2025-07-16 08:40:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9979">
+      <docid>9979</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14738">
+          <fileid>14738</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9979</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>407032012fb4b074773aad03f4d04b40</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>207627</filesize>
+          <mtime>2025-07-16 08:40:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9980">
+      <docid>9980</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14740">
+          <fileid>14740</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9980</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>96c98c9fbae7f413eab6140ee1c6f16c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>311095</filesize>
+          <mtime>2025-07-16 08:40:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9981">
+      <docid>9981</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14742">
+          <fileid>14742</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9981</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8867e90a9cdc74be6944347cfacfee07</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>180113</filesize>
+          <mtime>2025-07-16 08:40:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9982">
+      <docid>9982</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14744">
+          <fileid>14744</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9982</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>25bb8eda7fe008505c032605197c2632</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1287336</filesize>
+          <mtime>2025-07-16 08:40:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/397/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>397</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>137</userid>
+  <dir>disk0/00/00/03/97</dir>
+  <lastmod>2025-07-16 08:50:21</lastmod>
+  <status_changed>2025-07-16 08:39:30</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/397/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/397/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/397/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/397/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/397/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/397/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/397/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Qulub</family>
+        <given>Ahmad Syifaul</given>
+      </name>
+      <id>syifakqulub7@gmail.com</id>
+    </item>
+  </creators>
+  <title>PERANAN ALUMNI DALAM MENINGKATKAN KEMANDIRIAN PESANTREN MELALUI USAHA (Studi kasus di Toko Hasbanah Pondok Pesantren Raudlatul Muta’allimin Al Aziziyah 1 Sebaneh Kelurahan Bancaran Kabupaten Bangkalan(</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+  </subjects>
+  <keywords>Alumni, Kemandirian, Usaha Pesantren, Ekonomi Syari’ah.</keywords>
+  <abstract>Penelitian ini bertujuan untuk memberikan pemahaman yang lebih baik mengenai kontribusi alumni terhadap pengembangan ekonomi pesantren melalui unit usaha ritel. Selain itu, penelitian ini juga bertujuan untuk mengeksplorasi relevansinya dalam mendorong tercapainya kemandirian pesantren secara berkelanjutan. Harapannya sinergi antara alumni dan pesantren dapat membentuk fondasi yang kuat dalam mencapai tujuan kemandirian ekonomi di lingkungan lembaga pendidikan Islam. Fokus utama kajian ini adalah bagaimana keterlibatan alumni tidak hanya sebatas dukungan finansial, tetapi juga mencakup aspek manajerial, ideologis, sosial, dan edukatif yang berperan penting dalam memperkuat pilar ekonomi pesantren. Keberadaan Toko Hasbanah sebagai unit usaha yang digagas dan dijalankan oleh para alumni menjadi manifestasi konkret dari komitmen mereka dalam mendorong pesantren menuju kemandirian ekonomi yang berkelanjutan.&#13;
+Penelitian ini menggunakan pendekatan kualitatif dengan metode deskriptif. Teknik pengumpulan data dilakukan melalui observasi, wawancara mendalam dengan pengurus pesantren, alumni, santri aktif, masyarakat sekitar, dan pengelola unit usaha, serta dokumentasi lapangan. Hasil penelitian menunjukkan bahwa alumni terlibat aktif dalam aspek perencanaan, permodalan, manajemen, serta pengawasan usaha pesantren. Keberadaan Toko Hasbanah memberikan kontribusi ekonomi nyata dalam menunjang operasional pesantren serta menjadi sarana pembelajaran kewirausahaan bagi santri.&#13;
+Hasil penelitian, Peran alumni Pondok Pesantren Raudlatul Muta’allimin Al-Aziziyah 1 Sebaneh Kelurahan Bancaran Kabupaten Bangkalan terbukti signifikan dalam mendukung kemandirian pesantren. Alumni tidak hanya terlibat secara finansial, tetapi juga berperan aktif dalam pengelolaan unit usaha pesantren, khususnya Toko Hasbanah. Keterlibatan tersebut mencakup penyediaan modal, pengelolaan harian, penyusunan strategi manajerial, hingga pemanfaatan teknologi komunikasi sebagai sarana koordinasi. Peran mereka menunjukkan kesadaran kolektif dan tanggung jawab moral terhadap almamater. Nilai loyalitas dan kepedulian alumni menjadi kekuatan utama dalam pengembangan pesantren secara mandiri dan berkelanjutan. Kontribusi alumni Pondok Pesantren Raudlatul Muta’allimin Al aziziyah 1 Sebaneh Kelurahan Bancaran Kabupaten Bangkalan dalam pengembangan Toko Hasbanah tidak hanya memberikan dampak pada aspek ekonomi, tetapi juga berperan sebagai sarana pendidikan karakter dan kewirausahaan bagi santri. Alumni menjadi inspirasi langsung bagi santri dalam membentuk sikap kerja keras, disiplin, dan tanggung jawab. Toko Hasbanah juga menjadi sumber pendanaan rutin pesantren untuk menunjang kegiatan operasional, pendidikan, dan perawatan fasilitas. Kontribusi ini memperlihatkan bahwa alumni memiliki peran strategis dalam mewujudkan kemandirian pesantren yang berbasis komunitas dan bernilai keberlanjutan. Peran alumni sejalan dengan prinsip ekonomi syariah yang menekankan keadilan, kebermanfaatan, dan keberlanjutan hidup umat.</abstract>
+  <date>2025-06-12</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>95</pages>
+  <institution>Institut Agama Islam  Syaichona Mohammad Cholil Bangkalan</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abu Bakar Ahmad bin ‘Amr al-Bazzar dan Muhammad bin Abdullah al-Hakim. Musnad al-Bazzar dan al-Mustadrak ‘ala al-Shahihain. Dalam Maktabah Syamilah. Diakses dari https://shamela.ws pada 3 Juli 2025 pukul 09.21.&#13;
+Zaini, Achmad. “Strategi Kemandirian Pesantren Sidogiri dalam Mewujudkan Pesantren Mandiri Berbasis Ekonomi.” Skripsi. UIN Maulana Malik Ibrahim, Malang, 2020.&#13;
+Afifuddin dan Saebani. Metodologi Penelitian Kualitatif. Bandung: Pustaka Setia, 2012.&#13;
+Anam, Ahmad Choirul. “Peran Alumni dalam Menumbuhkan Jiwa Kewirausahaan Santri di Pondok Pesantren Al-Hikam Depok.” Skripsi. Universitas Islam Negeri Syarif Hidayatullah, Jakarta, 2019.&#13;
+Nawawi, Ahmad. “Pesantren dan Pemberdayaan Ekonomi Masyarakat: Sebuah Pendekatan Kemandirian.” Jurnal Pendidikan Islam 9, No. 1 (Juni 2020)&#13;
+Nawawi, Ahmad. Model Kemandirian Pesantren dalam Perspektif Sosial Ekonomi. Skripsi. Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, 2020.&#13;
+Tofler, Alfin. Revolusi Dunia Usaha: Ekonomi Masa Depan dalam Era Informasi. Jakarta: Prenada Media, 2017.&#13;
+Amalia Rachmawati. “Mentoring Mahasiswa oleh Alumni dan Dampaknya terhadap Kompetensi Karier.” Jurnal Pendidikan Tinggi 15, No. 1 (2021)&#13;
+Wibowo, Amanda. “Alumni Giving and Institutional Development.” Jurnal Manajemen Pendidikan 7, No. 2 (November 2020)&#13;
+Hidayat, Anwar. “Pengertian dan Penjelasan Metodologi Penelitian.” Statistikian. Diakses dari https://www.statistikian.com/2016/11/metodologi-penelitian.html pada 6 Agustus 2020 pukul 11.41.&#13;
+Badan Pengembangan dan Pembinaan Bahasa. Kamus Besar Bahasa Indonesia. Edisi V. Jakarta: Kemdikbud, 2016.&#13;
+All Habsy, Bakhrudin. “Seni Memahami Penelitian Kualitatif dalam Bimbingan dan Konseling: Studi Literatur.” Jurnal Konseling Andi Matappa 1, No. 2 (2017)&#13;
+Hidayat, Beni dan Indrajit, Ricardus Eko. Kewirausahaan: Teori dan Praktik. Yogyakarta: Deepublish, 2020.&#13;
+BPS. Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2020. Jakarta: Badan Pusat Statistik, 2020.&#13;
+Mahfud, Choirul. “Peran Strategis Pesantren dalam Penguatan Ekonomi Umat.” Jurnal Akademika 22, No. 1 (2018)&#13;
+Dawami. Manajemen Pesantren dan Pemberdayaan Ekonomi. Yogyakarta: LKiS, 2015.&#13;
+Rukmana, Dedi. Kewirausahaan: Konsep dan Strategi. Bandung: Remaja Rosdakarya, 2019.&#13;
+Departemen Agama. Al-Qur’an dan Terjemahannya. Surabaya: Mahkota, 1989.&#13;
+Septianingsih, Diah Ayu. “Peran Unit Usaha Pesantren dalam Kemandirian Ekonomi Pesantren (Studi Kasus Baitunnu Tanggulangin Punggur Lampung Tengah).” Skripsi. Institut Agama Islam Negeri Metro, 2023.&#13;
+Putri, Dinda dan Wulandari, Rina dan Hidayat, Ahmad. “Pengaruh Kemandirian terhadap Hasil Belajar Siswa di Masa Pandemi.” EduHumaniora 12, No. 1 (Maret 2021) https://doi.org/10.17509/eh.v12i1.34567.&#13;
+Hardilawati. “Faktor-Faktor Penentu Keberhasilan Usaha Mikro Kecil dan Menengah (UMKM).” Jurnal Ilmiah Ekonomi dan Bisnis 10, No. 1 (Januari 2018)&#13;
+Haryono. “Peran Alumni dalam Meningkatkan Kualitas Perguruan Tinggi.” Jurnal Ilmu Pendidikan 19, No. 1 (Maret 2020)&#13;
+Hasbullah. “Pemberdayaan Ekonomi Santri Berbasis Kewirausahaan.” Jurnal Ekonomi Syariah 4, No. 2 (2019)&#13;
+Imam Ghozali. Ekonomi Pesantren dan Kemandirian Lembaga Pendidikan Islam. Yogyakarta: Pilar Nusantara, 2020.&#13;
+Iswanto. “Kemandirian Lembaga Pendidikan Islam dalam Perspektif Ekonomi Islam.” Jurnal Ekonomi Syariah 7, No. 2 (2021)&#13;
+Kementerian Koperasi dan UKM. Laporan Tahunan Kementerian Koperasi dan Usaha Kecil dan Menengah Republik Indonesia Tahun 2020. Jakarta: Kementerian Koperasi dan UKM, 2020.&#13;
+Moleong, Lexy J.. Metodologi Penelitian Kualitatif. Bandung: Remaja Rosdakarya, 2018.&#13;
+Mahfuz. “Distribusi Ilmu dan Peran Alumni Pesantren.” Jurnal Pendidikan Islam 6, No. 2 (Desember 2021)&#13;
+Mahfuz. “Kontribusi Alumni dalam Meningkatkan Kemandirian Pesantren.” Skripsi. UIN Sunan Ampel, Surabaya, 2020.&#13;
+Matthew B. Miles dan Huberman, A. Michael. Qualitative Data Analysis. London: Sage Publications, 1994.&#13;
+Luthfi, Mohammad. “Kontribusi Alumni terhadap Kemandirian Ekonomi Pondok Pesantren Al-Amin Mojokerto.” Skripsi. Institut Agama Islam Negeri Sunan Ampel Surabaya, 2020.&#13;
+Kahf, Monzer. “Building Islamic Economics Institutions: The Role of Private Sector.” Dalam Islamic Economics and Finance: A European Perspective, diedit oleh Jonathan Wilson. Newcastle: Cambridge Scholars Publishing, 2009.&#13;
+Mukhlisin. “Revitalisasi Kemandirian Pesantren di Era Modern.” Jurnal Ekonomi dan Pendidikan Islam 5, No. 1 (2020)&#13;
+Mulyadi. Etika Bisnis dan Tanggung Jawab Sosial Perusahaan. Jakarta: Salemba Empat, 2017.&#13;
+Sukmadinata, Nana Syaodih. Metode Penelitian Pendidikan. Bandung: Remaja Rosdakarya, 2012.&#13;
+Fadlillah, Nau dan Listyaningrum. “Peran Pesantren dalam Meningkatkan Kemandirian Santri.” Jurnal Pendidikan Islam 6, No. 2 (Desember 2020)&#13;
+adilah, Nur F. “Peran Alumni dalam Pengembangan Kemandirian Ekonomi Pesantren (Studi Kasus di Pondok Pesantren Al-Muhajirin Purwakarta).” Skripsi. UIN Sunan Gunung Djati, Bandung, 2021.&#13;
+Fadilah, Nur. “Peran Alumni dalam Pengembangan Kemandirian Ekonomi Pesantren.” Jurnal Ekonomi dan Keuangan Syariah 5, No. 1 (2021)&#13;
+Nurhayati, Siswanto, Karimullah, dan Reni Prasetyawati. “Environmental Cultured Education and its Implication on the Student's Competencies in an Adiwiyata School.” Carawala Pendidikan 38, No. 3 (Oktober 2019) https://doi.org/10.21831/cp.v383.23154.&#13;
+Rido. “Penguatan Ekonomi Pesantren Melalui Jaringan Alumni.” Tadrib: Jurnal Pendidikan Agama Islam 8, No. 1 (Juni 2023)&#13;
+Sari, Rina dan Nur, Teti. “Hubungan Antara Kemandirian Belajar dan Motivasi Belajar Siswa Sekolah Dasar.” Jurnal Psikologi Pendidikan 7, No. 2 (2020)&#13;
+Oktaviani, Rini. “Kontribusi Alumni dalam Pembentukan Karakter Santri.” Tesis. UIN Sunan Gunung Djati, Bandung, 2018.&#13;
+Rini. “Kearifan Lokal dan Ekosofi sebagai Model Pendidikan Lingkungan di Pesantren.” Jurnal Pendidikan Islam 8, No. 1 (Juni 2019)&#13;
+Rohman. “Kemandirian Pesantren dalam Perspektif Ekonomi Islam.” Jurnal Ekonomi dan Pendidikan Islam 2, No. 1 (2021)&#13;
+Zuhri, Saefuddin. “Pendidikan Kewirausahaan di Lingkungan Pesantren: Antara Idealisme dan Realitas.” Jurnal Ta’dibuna 5, No. 2 (Desember 2016)&#13;
+Soekanto, Soerjono. Sosiologi Suatu Pengantar. Jakarta: Rajawali Pers, 2007 dan 2013.&#13;
+Handayani, Sri. “Strategi Pemanfaatan Alumni sebagai Agen Pemasaran Institusi.” Dalam Pengelolaan Hubungan Alumni di Era Digital, diedit oleh Arif Kurniawan. Yogyakarta: Pilar Media, 2021.&#13;
+Susanto, Dedi, dan M. Syahran Jailani. “Teknik Pemeriksaan Keabsahan Data dalam Penelitian Ilmiah.” QOSIM: Jurnal Pendidikan, Sosial &amp; Humaniora 1, No. 1 (2023)&#13;
+E. Kane, Thomas E. Kane. “The Role of Passive Alumni in University Fundraising Campaigns.” Educational Advancement Review 26, No. 3 (2019)&#13;
+Wardhani, Fitria, dan Sri Katoningsih. “Penguatan Aspek Kognitif dalam Pendidikan Karakter untuk Mendorong Kemandirian Peserta Didik.” Jurnal Psikopedagogia 9, No. 1 (Juni 2020)</referencetext>
+</eprint>

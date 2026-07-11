@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/320">
+  <eprintid>320</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7352">
+      <docid>7352</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10696">
+          <fileid>10696</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7352</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>02b1fd8e4fc18fcf1f57205f45457851</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1348538</filesize>
+          <mtime>2025-07-09 04:43:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7353">
+      <docid>7353</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10698">
+          <fileid>10698</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7353</objectid>
+          <filename>BAB (I).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ad6c645f95ab7ba39ab4d00af7037304</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>342986</filesize>
+          <mtime>2025-07-09 04:44:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/2/BAB%20%28I%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB (I).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7354">
+      <docid>7354</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10700">
+          <fileid>10700</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7354</objectid>
+          <filename>BAB (II).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>53ddd606ffb6dda40b3b73ceff0f491a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>361157</filesize>
+          <mtime>2025-07-09 04:44:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/3/BAB%20%28II%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB (II).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7355">
+      <docid>7355</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10702">
+          <fileid>10702</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7355</objectid>
+          <filename>BAB (III).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d19d38549932d2ca28d299af3268c5df</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>351403</filesize>
+          <mtime>2025-07-09 04:45:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/4/BAB%20%28III%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB (III).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7356">
+      <docid>7356</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10704">
+          <fileid>10704</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7356</objectid>
+          <filename>BAB (IV).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d3cdcc45b461f75e8347ad2de2b7f5fa</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>390581</filesize>
+          <mtime>2025-07-09 04:45:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/5/BAB%20%28IV%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB (IV).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7357">
+      <docid>7357</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10706">
+          <fileid>10706</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7357</objectid>
+          <filename>BAB (V).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b57cfb80224a3d188551dc82d9ac0d6e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>239078</filesize>
+          <mtime>2025-07-09 04:45:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/6/BAB%20%28V%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB (V).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7358">
+      <docid>7358</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10708">
+          <fileid>10708</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7358</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d22d0364714698a4be71bb94b88958ba</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1402617</filesize>
+          <mtime>2025-07-09 05:11:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/320/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>320</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>116</userid>
+  <dir>disk0/00/00/03/20</dir>
+  <lastmod>2025-07-09 06:18:14</lastmod>
+  <status_changed>2025-07-09 06:18:14</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/320/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/320/2/BAB%20%28I%29.pdf|/style/images/fileicons/text.png;/id/eprint/320/3/BAB%20%28II%29.pdf|/style/images/fileicons/text.png;/id/eprint/320/4/BAB%20%28III%29.pdf|/style/images/fileicons/text.png;/id/eprint/320/5/BAB%20%28IV%29.pdf|/style/images/fileicons/text.png;/id/eprint/320/6/BAB%20%28V%29.pdf|/style/images/fileicons/text.png;/id/eprint/320/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Sa'diyah</family>
+        <given>Halimatus</given>
+      </name>
+      <id>misbahulmunirtj@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>rahmat</family>
+        <given>rahmat</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>argarini</family>
+        <given>galuh mustika</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>ismail</family>
+        <given>mohammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Dr.Mutmainah, M.Si.,M.Pd.I (2131127802</item>
+  </corp_creators>
+  <title>IMPLEMENTASI PENGELOLAAN DANA DALAM SISTEM SIMPAN PINJAM AKAD MUDHARABAH DI BMT NU CABANAG BANGKALAN KOTA</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HG</item>
+  </subjects>
+  <abstract>Halimatus Sa’diyah. 2025. NIM: 11629210048. Implementasi Pengelolaan Dana Dalam Sistem &#13;
+Simpan Pinjam Akad Mudharabah Di BMT NU cabang Bangkalan kota. Program Studi Ekonomi &#13;
+Syari’ah Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil &#13;
+Bangkalan Madura. Pembimbing: Dr. Hj. Mutmainah, M.Si., M.Pd.I. &#13;
+Kata kunci: Pengelolaan Dana, Sistem Simpan Pinjam, Akad Mudharabah. &#13;
+Ekonomi Islam hadir sebagai solusi atas ketimpangan global, menawarkan sistem &#13;
+keuangan yang adil dan bebas riba. BMT NU cabang Bangkalan kota berperan penting dalam &#13;
+pemberdayaan ekonomi umat melalui sistem simpan pinjam akad mudharabah. Akad ini &#13;
+menekankan kerja sama, kepercayaan, dan pembagian hasil yang adil. Meski konsepnya ideal, &#13;
+implementasi di lapangan menghadapi tantangan teknis dan manajerial. Penelitian ini mengkaji &#13;
+mekanisme penghimpunan, penyaluran, dan pengawasan dana mudharabah di BMT NU cabang &#13;
+Bangkalan kota. Tujuannya memberikan pemahaman, rekomendasi praktis, serta kontribusi &#13;
+akademik dalam pengembangan ekonomi syari’ah di tingkat lokal. &#13;
+Penelitian ini adalah penelitian kualitatif dengan pendekatan fenomenologi. Subjek &#13;
+penelitian adalah kepala BMT NU cabang Bangkalan kota, Bagian Pinjaman dan Nasabah. Metode &#13;
+pengumpulan datanya dilakukan dengan metode wawancara, observasi, serta dokumentasi. Analisis &#13;
+datanya menggunakan deskriptif kualitatif. &#13;
+Hasil penelitian menunjukkan bahwa Implementasi pengelolaan dana di BMT NU cabang &#13;
+Bangkalan kota berperan vital dalam mendukung pembiayaan usaha produktif yang sesuai syariat &#13;
+Islam. Dana dihimpun dan disalurkan melalui delapan produk simpanan utama: Siaga, Siberkah, &#13;
+Sajadah, Sidik Fathonah, Sahara, Sabar, Tabah, dan Tarawi. Setiap produk dirancang untuk &#13;
+memenuhi kebutuhan spesifik masyarakat, seperti simpanan wajib, pendidikan, ibadah, hingga &#13;
+sosial. Akad yang digunakan bervariasi, mulai dari mudharabah hingga wadiah, sesuai prinsip &#13;
+keadilan dan transparansi. Pengelolaan dana dilakukan secara profesional dan akuntabel, &#13;
+mencerminkan kepedulian sosial dan spiritual. BMT NU cabang Bangkalan kota terbukti mampu &#13;
+menjadi penggerak ekonomi umat secara adil, inklusif, dan berkelanjutan. Optimalisasi teknologi &#13;
+dan literasi syariah menjadi kunci pengembangan ke depan. Implementasi pengelolaan dana dalam &#13;
+sistem simpan pinjam akad mudharabah di BMT NU cabang Bangkalan kota, melalui produk &#13;
+Siberkah dan Tabah telah berjalan secara efektif dan sesuai prinsip syari’ah. Dana yang dihimpun &#13;
+dari anggota dikelola secara produktif oleh BMT NU cabang Bangkalan kota untuk kegiatan usaha &#13;
+yang halal, dengan sistem bagi hasil yang adil dan transparan. Produk Siberkah ditujukan bagi &#13;
+anggota yang ingin menyimpan dana secara berjangka, sedangkan Tabah lebih fleksibel untuk &#13;
+tabungan harian dengan tetap mendapatkan keuntungan. Kedua produk ini mencerminkan komitmen &#13;
+BMT NU cabang Bangkalan kota dalam mengelola dana umat secara amanah, profesional, dan &#13;
+memberdayakan.</abstract>
+  <date>2025-06-12</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>instisut agama islam syaichona mohammad cholil</institution>
+  <department>S-1 ekonomi syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

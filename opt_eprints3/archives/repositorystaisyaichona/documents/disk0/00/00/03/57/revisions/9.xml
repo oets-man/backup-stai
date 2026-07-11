@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/357">
+  <eprintid>357</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8532">
+      <docid>8532</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12424">
+          <fileid>12424</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8532</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>acb19e757886b52492ffe0784e5965f3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3655538</filesize>
+          <mtime>2025-07-11 05:41:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8533">
+      <docid>8533</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12426">
+          <fileid>12426</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8533</objectid>
+          <filename>BAB 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>90a329afefd604fe0fe54d1b153f5b80</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2224928</filesize>
+          <mtime>2025-07-11 05:43:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/2/BAB%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8534">
+      <docid>8534</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12428">
+          <fileid>12428</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8534</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2c016c0a59645be736c75b4945aae9b7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3306795</filesize>
+          <mtime>2025-07-11 05:43:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8535">
+      <docid>8535</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12430">
+          <fileid>12430</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8535</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>09c710bbc26ee5d5d3a6d0f867d890be</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>763881</filesize>
+          <mtime>2025-07-11 05:43:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8536">
+      <docid>8536</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12432">
+          <fileid>12432</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8536</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d65c5e8a898c5ad74c98a1b9636410b8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>950155</filesize>
+          <mtime>2025-07-11 05:44:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8537">
+      <docid>8537</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12434">
+          <fileid>12434</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8537</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3105963e15635a5e2a1be0ea8b0ab9e6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>593948</filesize>
+          <mtime>2025-07-11 05:44:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/357/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>357</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>132</userid>
+  <dir>disk0/00/00/03/57</dir>
+  <lastmod>2025-07-11 05:56:17</lastmod>
+  <status_changed>2025-07-11 05:39:43</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/357/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/357/2/BAB%201.pdf|/style/images/fileicons/text.png;/id/eprint/357/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/357/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/357/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/357/6/BAB%205.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Abdulloh</family>
+        <given>Abdulloh</given>
+      </name>
+      <id>MAZABDULLOH99@GMAIL.COM</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>El Rahma</family>
+        <given>Vicky Izza </given>
+      </name>
+      <id>Achmad@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Muliyohadi</family>
+        <given>R Arif </given>
+      </name>
+      <id>Achmad@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Achmad</family>
+        <given>Achmad</given>
+      </name>
+      <id>Achmad@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Achmad (2103058502)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PEMALSUAN BUKU NIKAH DALAM PERSPEKTIF HUKUM PIDANA ISLAM DAN KUHP </title>
+  <ispublished>unpub</ispublished>
+  <keywords>Pemalsuan, buku nikah, , Hukum Pidana Islam, kuhp</keywords>
+  <abstract>Penelitian ini membahas tentang Analisis Yuridis Pemalsuan Buku Nikah Dalam Perspektif Hukum Pidana Islam Dan Hukum Positif, dengan fokus pada analisis pemalsuan dan efektivitas sanksi hukuman, perbandingan dengan Hukum Pidana Islam..&#13;
+Penelitian ini menggunakan metode penelitian hukum normatif dengan pendekatan analisis yuridis dan perbandingan hukum untuk mengetahui analisis yuridis terhadap sanksi hukuman penjara seumur hidup dan maksimal 6 tahun. Dalam penelitian ini, analisis yuridis dilakukan untuk mengetahui kesesuaian sanksi hukuman dengan prinsip-prinsip keadilan dan hak asasi manusia, serta untuk mengetahui efektivitas sanksi hukuman dalam menangani kasus pemalsuan buku nikah.&#13;
+Pendekatan perbandingan hukum digunakan untuk membandingkan sanksi hukuman dalam KUHP dengan Hukum Pidana Islam, serta untuk mengetahui kelebihan dan kekurangan masing-masing sistem hukum dalam menangani kasus pemalsuan buku nikah. Dengan menggunakan metode penelitian ini, penelitian ini dapat memberikan gambaran yang lebih komprehensif tentang analisis yuridis dan perbandingan hukum dalam menangani kasus pemalsuan, serta dapat memberikan rekomendasi untuk perbaikan sistem hukum pidana di Indonesia.&#13;
+Hasil penelitian menunjukkan bahwa sanksi hukuman penjara 6 tahun bagi pelaku pemalsuan buku nikah, dalam perspektif Hukum Pidana Islam lebih menekankan pada Hukuman Ta’zir . Penelitian ini juga menemukan bahwa terdapat perbedaan pendekatan antara Hukum positif dan Hukum Pidana Islam dalam menangani kasus pemalsuan buku nikah&#13;
+</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

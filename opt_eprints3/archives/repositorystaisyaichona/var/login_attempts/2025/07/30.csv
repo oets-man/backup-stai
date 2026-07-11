@@ -1,0 +1,4 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-07-30T12:17:56Z","khoirun","","182.1.118.203","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","139","30d2512d804cb6de2ba55693cde30726"
+"2025-07-30T22:07:59Z","admin","","120.188.74.232","Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","93252945a1977aed340b1f6549990cde"
+"2025-07-30T22:47:10Z","admin","","157.15.216.82","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:141.0) Gecko/20100101 Firefox/141.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","c9ea847926ccaf25e363035a1e7e0f13"

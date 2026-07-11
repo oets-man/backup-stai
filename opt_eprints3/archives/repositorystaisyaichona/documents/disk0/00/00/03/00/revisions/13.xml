@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/300">
+  <eprintid>300</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7037">
+      <docid>7037</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10175">
+          <fileid>10175</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7037</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>44b45d884c5e715759bbdfba3d17ee8e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>881285</filesize>
+          <mtime>2025-07-08 03:45:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7038">
+      <docid>7038</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10177">
+          <fileid>10177</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7038</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>813d7021429204e222f244f597872595</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>251061</filesize>
+          <mtime>2025-07-08 03:45:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7039">
+      <docid>7039</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10179">
+          <fileid>10179</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7039</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6ec02ff492f4b19f6c65ad7af4cdb0e3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>285097</filesize>
+          <mtime>2025-07-08 03:45:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7040">
+      <docid>7040</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10181">
+          <fileid>10181</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7040</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bc3004a45443de168717b2f1c36673ab</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>146734</filesize>
+          <mtime>2025-07-08 03:46:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7041">
+      <docid>7041</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10183">
+          <fileid>10183</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7041</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>20ebcfd1f47476f06005ba83b2f271b1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>883475</filesize>
+          <mtime>2025-07-08 03:46:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7042">
+      <docid>7042</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10185">
+          <fileid>10185</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7042</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3e19a98b2b992d04ef8246bc6736acc9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>96095</filesize>
+          <mtime>2025-07-08 03:46:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7043">
+      <docid>7043</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10187">
+          <fileid>10187</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7043</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>36553b49ec0697a2b557434e0c4297f8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>589901</filesize>
+          <mtime>2025-07-08 03:46:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/300/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>300</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>114</userid>
+  <dir>disk0/00/00/03/00</dir>
+  <lastmod>2025-07-08 04:08:01</lastmod>
+  <status_changed>2025-07-08 04:08:01</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/300/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/300/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/300/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/300/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/300/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/300/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/300/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Fitriani</family>
+        <given>Anisa</given>
+      </name>
+      <id>hifniganteng7879@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Anisa Fitriani (11629210041)</item>
+  </corp_creators>
+  <title>STRATEGI MODAL SOSIAL DALAM MENGEMBANGKAN WARUNG MADURA PERSPEKTIF EKONOMI SYARIAH DI GUYUNGAN 7 NO 6 SURABAYA</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>H1</item>
+  </subjects>
+  <keywords>strategi modal sosial, warung madura, perspektif ekonomi syariah</keywords>
+  <abstract>Hasil penelitian Penelitian ini mengkaji strategi modal sosial dalam pengembangan&#13;
+Warung Madura dari perspektif ekonomi syariah. Hasil penelitian menunjukkan bahwa&#13;
+keberhasilan Warung Madura tidak semata-mata ditentukan oleh aspek ekonomi konvensional,&#13;
+tetapi sangat dipengaruhi oleh kekuatan modal sosial berbasis komunitas yang sejalan dengan&#13;
+nilai-nilai syariah. Modal sosial seperti solidaritas, jaringan sosial, kepercayaan, dan etos kerja&#13;
+yang tinggi menjadi fondasi utama dalam mengembangkan usaha. Praktik-praktik seperti&#13;
+pemberian pinjaman tanpa bunga, berbagi informasi usaha melalui jaringan kekerabatan, dan&#13;
+menjalankan bisnis atas dasar kepercayaan tanpa jaminan tertulis mencerminkan nilai-nilai&#13;
+(gotong-royong), ukhuwah (persaudaraan), dan amanah (kepercayaan). Modal sosial ini&#13;
+tidak hanya memperkuat jaringan usaha dan mempermudah akses permodalan, tetapi juga&#13;
+mendorong terbentuknya ekonomi komunitas yang adil, berkelanjutan, dan berkah sesuai prinsipprinsip ekonomi syariah.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>80</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+Anwar moìchammad, "Moìdal Soìsial dalam Peìngeìmbangan UMKM," Soìcius:&#13;
+Jurnal Soìsioìloìgi dan Peìngeìmbangan Masyarakat 12, noì. 2 2021.&#13;
+Anwar moìchammad, "Moìdal Soìsial dalam Peìngeìmbangan UMKM," Soìcius:&#13;
+Jurnal Soìsioìloìgi dan Peìngeìmbangan Masyarakat 12, noì. 2 2021.&#13;
+Diakseìs pada 24 Januari 2025, dari&#13;
+https://oìjs.daarulhuda.oìr.id/indeìx.php/Soìcius/articleì/vieìw/.&#13;
+Anwar moìchammad, "Moìdal Soìsial dalam Peìngeìmbangan UMKM," Soìcius:&#13;
+B.supoìnoì 2011. Peìranan moìdal soìsial dalam impleìmeìntasi manajeìmeìn dan&#13;
+bisnis. Jurnal Eìkoìnoìmi dan Keìwirausahaan, Deìtik Jatim 2024.&#13;
+https://www.deìtik.coìm/jatim/bisnis/d-7314624/keìnapa-diseìbutwarungmadura-ini-peìnjeìlasan-singkatnya&#13;
+Boìurdieìu Pieìrreì, Theì Foìrms oìf Capital, dalam Handboìoìk oìf Theìoìry and&#13;
+Reìseìarch foìr theì Soìcioìloìgy oìf Eìducatioìn, eìd. Joìhn G. Richardsoìn&#13;
+Neìw Yoìrk: Greìeìnwoìoìd Preìss, 1986.&#13;
+Charleìs W. Lamb, Joìseìph F. Hair, dan Carl McDanieìl, MKTG, 12th eìd.&#13;
+Boìstoìn: Ceìngageì Leìarning, 2019.&#13;
+Coìleìmeìn jameìs, "Soìcial Capital in theì Creìatioìn oìf Human Capital,"&#13;
+Ameìrican Joìurnal oìf Soìcioìloìgy 94, (1988): S95–S120, meìnjeìlaskan&#13;
+bahwa moìdal soìsial meìmainkan peìran peìnting dalam meìmfasilitasi&#13;
+tindakan koìleìktif meìlalui hubungan inteìrpeìrsoìnal.&#13;
+Data, C. Meìtoìdeì Peìngumpulan. "A. Rancangan Peìneìlitian." 2017.&#13;
+Data, Teìknik Peìngumpulan. "Oìbseìrvasi." Wawancara, Angkeìt Dan Teìs 2019.&#13;
+Fadhallah, R. A. 2021. Wawancara. Unj Preìss.&#13;
+Ghazali roìhman abdul, Ghufroìn Ihsan, Sapiudin Shidiq, Fiqih Muamalah&#13;
+Jakarta: Keìncana Preìnada Meìdia Groìup, 2010. Hartoìnoì joìgiantoì, M.&#13;
+Eìd. 2018. Meìtoìda peìngumpulan dan teìknik analisis data. Peìneìrbit&#13;
+Andi.&#13;
+Heìrliyana ―Soìsial Wirausaha Masyarakat Migran Madura dalam&#13;
+Peìngeìmbangan Usaha Warung Keìloìntoìng di Deìsa Cibunar, Parung”.&#13;
+2021.&#13;
+xiii&#13;
+Hidayatullah Jakarta, 2014), 45. Diakseìs pada 24 Januari 2025, dari&#13;
+https://reìpoìsitoìry.uinjkt.ac.id/dspaceì/bitstreìam/123456789/65661/1/ST&#13;
+% 20SALEìHA%20MADJID_SPs.pdf&#13;
+Izzati nur irma 2024. ―Aspeìk Moìdal Soìsial: Peìluang dan Tantangan Warung&#13;
+Madura di Koìta Tangeìrang Seìlatan”.&#13;
+Jatmikoì, W., &amp; Geìrnoìwoì, R. 2014. Analisis Koìreìlasi Citra Data Primeìr&#13;
+deìngan Data Seìkundeìr Meìnggunakan Citra Grid Analysis And Display&#13;
+Systeìm Grads. Yoìungsteìr Physics Joìurnal.&#13;
+Jurnal Soìsioìloìgi dan Peìngeìmbangan Masyarakat 12, noì. 2. 2021.&#13;
+Kurniawan, A. R., Chan, F., Abdurroìhim, M., Wanimboì, Oì., Putri, N. H., Intan,&#13;
+F. M., &amp; Samoìsir, W. L. S. 2019. Proìbleìmatika guru dalam&#13;
+meìlaksanakan proìgram liteìrasi di keìlas IV Seìkoìlah Dasar.&#13;
+Eìdustreìam: Jurnal Peìndidikan Dasar.&#13;
+Lin nanSoìcial Capital: A Theìoìry oìf Soìcial Structureì and Actioìn Cambridgeì&#13;
+Univeìrsity Preìss, 2001.&#13;
+Madjid Saleìha, Moìdal Soìsial dalam Peìrspeìktif Eìkoìnoìmi Islam Teìsis, UIN&#13;
+Syarif Hidayatullah Jakarta, 2014, 45. Diakseìs pada 24 Januari 2025, dari&#13;
+https://reìpoìsitoìry.uinjkt.ac.id/dspaceì/bitstreìam/123456789/65661/1/ST&#13;
+% 20SALEìHA%20MADJID_SPs.pdf.&#13;
+Madjid Saleìha, Moìdal Soìsial dalam Peìrspeìktif Eìkoìnoìmi Islam Teìsis, UIN&#13;
+Syarif&#13;
+Moìhammad Abdullah, Eìkoìnoìmi Syariah: Prinsip Dasar dan Impleìmeìntasi&#13;
+Jakarta: Rajawali Peìrs, 2013.&#13;
+Oìctaviani, R., &amp; Sutriani, Eì. 2019. Analisis data dan peìngeìceìkan keìabsahan&#13;
+data.&#13;
+Philip Koìtleìr dan Gary Armstroìng, Principleìs oìf Markeìting, 16th&#13;
+eìd.Boìstoìn: Peìarsoìn Eìducatioìn, 2018.&#13;
+Philip Koìtleìr dan Keìvin Laneì Keìlleì, Markeìting Manageìmeìnt Neìw Jeìrseìy:&#13;
+Peìarsoìn Preìnticeì Hall, 2012.&#13;
+Philip Koìtleìr dan Keìvin Laneì Keìlleìr, Markeìting Manageìmeìnt, 15th eìd.&#13;
+Neìw Yoìrk: Peìarsoìn Eìducatioìn, 2016.&#13;
+Psasqiya agatya. W.2023 "Strateìgi Peìngeìmbangan UMKM Warung Madura&#13;
+dalam Meìningkatkan Keìseìjahteìraan Peìngeìloìla”.&#13;
+xiv&#13;
+Putnam Roìbeìrt, Making Deìmoìcracy Woìrk: Civic Traditioìns in Moìdeìrn Italy&#13;
+Princeìtoìn Univeìrsity Preìss, 1993.&#13;
+Roìbeìrt D. Putnam, Boìwling Aloìneì: Theì Coìllapseì and Reìvival oìf Ameìrican&#13;
+Coìmmunity (Neìw Yoìrk: Simoìn &amp; Schusteìr, 2000.&#13;
+Sudarsoìnoì, B. 2012. Doìkumeìntasi, Infoìrmasi, Dan Deìmoìkratisasi. Baca:&#13;
+Jurnal Doìkumeìntasi Dan Infoìrmasi, 27.&#13;
+Tjifanoì feìndy, Strateìgi Peìmasaran Yoìgyakarta: Andi Oìffseìt, 2008, 19.&#13;
+William J. Stantoìn, Michaeìl J. Eìtzeìl, dan Bruceì J. Walkeìr, Fundameìntals oìf&#13;
+Markeìting Neìw Yoìrk: McGraw-Hill, 2004.&#13;
+Witjaksoìnoìmit , ―Moìdal Soìsial dalam Dinamika Peìrkeìmbangan Seìntra&#13;
+Industri Loìgam Waru Sidoìarjoì‖, Jurnal Eìkoìnoìmi Peìmbangunan Voìl.&#13;
+11 Noì. 2, 2010.</referencetext>
+</eprint>

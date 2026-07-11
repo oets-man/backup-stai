@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<epm xmlns='http://eprints.org/ep2/data/2.0' id='http://repository.staisyaichona.ac.id/id/epm/pubrouter_rioxx_importer'>
+  <epmid>pubrouter_rioxx_importer</epmid>
+  <eprintid>1127</eprintid>
+  <uri>http://bazaar.eprints.org/id/epm/pubrouter_rioxx_importer</uri>
+  <documents>
+    <document id='http://repository.staisyaichona.ac.id/id/document/3295'>
+      <docid>3295</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://repository.staisyaichona.ac.id/id/file/16467'>
+          <fileid>16467</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3295</objectid>
+          <filename>epm/pubrouter_rioxx_importer/cfg/cfg.d/zzz_pubrouter_rioxx_importer.pl</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>e0d032a2f5721a913ac10e104bf2a3a3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1601</filesize>
+          <mtime>2019-08-09 13:26:50</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/16468'>
+          <fileid>16468</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3295</objectid>
+          <filename>lang/en/phrases/zz_pubrouter.xml</filename>
+          <mime_type>inode/symlink</mime_type>
+          <hash>2e8adf2b4253bb50c03bee866baff4bd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>223</filesize>
+          <mtime>2019-08-09 13:26:51</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/16469'>
+          <fileid>16469</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3295</objectid>
+          <filename>plugins/EPrints/Plugin/Import/PubRouter.pm</filename>
+          <mime_type>inode/symlink</mime_type>
+          <hash>3049d2d9b6dff57b96a75f8a81cb2752</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>22449</filesize>
+          <mtime>2019-08-09 13:26:51</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/16470'>
+          <fileid>16470</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3295</objectid>
+          <filename>static/images/epm/pubrouter_rioxx_importer.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>be5bae6e452ecfe87966cb015e8f4a76</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>23297</filesize>
+          <mtime>2019-08-09 13:26:51</mtime>
+        </file>
+      </files>
+      <eprintid>1127</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/pubrouter_rioxx_importer.png</main>
+      <content>install</content>
+    </document>
+    <document id='http://repository.staisyaichona.ac.id/id/document/3296'>
+      <docid>3296</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://repository.staisyaichona.ac.id/id/file/16471'>
+          <fileid>16471</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3296</objectid>
+          <filename>static/images/epm/pubrouter_rioxx_importer.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>be5bae6e452ecfe87966cb015e8f4a76</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>23297</filesize>
+          <mtime>2019-08-09 13:26:51</mtime>
+        </file>
+      </files>
+      <eprintid>1127</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/pubrouter_rioxx_importer.png</main>
+      <content>coverimage</content>
+    </document>
+  </documents>
+  <version>1.2.1</version>
+  <creators>
+    <item>
+      <name>
+        <family>Will</family>
+        <given>Fyson</given>
+      </name>
+      <id>rwf1v07@soton.ac.uk</id>
+    </item>
+    <item>
+      <name>
+        <family>Adam</family>
+        <given>Rehin</given>
+      </name>
+    </item>
+  </creators>
+  <datestamp>2019-08-09 13:26:50</datestamp>
+  <title>Jisc PubRouter RIOXXplus Connector</title>
+  <description>The Jisc PubRouter SWORD2 depositor for RIOXX plugin enables a RIOXX enabled Eprints repository (that is, one that has the RIOXX2 plugin installed) to receive automated deposits from PubRouter.
+
+This work has been funded by Jisc and carried out by EPrints Services.</description>
+  <home_page>http://wiki.eprints.org/w/Jisc_Publications_Router</home_page>
+  <icon>images/epm/pubrouter_rioxx_importer.png</icon>
+  <verb>
+    <item>eps</item>
+    <item>pub</item>
+    <item>by-eps</item>
+  </verb>
+  <verb_rendered>
+    <item>&lt;span class=&apos;bazaar_verb&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/eps.png&apos; alt=&apos;EPrints Services Recommended&apos;/&gt;&lt;/span&gt;</item>
+    <item>&lt;span class=&apos;bazaar_verb&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/pub.png&apos; alt=&apos;For Publications&apos;/&gt;&lt;/span&gt;</item>
+    <item>&lt;span class=&apos;bazaar_verb&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/by-eps.png&apos; alt=&apos;By EPrints Services&apos;/&gt;&lt;/span&gt;</item>
+  </verb_rendered>
+  <verb_rendered_long>
+    <item>&lt;span class=&apos;bazaar_verb_long&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/eps.png&apos; alt=&apos;EPrints Services Recommended&apos;/&gt;EPrints Services Recommended&lt;/span&gt;</item>
+    <item>&lt;span class=&apos;bazaar_verb_long&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/pub.png&apos; alt=&apos;For Publications&apos;/&gt;For Publications&lt;/span&gt;</item>
+    <item>&lt;span class=&apos;bazaar_verb_long&apos;&gt;&lt;img src=&apos;//bazaar.eprints.org/images/verbs/by-eps.png&apos; alt=&apos;By EPrints Services&apos;/&gt;By EPrints Services&lt;/span&gt;</item>
+  </verb_rendered_long>
+</epm>

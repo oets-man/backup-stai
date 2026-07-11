@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/358">
+  <eprintid>358</eprintid>
+  <rev_number>59</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8611">
+      <docid>8611</docid>
+      <rev_number>11</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12517">
+          <fileid>12517</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8611</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9dbe08f023f3f8f076ea93240f7adbfb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>875180</filesize>
+          <mtime>2025-07-11 06:13:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>2</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8612">
+      <docid>8612</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12519">
+          <fileid>12519</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8612</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>385d6225cdfc20cc8444c0693f084cf3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>878461</filesize>
+          <mtime>2025-07-11 06:13:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>3</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8617">
+      <docid>8617</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12535">
+          <fileid>12535</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8617</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>977042658ccfd7315e3b1bf8b5753af7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>705898</filesize>
+          <mtime>2025-07-11 06:14:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>4</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8622">
+      <docid>8622</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12541">
+          <fileid>12541</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8622</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7da64767d47040348aa7e33dd806a489</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>802561</filesize>
+          <mtime>2025-07-11 06:14:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>5</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8623">
+      <docid>8623</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12543">
+          <fileid>12543</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8623</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>129bd7b95c7037e09f1a91dc72597680</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>445626</filesize>
+          <mtime>2025-07-11 06:14:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8624">
+      <docid>8624</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12545">
+          <fileid>12545</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8624</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>00c835e39e47b316f209094e10e85d10</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>383202</filesize>
+          <mtime>2025-07-11 06:15:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>7</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9474">
+      <docid>9474</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13968">
+          <fileid>13968</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9474</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>db229ca188428d45779be6de065de680</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2000164</filesize>
+          <mtime>2025-07-14 16:19:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/358/43/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>358</eprintid>
+      <pos>43</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>129</userid>
+  <dir>disk0/00/00/03/58</dir>
+  <lastmod>2025-07-14 16:19:37</lastmod>
+  <status_changed>2025-07-11 06:04:02</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/358/43/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/358/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/358/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/358/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/358/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/358/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/358/7/LAMPIRAN.pdf</fileinfo>
+  <title>ETIKA PROFESI ADVOKAT DALAM PRAKTIK HUKUM DI INDONESIA PERSPEKTIF UNDANG-UNDANG NO 18 TAHUN 2003 TENTANG ADVOKAT DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <abstract>Profesi advokat dalam hukum pidana Islam menekankan prinsip kejujuran, keadilan, dan amanah berdasarkan ajaran Al-Qur'an dan Hadis. Norma-norma syariat ini menjadi fondasi utama dalam menjaga integritas dan moralitas advokat. Di Indonesia, UU No. 18 Tahun 2003 tentang Advokat memperkuat profesionalisme advokat melalui kode etik, standar kompetensi, dan hak serta kewajiban mereka.&#13;
+Penerapan etika Islami dalam profesi advokat tidak hanya memperkuat kepercayaan masyarakat tetapi juga menjadi perekat dalam sistem peradilan pidana yang berlandaskan keadilan. Prinsip tolong-menolong, amanah, dan kejujuran menjadi kunci utama dalam menjamin keadilan yang nyata dan sesuai ajaran Islam. UU No. 18 Tahun 2003 juga menegaskan bahwa advokat harus menjalankan perannya secara independen, jujur, dan bertanggung jawab, serta memegang teguh kode etik yang mengutamakan keadilan dan moralitas.&#13;
+Hasil penelitian menunjukkan bahwa menurut hukum pidana Islam dan UU No. 18 Tahun 2003, advokat harus menjaga prinsip jujur, adil, dan amanah, serta menjalankan tugas memberi nasihat dan membela klien dengan berintegritas tinggi. Advokat juga wajib mengikuti kode etik, termasuk membantu hukum secara cuma-cuma bagi yang tidak mampu, dan dapat dikenai sanksi kalau melanggar aturan.</abstract>
+  <full_text_status>restricted</full_text_status>
+  <thesis_type>other</thesis_type>
+</eprint>

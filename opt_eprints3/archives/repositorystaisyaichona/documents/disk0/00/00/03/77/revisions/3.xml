@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/377">
+  <eprintid>377</eprintid>
+  <rev_number>3</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9144">
+      <docid>9144</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13448">
+          <fileid>13448</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9144</objectid>
+          <filename>pendauluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d1da59c92d36c553f393afb73fd0aa7f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4351481</filesize>
+          <mtime>2025-07-11 15:06:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/1/pendauluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendauluan.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>131</userid>
+  <dir>disk0/00/00/03/77</dir>
+  <lastmod>2025-07-11 15:06:58</lastmod>
+  <status_changed>2025-07-11 15:02:25</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/377/1/pendauluan.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

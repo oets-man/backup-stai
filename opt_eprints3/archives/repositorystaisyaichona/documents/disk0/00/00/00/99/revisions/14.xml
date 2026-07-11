@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/99">
+  <eprintid>99</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1837">
+      <docid>1837</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2662">
+          <fileid>2662</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1837</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b90f08782b27acd0e88e6a6653ee8ceb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2006183</filesize>
+          <mtime>2025-06-04 16:24:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1838">
+      <docid>1838</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2664">
+          <fileid>2664</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1838</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f11afd7ba22ce0b4cfb79c9685d8cb00</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>331661</filesize>
+          <mtime>2025-06-04 16:24:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/2/ULFAH%20TRIANA%20RIZKI%20BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1839">
+      <docid>1839</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2666">
+          <fileid>2666</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1839</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4e132a72ab1e0d21c9ed90869c82fec1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>486292</filesize>
+          <mtime>2025-06-04 16:24:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/3/ULFAH%20TRIANA%20RIZKI%20BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1840">
+      <docid>1840</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2668">
+          <fileid>2668</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1840</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>dd010c5d6ea5ef5d8fa57c84b3301dd3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>296647</filesize>
+          <mtime>2025-06-04 16:24:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/4/ULFAH%20TRIANA%20RIZKI%20BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1841">
+      <docid>1841</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2670">
+          <fileid>2670</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1841</objectid>
+          <filename>ULFAH TRIANA RIZKI IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4535b7da1201f1709554974825b9aef</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>407424</filesize>
+          <mtime>2025-06-04 16:24:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/5/ULFAH%20TRIANA%20RIZKI%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1842">
+      <docid>1842</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2672">
+          <fileid>2672</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1842</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>efb3a46793748f667854c2f9ce3ea804</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>289581</filesize>
+          <mtime>2025-06-04 16:24:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/6/ULFAH%20TRIANA%20RIZKI%20BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1843">
+      <docid>1843</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2674">
+          <fileid>2674</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1843</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>374890d1fc20f0176ab59db5c3dc7ae8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>646786</filesize>
+          <mtime>2025-06-04 16:25:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/99/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>99</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>25</userid>
+  <dir>disk0/00/00/00/99</dir>
+  <lastmod>2025-06-10 07:39:30</lastmod>
+  <status_changed>2025-06-04 16:23:54</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/99/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/99/2/ULFAH%20TRIANA%20RIZKI%20BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/99/3/ULFAH%20TRIANA%20RIZKI%20BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/99/4/ULFAH%20TRIANA%20RIZKI%20BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/99/5/ULFAH%20TRIANA%20RIZKI%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/99/6/ULFAH%20TRIANA%20RIZKI%20BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/99/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Triana rizki</family>
+        <given>ulfa</given>
+      </name>
+      <id>ulfa210403@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>mulyohadi</family>
+        <given>arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>munali</family>
+        <given>munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Izza El rahma</family>
+        <given>Vicky</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Izza El rahma Vicky  ( 2101048901 )</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS TINDAK PIDANA PENCURIAN TENAGA LISTRIK PERSPEKTIF UU NO 30 TAHUN 2009 TENTANG KETENAGALISTRIKAN &#13;
+DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Pencurian, Tenaga Listrik, Hukum Pidana, UU No. 30 Tahun 2009, Hukum Islam</keywords>
+  <abstract>ABSTRAK&#13;
+Ulfah Triana Rizki, 2025. 11636210045. Analisis Yuridis Tindak Pidana Pencurian Tenaga Listrik Perspektif UU NO 30 Tahun 2009 Tentang Ketenaga Listrikan Dan Hukum Pidana Islam. Program Studi Hukum Pidana Islam Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan. &#13;
+Pencurian tenaga listrik merupakan bentuk tindak pidana yang berdampak signifikan terhadap negara, masyarakat, dan perusahaan penyedia listrik. Penelitian ini bertujuan untuk menganalisis tindak pidana pencurian tenaga listrik berdasarkan perspektif hukum positif, yaitu Undang-Undang Nomor 30 Tahun 2009 tentang Ketenagalistrikan dan Pasal 362 KUHP, serta membandingkannya dengan perspektif hukum pidana Islam. Metode yang digunakan dalam penelitian ini adalah penelitian normatif dengan pendekatan perundang-undangan, konseptual, dan komparatif. Hasil penelitian menunjukkan bahwa dalam hukum positif, pencurian tenaga listrik termasuk dalam kategori tindak pidana dengan ancaman pidana penjara dan denda yang cukup berat. Sementara dalam hukum pidana Islam, pencurian tenaga listrik dapat dikenakan hukuman hudud apabila memenuhi syarat-syarat tertentu seperti nilai barang, dilakukan secara sengaja, serta dilakukan oleh pelaku yang baligh dan berakal sehat. Perbandingan antara kedua sistem hukum ini menunjukkan perbedaan dalam pendekatan penegakan hukum dan penerapan sanksi. Penelitian ini diharapkan dapat menjadi referensi dalam penegakan hukum yang adil serta mendorong kesadaran masyarakat terhadap kepatuhan hukum dalam penggunaan tenaga listrik.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <official_url>https://repository.iaisyaichona.ac.id/</official_url>
+  <contact_email>https://repository.iaisyaichona.ac.id/</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abdul Qadir Audah, At-Tasyri’ al-Jina’i al-Islami: Muqaran bi al-Qanun al-Wadh’i, terj. Cholid Ramli dkk., Sistem Peradilan dalam Islam, (Jakarta: Gema Insani, 2000), 98–100.&#13;
+&#13;
+Abdul Qadir Audah, At-Tasyri’ al-Jina’i al-Islami: Muqaran bi al-Qanun al-Wadh’i, terj. Cholid Ramli dkk., Sistem Peradilan dalam Islam, (Jakarta: Gema Insani, 2000), 112.&#13;
+&#13;
+Amir Syarifuddin, Garis-Garis Besar Fiqh Jinayah, (Jakarta: Kencana, 2003), 114.&#13;
+&#13;
+Arielf Barda Nawawi, dalam karya "Masalah-masalah Hukum Pidana", Bawelngan, psychologi Criminal pradnya paramita, (Jakarta:1974).&#13;
+&#13;
+Djazuli Ahmad, Fiqh Jinayah, Raja Grafindo Persada, (Jakarta: 2000), Hlm 89.&#13;
+&#13;
+Djazuli, Fiqh Jinayah, (Jakarta: RajaGrafindo Persada, 2000), hlm. 141.&#13;
+&#13;
+Djazuli,A.li, Fiqh Jinayah (Upaya Melnanggulangi Keljahatan Dalam Islam), Jakarta: PT. Rajai Grafindo Pelrsada,.2015.&#13;
+&#13;
+Fachrudin, "Analisis Pelncurian Telnaga Listrik dalam Pelrspelktif Hukum Pidana Indonelsia dan Hukum Islam," Jurnal Hukum dan Pelmbangunan, (2015). &#13;
+&#13;
+Fakultas Hukum Program Studi Ilmu Hukum UIN Sunan Ampell ,2016, diaksels tanggal 28 Agustus 2020.&#13;
+&#13;
+Kamus Belsar Bahasa Indonelsia (KBBI) Eldisi Kelelmpat. Jakarta&#13;
+&#13;
+Kementerian Agama Republik Indonesia, Al-Qur’an dan Terjemahnya, (Jakarta: Lajnah Pentashihan Mushaf Al-Qur’an, 2019), Surah Al-Anbiya’ [21]: 107.&#13;
+&#13;
+Kementerian Agama Republik Indonesia, Al-Qur’an dan Terjemahnya, (Jakarta: Lajnah Pentashihan Mushaf Al-Qur’an, 2019), Surah Al-Baqarah [2]: 173.&#13;
+&#13;
+Khallaf, Abdul Wahab Ilmu Ushul Fiqh, Ad Dar Al Kuwaitiyah, celt.VIII,1968.&#13;
+&#13;
+Kitab Undang-Undang Hukum Pidana (KUHP).&#13;
+&#13;
+Kuswadi, Mohammad, dkk. Peldoman Pelnulisan Skripsi Hukum Pidana Islam. Bangkalan: STAIS, 2020.&#13;
+&#13;
+M. Manullang, Dasar-dasar Ekonomi dan Prinsip-prinsip Ekonomi Islam, (Yogyakarta: Pustaka Pelajar, 2004), 76.&#13;
+&#13;
+Moelljatno, I, Asas-Asas Hukum Pidana, Jakarta : PT Rinelkaicipta, 2008&#13;
+&#13;
+Muflich, A. Dasar-Dasar Telnaga Listrik. Jakarta: Pelnelrbit Elrlangga. (2009)&#13;
+&#13;
+Muhammad Nur, Pelngantar Asas-Asas Hukum Pidana Islam, Celtakan Pelrtama, Pelna Acelh, Banda Acelh, 2020.&#13;
+&#13;
+Muslich, Ahmad Wardi, Hukum Pidana Islam, Jakarta: Sinar Grafika, Celt-2, 2005.&#13;
+&#13;
+Muslich, Ahmad Wardi, Pengantar dan Asas Hukum Pidana Islam (Fikih Jinayah) Sinar Grafika, (Jakarta : 2004), Hlm 23.&#13;
+&#13;
+Nasution, H. S. Telknik Listrik: Telori dan Aplikasi. Bandung: Informatika. (2010).&#13;
+&#13;
+Nova Andriani, Analisis Pellaksanaan Program Pelnelrtiban Pelmakaian Telnaga Listrik (P2TL) PT PLN (Pelrselro) Rayon Duri, Fakultas Elkonomi dan Sosial UIN SUSKA Riau,2018.&#13;
+&#13;
+P.A.F Lamintang dan Thelo Lamintang, Dellik-Dellik Khusus: Keljahatan Telrhadap Harta&#13;
+&#13;
+Pelraturan Melntelri Elnelrgi dan Sumbelr Daya Minelral Relpublik Indonelsia No. 30 Tahun 2013 telntang Pelngamanan Instalasi Listrik dan Pelngaturan Konsumsi Telnaga Listrik&#13;
+&#13;
+Poelrbatjaraka,W.J.S.(KamusBelsarBahasaIndonelsia).Jakarta:Balai Pustaka.(1992).&#13;
+&#13;
+R. Soesilo, Kitab Undang-Undang Hukum Pidana serta Komentar-komentarnya Lengkap Pasal demi Pasal, Jakarta: Politeia, hlm. 254.&#13;
+&#13;
+Study on Technical Losses in Distribution Networks. International Journal of Electrical Power &amp; Energy Systems, (2019), hlm. 23.&#13;
+&#13;
+Syahriah Barokun Nuris Elnelrgi Listrik di Delsa Gununganyar Kelcamatan Soko Kabupateln Tuban Pelrspelktif Pada UU No 30 Tahun 2009 dan Fatma MUINo. 17 Tahun 2016.&#13;
+&#13;
+Undang-Undang Nomor 30 Tahun 2009 tentang Ketenagalistrikan, Lembaran Negara Republik Indonesia Tahun 2009 Nomor 133.</referencetext>
+</eprint>

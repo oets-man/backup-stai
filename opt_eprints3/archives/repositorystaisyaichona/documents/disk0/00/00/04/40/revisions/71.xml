@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/440">
+  <eprintid>440</eprintid>
+  <rev_number>71</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10591">
+      <docid>10591</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15669">
+          <fileid>15669</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10591</objectid>
+          <filename>Bab II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>37cacc4cb584db0cad9814d8c902ad0d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>315100</filesize>
+          <mtime>2025-09-11 09:26:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/43/Bab%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>43</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10592">
+      <docid>10592</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15678">
+          <fileid>15678</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10592</objectid>
+          <filename>Bab III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>603ee42c9c3af309b1d2bc894ddfb487</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>333303</filesize>
+          <mtime>2025-09-11 09:30:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/44/Bab%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>44</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10593">
+      <docid>10593</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15684">
+          <fileid>15684</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10593</objectid>
+          <filename>Bab IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>45d40a0be46cb5b2acc3a8380201393d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>614364</filesize>
+          <mtime>2025-09-11 09:31:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/45/Bab%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>45</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10594">
+      <docid>10594</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15691">
+          <fileid>15691</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10594</objectid>
+          <filename>Bab 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b9ed0847706bfa73df9d40bd44cb732a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>266510</filesize>
+          <mtime>2025-09-11 09:33:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/46/Bab%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>46</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10595">
+      <docid>10595</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15697">
+          <fileid>15697</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10595</objectid>
+          <filename>Bab V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>59e108e24b3370139c1c775638bc2734</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>162433</filesize>
+          <mtime>2025-09-11 09:36:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/47/Bab%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>47</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10596">
+      <docid>10596</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15699">
+          <fileid>15699</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10596</objectid>
+          <filename>Bab V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>59e108e24b3370139c1c775638bc2734</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>162433</filesize>
+          <mtime>2025-09-11 09:37:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/48/Bab%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>48</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10597">
+      <docid>10597</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15702">
+          <fileid>15702</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10597</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0a3efd739216627f753cc43ac54a0e68</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1057915</filesize>
+          <mtime>2025-09-11 09:42:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/49/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>49</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10598">
+      <docid>10598</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15704">
+          <fileid>15704</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10598</objectid>
+          <filename>pendahuluan_merged.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6e807872a77da9af18e4d3a922441372</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>702530</filesize>
+          <mtime>2025-09-11 09:52:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/50/pendahuluan_merged.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>50</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan_merged.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>141</userid>
+  <dir>disk0/00/00/04/40</dir>
+  <lastmod>2025-09-11 09:53:05</lastmod>
+  <status_changed>2025-09-11 05:04:37</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/440/50/pendahuluan_merged.pdf|/style/images/fileicons/text.png;/id/eprint/440/46/Bab%201.pdf|/style/images/fileicons/text.png;/id/eprint/440/43/Bab%20II.pdf|/style/images/fileicons/text.png;/id/eprint/440/44/Bab%20III.pdf|/style/images/fileicons/text.png;/id/eprint/440/45/Bab%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/440/47/Bab%20V.pdf|/style/images/fileicons/text.png;/id/eprint/440/48/Bab%20V.pdf|/style/images/fileicons/text.png;/id/eprint/440/49/lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Kuroni</family>
+        <given>Weisul</given>
+      </name>
+      <id>weisulkuroni21@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Kuroni</family>
+        <given>Weisul</given>
+      </name>
+      <id>weisulkuroni21@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Qumaruzzaman</family>
+        <given>Qumaruzzaman</given>
+      </name>
+      <id>qomaruzzaman0108@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Weisul (11602210019)</item>
+  </corp_creators>
+  <title>Pengaruh Penggunaan Media Komik Berbahasa Arab dalam Meningkatkan Maharotul Kalam Kelas 9 SMP Al Hikam Kemayoran Bangkalan</title>
+  <ispublished>unpub</ispublished>
+  <keywords>This study aims to investigate the effect of using Arabic comic media in improving students’ speaking skills (maharah al-kalam). Comics were chosen as a learning medium because they combine texts and visual illustrations that attract students’ attention, making it easier to understand vocabulary, language structures, and communicative contexts naturally. This research employed a quantitative approach with a quasi-experimental design, in which students were divided into an experimental group using Arabic comics and a control group applying conventional methods. The research instruments included oral tests and observation sheets on speaking performance. The results revealed that students who learned through Arabic comics showed significant improvement in fluency, vocabulary mastery, pronunciation, and speaking confidence compared to those who did not. Therefore, it can be concluded that Arabic comic media is effective as an innovative alternative for teaching Arabic, particularly in enhancing students’ speaking skills.</keywords>
+  <abstract>This study aims to investigate the effect of using Arabic comic media in improving students’ speaking skills (maharah al-kalam). Comics were chosen as a learning medium because they combine texts and visual illustrations that attract students’ attention, making it easier to understand vocabulary, language structures, and communicative contexts naturally. This research employed a quantitative approach with a quasi-experimental design, in which students were divided into an experimental group using Arabic comics and a control group applying conventional methods. The research instruments included oral tests and observation sheets on speaking performance. The results revealed that students who learned through Arabic comics showed significant improvement in fluency, vocabulary mastery, pronunciation, and speaking confidence compared to those who did not. Therefore, it can be concluded that Arabic comic media is effective as an innovative alternative for teaching Arabic, particularly in enhancing students’ speaking skills.</abstract>
+  <date>2025-06-05</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona.ac.id</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>90</pages>
+  <institution>Institut agama islam syaichona muhammad cholil</institution>
+  <department>S1-pendidikan bahasa arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Aghacy, Samira. "Arab Comics and the Modern Imagination." Arab Media &amp; Society, &#13;
+2013. &#13;
+Al-Batal, Mahmoud. "Arabic as One Language: Integrating Dialect in the Arabic Language &#13;
+Curriculum." Georgetown University Press, 2018. &#13;
+Aleixo, P., &amp; Norris, C. (2020).Using Graphic Novels to Engage Students and Promote &#13;
+Critical Thinking.Educational Psychology in Practice, 36(3), 253–270. &#13;
+Al-Shehri, A. (2017). Effective Teaching of Speaking Skills in Arabic as a Foreign &#13;
+Language. Journal of Arabic Language Teaching, 30(3), 243-257. &#13;
+Astarina, R. D. (2020).Pengaruh Penggunaan Media Komik dalam Pembelajaran terhadap &#13;
+Minat dan Hasil Belajar Siswa.Jurnal Pendidikan Indonesia, 9(1), 45–51. &#13;
+Aziz, A. (2015). Pengajaran Bahasa Arab di Indonesia. Jakarta: Penerbit Universitas &#13;
+Indonesia. &#13;
+Burhan Bukin, Metode Penelitian Kuantitatif (Jakarta: Rajawali, 2001), h. 124 Adduktur &#13;
+Cary, &#13;
+S. &#13;
+(2004).Going Graphic: Comics at Work in the Multilingual &#13;
+Classroom.Heinemann. &#13;
+Children's Literature in Education, 43(3), 273–284. &#13;
+Kirtley, S. (2012).Teaching Visual Literacy through Graphic Novels. &#13;
+Rachmawati, D., &amp; Putra, A. (2021).Penggunaan Komik Edukasi dalam Pembelajaran &#13;
+Bahasa Indonesia di SMP.Jurnal Pendidikan Bahasa dan Sastra, 11(1), 45–56. &#13;
+Rohimah, E. (2023).Efektivitas Komik dalam Pembelajaran Bahasa Arab terhadap &#13;
+Keterampilan Membaca Maharah Qira’ah.Jurnal al-Ta'rib, 11(1), 77–88. &#13;
+Sutrisno, A. (2022).Komik Sebagai Media Visual dalam Pembelajaran Sejarah &#13;
+Indonesia.Jurnal Sejarah dan Pendidikan, 15(1), 90–100. &#13;
+Tatalovic, M. (2009).Science Comics as Tools for Science Education and Communication: &#13;
+A Brief, Exploratory Study.Journal of Science Communication, 8(4).</referencetext>
+</eprint>

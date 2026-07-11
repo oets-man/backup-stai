@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/40">
+  <eprintid>40</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/283">
+      <docid>283</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/454">
+          <fileid>454</fileid>
+          <datasetid>document</datasetid>
+          <objectid>283</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>37b1a5ad4a0e22e6b61830ec142309d3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>488343</filesize>
+          <mtime>2025-06-01 06:20:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/40/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>40</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/284">
+      <docid>284</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/456">
+          <fileid>456</fileid>
+          <datasetid>document</datasetid>
+          <objectid>284</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>87f2425b678d319324b10a210365e8e8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>191555</filesize>
+          <mtime>2025-06-01 06:20:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/40/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>40</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/285">
+      <docid>285</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/458">
+          <fileid>458</fileid>
+          <datasetid>document</datasetid>
+          <objectid>285</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>30f7b99a6ab0e7771b56ccf6726dc423</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>382056</filesize>
+          <mtime>2025-06-01 06:21:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/40/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>40</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/286">
+      <docid>286</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/460">
+          <fileid>460</fileid>
+          <datasetid>document</datasetid>
+          <objectid>286</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d10c8b89b9cc4b7ba28d7915a0e35f5a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>77132</filesize>
+          <mtime>2025-06-01 06:21:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/40/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>40</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/287">
+      <docid>287</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/462">
+          <fileid>462</fileid>
+          <datasetid>document</datasetid>
+          <objectid>287</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>995f9d217199b08796591c80fe25a5fc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>151535</filesize>
+          <mtime>2025-06-01 06:21:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/40/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>40</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>20</userid>
+  <dir>disk0/00/00/00/40</dir>
+  <lastmod>2025-06-02 03:59:56</lastmod>
+  <status_changed>2025-06-01 07:09:18</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/40/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/40/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/40/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/40/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/40/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Wasilah</family>
+        <given>Siti</given>
+      </name>
+      <id>isila0229@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahma</family>
+        <given>Vicky Izza El</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Arif Mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>TANGGUNGJAWAB PIDANA PELAKU PENYALAHGUNAAN DEEPFAKE PORN BERBASIS AI DALAM PERSPEKTIF UNDANG-UNDANG NOMOR 1 TAHUN 2024 TENTANG ITE DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+    <item>T1</item>
+  </subjects>
+  <keywords>Criminal Liability, Deepfake Porn, Islamic Criminal Law.</keywords>
+  <abstract>Penelitian ini bertujuan untuk menganalisis pertanggungjawaban pidana pelaku penyalahgunaan deepfake porn berbasis AI dalam perspektif Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik, serta pandangan hukum pidana Islam terhadap perbuatan tersebut. Deepfake porn merupakan salah satu bentuk kejahatan digital yang memanfaatkan teknologi AI untuk memalsukan identitas visual seseorang dalam konten pornografi, sehingga berdampak pada pelanggaran hak privasi, kehormatan, dan martabat individu.&#13;
+Penelitian ini menggunakan metode yuridis normatif dengan pendekatan perundang-undangan dan pendekatan konseptual. Data diperoleh melalui studi pustaka dan literatur hukum, peraturan perundang-undangan, serta doktrin dan pandangan ulama. Analisis dilakukan guna mengkaji elemen pertanggungjawaban pidana serta pandangan Islam terhadap kejahatan berbasis teknologi.&#13;
+Hasil penelitian menunjukkan bahwa pelaku penyalahgunaan AI dalam bentuk deepfake porn dapat dipertanggungjawabkan secara pidana berdasarkan ketentuan dalam UU Nomor 1 Tahun 2024, khususnya Pasal 27 Ayat (1) dengan dijerat Pasal 45 Ayat (1). Sementara dalam perspektif hukum pidana Islam, perbuatan tersebut termasuk dalam jarimah qadzaf. Dengan demikian, baik hukum positif maupun hukum pidana Islam memandang serius perbuatan ini dan memberikan dasar pertanggungjawaban hukum bagi pelaku.&#13;
+Kata Kunci: Pertanggungjawaban Pidana, Deepfake Porn, Hukum Pidana Islam.</abstract>
+  <date>2025-05-28</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>97</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>1.	Buku &#13;
+Afifah, Nurul. Qadzaf Menurut Hukum Islam dan KHI. dikutip dari Wahbah Zuhaili. 1991. al-Tafsir al-Muinir fi al-‘Aqi dah wa al-Shari’ah wa al-Manhaj juz XVII. Dar al-Fikr al-Ma’asir, Beiruit.&#13;
+&#13;
+Alam AS dan Ilyas A. 2010. Pengantar Kriminologi. Makassar: Pustaka Refleksi.&#13;
+Al-Sabuni, Muhammad Ali. t.t. Rawai’u al-Bayan Tafsir Ayat al-Ahkam min al-Quir‟an juz II. Beiruit: Dar al-Fikr.&#13;
+&#13;
+Al-Badaa’i. juz 7.&#13;
+&#13;
+Al-Mabsuuth. juz 9.&#13;
+&#13;
+Al-Khadimi, Nurrudin. 1998. al-Ijtihad al-Maqasidi, Hujjiyatuhu, Dhawabituhu, Majalatuhu. Qatar: Wuzaratul al-Auqaf wal-Syuun al-Islamiyyah.&#13;
+&#13;
+Asyur, Muhammad Thahir Ibnu. 2001. Maqasid Syari’ah al-Islamiyah. Ordon Oman: Dar al-Nafa’is. Cet Kedua.&#13;
+&#13;
+Atmasasmita, Romli. 1982. Strategi Pembinaan Pelanggar Hukum Dalam Konteks Penegakan Hukum Di Indonesia. Bandung: Alumni.&#13;
+&#13;
+Bahaya Deepfake AI dan Bagaimana Dampak Negatif di Berbagai Negara. 2024. Tempo Publishing.&#13;
+&#13;
+Hanafi, Ahmad. 1986. Azas-Azas Hukum Pidana Islam. Jakarta: PT Bulan Bintang.&#13;
+&#13;
+Harahap, Zul Anwar Ajim et al. 2024. Hukum Pidana Islam Dalam Simpul Penerapannya di Indonesia. Cetakan Pertama. Yogyakarta: Semesta Aksara.&#13;
+&#13;
+Hasan, Mustofa dan Beni Ahmad Saebani, 2013. Hukum PIdana Islam: Fiqh Jinayah. Bandung: Pustaka Setia.&#13;
+&#13;
+Huda, Chairul. 2011. Dari Tiada Pidana Tanpa Kesalahan Menuju Kepada Tiada Pertanggungjawaban Pidana Tanpa Kesalahan. Jakarta: Kencana Prenada Media Group.&#13;
+&#13;
+Ilyas, Amir. 2022. Asas-Asas Hukum Pidana: Memahami Tindak Pidana dan Pertanggungjawaban Pidana Sebagai Syarat Pemidanaan. Cetakan Pertama. Yogyakarta: Rangkang Education Yogyakarta &amp; PuKAP-Indonesia.&#13;
+&#13;
+Maturedy, Faris. 2024. Teori dan Praktik Pembelajaran Berbasis Artificial Intelligence. Cetakan 1. PT. Literasi Nusantara Abadi Grup.&#13;
+&#13;
+Mardani. 2019. Hukum Pidana Islam. Cetakan Ke-1, Edisi Pertama. Jakarta: Kencana.&#13;
+&#13;
+Muladi dan Barda Nawawi. 1992. Teori-Teori dan Kebijakan Pidana. Bandung: Alumni.&#13;
+&#13;
+Mulyohadi, Arif. 2025. Hukum Pidana Islam Di Era Digital: Tantangan dan Transformasi. Cetakan ke-1. Surabaya: Bima Utama Press.&#13;
+&#13;
+Muslich, Ahmad Wardi. 2004. Pengantar dan Azas Hukum Pidana Islam (Fikih Jinayah). Jakarta: Sinar Grafika.&#13;
+&#13;
+&#13;
+Naf’an, Emil, Fajrul Islami dan Gusheilmi. 2022. Dasar-Dasar Deep Learning dan Contoh Aplikasinya. Cetakan Pertama. Sumatera Barat: Mitra Cendekia Media.&#13;
+&#13;
+Pasaribu, Manerep dan Albert Widjaja. 2022. Kajian Akademis &amp; Praktik Artificial Intelligence Perspektf Manajemen Strategis. Jakarta: KPG (Kepustakaan Populer Gramedia).&#13;
+&#13;
+Prasetyo, Teguh dan Abdul Hakim Barkatullah, 2005. Politik Hukum Pidana Kajian Kebijakan Kriminalisasi dan Deskriminalisasi. Yogyakarta: Pustaka Pelajar.&#13;
+&#13;
+Prasetyo, Teguh. 2019. Kriminalisasi Dalam Hukum Pidana. Cetakan II, Edisi Digital. Bandung: CV. Hikam Media Utama. dikutip dari E. Utrech. 1986.  Hukum Pidana I. Surabaya: Pustaka Tinta Mas.&#13;
+&#13;
+Ramli dan Ahmad M. 2006. Cyber Law dan Haki Dalam Sistem Hukum Indonesia. Bandung: Refika Aditama.&#13;
+&#13;
+Saleh, Roeslan. 1983. Stelsel Pidana Indonesia. Jakarta: Aksara Baru.&#13;
+1982. Pikiran-Pikiran Tentang Pertanggung Jawab Pidana. Jakarta: Ghalia Indonesia.&#13;
+&#13;
+Shihab, M. Quraish. 2002. Tafsir al-Misbah: Pesan, Kesan, dan Keserasan al-Qur’an. Jilid 13. Jakarta: Lentera Hati.&#13;
+&#13;
+Thohari, Fuad. 2018. Hadis Ahkam: Kajian Hadis-Hadis hukum Pidana Islam (Hudud, Qishas, dan Ta’zir). Yogyakarta: Deepublish.&#13;
+&#13;
+Umar, Mukhsin Nyak. 2017. Al-Mashlahah al-Mursalah (Kajian Atas Relevansinya dengan Pembaharuan Hukum Islam). Cetakan Ke-1. Edisi Pertama. Banda Aceh:Turats.&#13;
+&#13;
+Wirogioto, Ali Johardi. Hukum Pidana. 2022. Cetakan 1. Malang: CV Literasi Nusantara Abadi.&#13;
+&#13;
+Zuhaili, Wahbah. 1991. al-Tafsir al-Munir fi al-‟Aqi dah wa al-Shari‟ah wa al-Manhaj juz XVII. Beiruit: Dar al-Fikr al-Ma’asir.&#13;
+&#13;
+   2011. Fiqih Islam Wa Adillatuhu, Jilid 7. Cetakan ke-1. Depok: Gema Insani.&#13;
+&#13;
+2.	Peraturan Perundang-Undangan&#13;
+Pasal 45 Ayat (1) Undang-Undang Nomor 1 Tahun 2024 Perubahan Kedua Atas Undang-Undang Nomor 11 Tahun 2008.&#13;
+&#13;
+Undang-Undang Nomor 1 Tahun 2024 Perubahan Kedua Atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transkasi Elektronik (ITE).&#13;
+&#13;
+Undang-Undang Nomor 44 Tahun 2008.&#13;
+&#13;
+Undang-Undang Nomor 27 Tahun 2022.&#13;
+&#13;
+3.	Jurnal dan Artikel&#13;
+Afifah, Nurul. 2015. Qadzaf Menurut Hukum Islam dan KHI. Istinbath: Jurnal Hukum Vol 12.&#13;
+&#13;
+Andira, Sindi Ayu dan M Endriyo Susila. 2024.  Overcoming Deepfake Porn Crimes In Indonesia. Pena Justisia: Media Komuinikasi dan Kajian Huikuim Vol 23.&#13;
+&#13;
+Chairani, Neirza Aulia, Krista Yitawati dan Angga Pramodya Pradhana. 2024. Urgensi Pengaturan Hukum Bagi Penyalahgunaan Aplikasi Deepfake. Jurnal Rechtens Vol 13.&#13;
+&#13;
+Darsi, Darsi dan Halil. 2018. Ta’zir dalam Perspektif Fiqh Jinayah. Al-Qisthu: Jurnal Kajian Ilmu-ilmu Hukum Vol 16.&#13;
+&#13;
+Fadlian, Aryo. 2020. Pertangguingjawaban Pidana Dalam Suatu Kerangka Teoritis. Jurnal Hukum POSITUM Vol 5.&#13;
+&#13;
+Kietzmann, Jan dan Leyland Pitt. 2020. Deepfakes: Trick or Treat?. Business Horizons. Vol 63.&#13;
+&#13;
+Mandagi, Sherlina-Jeanita A. Kermite dan Butje Tampi. 2021. Pemidanaan Percobaan Kejahatan Dalam Delik Aduan. Lex Crimen Vol. 10. No. 13.&#13;
+&#13;
+Misran. AL-MASHLAHAH MURSALAH (Suatu Metodologi Alternatif dalam Menyelesaikan Persoalan Hukum Kontemporer). https://jurnal.ar-raniry.ac.id/index.php/Justisia/article/download/2641/1894. diakses pada 26 Mei 2025.&#13;
+&#13;
+Nashihin, Husna, Anisatul Baroroh dan Aslam Ali. 2020. Implikasi Hukum Teknologi Informasi Dalam Perkembangan Teknologi Pendidikan Islam (Telaah Atas Hukum Moore, Hukum Metcalfe, dan Hukum Coase). At Turots: Jurnal Pendidikan Islam Vol 2.&#13;
+&#13;
+Paryadi. 2021. Maqashid Syariah: Definisi dan Pendapat Para Ulama. Cross-border. Vol. 4.&#13;
+&#13;
+Putra, Wandi Pratama dan St. Hadijah Wahid. 2024. Jarimah Qadzaf (Menuduh Zina) Dalam Hukum Pidana Islam Dan Hukum Positif Indonesia. Al-Ahkam: Jurnal Hukum Pidana Islam Vol 6.&#13;
+&#13;
+Ramli, Tasya Safiranita et al. 2021. Pengenalan Hukum Teknologi Informasi Dalam Pemanfaatan Over The Top Untuk Pendidikan. ACTA DIURNAL Jurnal Ilmu Hukum Kenotariatan Vol 5.&#13;
+&#13;
+Saputra, Muhammad Firman Aji-Sherly Allsa Siregar dan Zahra Nabila Izdihar. 2017. Social Effects Of Digital Pornography. Bulletin of Social Informatics Theory and Application. Vol 1.&#13;
+&#13;
+Sunarto. 2020. Konsep Hukum Pidana Islam dan Sanksinya Dalam Perspektif Al-qur’an. Kordinat: Jurnal Komunikasi Antar Perguruan Tinggi Agama Islam Vol 19.&#13;
+&#13;
+Usman, Husaini. 2011. Analisis Perkembangan Teori Hukum Pidana. Jurnal Ilmu Hukum Vol 2.&#13;
+&#13;
+Utoyo, Marsudi et al. 2020. Sengaja dan Tidak Sengaja Dalam Hukum Pidana Indonesia, Lex Librum: Jurnal Ilmu Hukum Vol 7.&#13;
+&#13;
+Utama, Andhika Nugraha, Prama Tusta Kesuma dan Rio Maulana Hidayat. 2023. Analisis Hukum Terhadap Upaya Pencegahan Kasus Deepfake Porn dan Pendidikan Kesadaran Publik di Lingkungan Digital. Jurnal Pendidikan: Tambusai Vol 7.&#13;
+&#13;
+Westerlund, Mika. 2019. The Emergence of Deepfake Technology: A Review, Technology Innovation Management Review Vol. 9.&#13;
+&#13;
+3.	Internet&#13;
+Antara Jabar. 2023. Presiden: Jangan Takut Hadapi Kecerdasan Buatan. Diakses pada 28 Desember 2024.  https://jabar.antaranews.com/amp/berita/468537/presiden-jokowi-berpesan-jangan-takut-dengan-kecerdasan-buatan&#13;
+&#13;
+Arif Mulyohadi. Revolusi Digital dan Tantangan Hukum: Menavigasi Privasi dan Keamanan Di Era Informasi. Diakses pada 10 April 2025. https://petisi.co/revolusi-digital-dan-tantangan-hukum-menavigasi-privasi-dan-keamanan-di-era-informasi/&#13;
+&#13;
+BBC NEWS. Deepfake: ‘Mereka menggunakan wajah saya dalam video porno’. Diakses pada 6 Maret 2025. https://www.bbc.com/indonesia/articles/cg3lygdwj9zo.amp&#13;
+&#13;
+Cimahi Kota. 5Tips Etika Bermedia Sosial Dalam Islam. Diakses pada 28 Desember 2024.  https://cimahikota.go.id/index.php/artikel/detail/1017-5-tips-etika-bermedia-sosial-dalam-islam&#13;
+&#13;
+Deepfake: Bahaya dan Cara Menyikapinya. diakses pada 22 Mei 2025. https://www.refoindonesia.com/deepfake-bahaya-dan-cara-menyikapinya/.&#13;
+&#13;
+Fitri Novia Heriani. 2024. Memahami Pertanggungjawaban Pidana Dalam KUHP Baru. Diakses pada 30 Desember 2024. https://www.hukumonline.com/berita/a/memahami-pertanggungjaawaban-pidana-dalam-kuhp-baru-lt65da29d97d621/&#13;
+&#13;
+Kamus Hukum Online Indonesia. Definisi dan Arti Kata Analisis Yuridis. Diakses pada 26 Desember 2024. https://kamushukum.web.id/arti-kata/analisis-yuridis/&#13;
+&#13;
+Komdigi. 2023. [Disinformasi] Video “Pidato Presiden Jokowi Diduga Menggunakan Bahasa Mandarin”. Diakses pada 28 Desember 2024. https://www.komdigi.go.id/berita/berita-hoaks/detail/disinformasi-video-pidato-presiden-jokowi-diduga-menggunakan-bahasa-mandarin&#13;
+&#13;
+Magister Ilmu Hukum Pasca Sarjana Universitas Medan Area. 2020. Apa Itu Hukum Pidana Islam?. Diakses pada 26 Desember 2024. https://mh.uma.ac.id/apa-itu-hukum-pidana-islam/&#13;
+&#13;
+Ma’had Al-Jami’ah Universitas Islam Negeri Sultan Syarif Kasim Riau. Pengaruh Positif Dari Penerapan Hudud. diakses pada 26 Mei 2025. Pengaruih Positif Dari Penerapan Hudud – MA'HAD AL-JAMI'AH UNIVERSITAS ISLAM NEGERI SULTAN SYARIF KASIM RIAU&#13;
+&#13;
+Mengenal Deepfake. Teknologi AI Memalsukan Tampilan Visual Agar Tampak Nyata. Diakses pada 5 Maret 2025. https://kumparan.com/ragam-info/mengenal-deepfake-teknologi-ai-memalsukan-tampilan-visual-agar-tampak-nyata-24Nr54XWYOs &#13;
+&#13;
+Muhammad Iqbal. 2024. “Islam dan Teknologi Kecerdasan Buatan”. Diakses pada 28 Desember 2024. https://aceh.tribunnews.com/2024/11/15/islam-dan-teknologi-kecerdasan-buatan&#13;
+Nafilah Sri Sagita K. Ngerinya Pornografi ‘Deepfake’ di Korsel, Ada lebih dari 800 Kasus dalam Sepekan. Diakses pada 6 Maret 2025. https://health.detik.com/berita-detikhealth/d-7562036/ngerinya-pornografi-deepfake-di-korsel-ada-lebih-dari-800-kasus-dalam-sepekan?utm_campaign=detikcomsocmed&amp;utm_medium=oa&amp;utm_source=twitter&amp;utm_content=detikhealth&amp;s=09&#13;
+&#13;
+Rita Puspita Sari. Apa Itu Deepfake? Kenali Bahaya dan Cara Mendeteksinya. Diakses pada 5 Maret 2025. https://www.cloudcomputing.id/pengetahuan-dasar/apa-itu-deepfake-bahaya&#13;
+&#13;
+Rizka Antika. Deepfake Pornografi: Ketika Kekerasan Seksual Bertransformasi Tanpa Kendali. Diakses pada 6 Maret 2024. https://infid.org/deepfake-pornografi-ketika-kekerasan-seksual-bertransformasi-tanpa-kendali/ &#13;
+&#13;
+Susan Himawan Law. Diakses pada 3 Januari 2025. https://susanhimawanlaw.com/2024/06/11/pemalsuan-identitas-ditinjau-dari-kuhp-dan-uu-perlindungan-data pribadi/#:~:text=Pemalsuan%20identitas%20adalah%20tindakan%20berupa,orang%20atau%20badan%20yang%20dipalsukannya&#13;
+&#13;
+TafsirWeb. Diakses pada 5 April 2025. https://tafsirweb-com.webpkgcache.com/doc/-/s/tafsirweb.com/6147-surat-an-nur-ayat-19.html&#13;
+&#13;
+Tempo. 2019. Cek Fakta #34 Deepfake Ternyata Banyak Dipakai Pornografi. Diakses pada 26 Desember 2024. https://www.tempo.co/newsletter/cekfakta-34-deepfake-ternyata-banyak-dipakai-pornografi-670381&#13;
+&#13;
+Vanya Karunia Mulia Putri. 2023. Pertanggungjawaban atau Pertanggung Jawaban, Mana Penulisan yang Benar?. Diakses pada 26 Desember 2024. https://www.kompas.com/skola/read/2023/10/09/070000169/pertanggungjawaban-atau-pertanggung-jawaban-mana-penulisan-yang-benar#:~:text=Kata%20pertanggungjawaban%20berasal%20dari%20kata,keadaan%20wajib%20menanggung%20segala%20sesuatunya.&amp;text=Dalam%20konteks%20hukum%2C%20tanggung%20jawab,sikap%20pihak%20sendiri%20atau%20lainnya&#13;
+&#13;
+Zenny Rezania Dewantary. 2024. Teori Pemidanaan yang Dianut di Indonesia. Diakses pada 31 desember 2024.  https://www.hukumonline.com/klinik/a/teori-pemidanaan-yang-dianut-di-indonesia-lt674e50ca59f0e/&#13;
+&#13;
+Zulfikar Hardiansyah dan Reska K. Nistanto. Diakses pada 6 Maret 2025. https://tekno.kompas.com/read/2022/01/19/13160047/selebriti-dan-tokoh-publik-yang-jadi-korban-video-deepfake-selain-nagita?page=all&#13;
+&#13;
+https://eprints.walisongo.ac.id/1401/2/072211016_Bab2.pdf, diakses pada 23 Mei 2025.</referencetext>
+</eprint>

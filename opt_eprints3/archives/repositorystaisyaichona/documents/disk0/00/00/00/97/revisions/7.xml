@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/97">
+  <eprintid>97</eprintid>
+  <rev_number>7</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1795">
+      <docid>1795</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2607">
+          <fileid>2607</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1795</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b90f08782b27acd0e88e6a6653ee8ceb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2006183</filesize>
+          <mtime>2025-06-04 16:19:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/97/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>97</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1796">
+      <docid>1796</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2609">
+          <fileid>2609</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1796</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f11afd7ba22ce0b4cfb79c9685d8cb00</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>331661</filesize>
+          <mtime>2025-06-04 16:19:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/97/2/ULFAH%20TRIANA%20RIZKI%20BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>97</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1797">
+      <docid>1797</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2611">
+          <fileid>2611</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1797</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4e132a72ab1e0d21c9ed90869c82fec1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>486292</filesize>
+          <mtime>2025-06-04 16:19:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/97/3/ULFAH%20TRIANA%20RIZKI%20BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>97</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1798">
+      <docid>1798</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2613">
+          <fileid>2613</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1798</objectid>
+          <filename>ULFAH TRIANA RIZKI BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>dd010c5d6ea5ef5d8fa57c84b3301dd3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>296647</filesize>
+          <mtime>2025-06-04 16:19:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/97/4/ULFAH%20TRIANA%20RIZKI%20BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>97</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1799">
+      <docid>1799</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2615">
+          <fileid>2615</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1799</objectid>
+          <filename>ULFAH TRIANA RIZKI IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4535b7da1201f1709554974825b9aef</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>407424</filesize>
+          <mtime>2025-06-04 16:19:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/97/5/ULFAH%20TRIANA%20RIZKI%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>97</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>ULFAH TRIANA RIZKI IV.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>25</userid>
+  <dir>disk0/00/00/00/97</dir>
+  <lastmod>2025-06-04 16:19:45</lastmod>
+  <status_changed>2025-06-04 16:18:30</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/97/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/97/2/ULFAH%20TRIANA%20RIZKI%20BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/97/3/ULFAH%20TRIANA%20RIZKI%20BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/97/4/ULFAH%20TRIANA%20RIZKI%20BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/97/5/ULFAH%20TRIANA%20RIZKI%20IV.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

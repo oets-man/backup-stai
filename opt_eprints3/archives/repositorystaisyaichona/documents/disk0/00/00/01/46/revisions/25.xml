@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/146">
+  <eprintid>146</eprintid>
+  <rev_number>25</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3022">
+      <docid>3022</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4331">
+          <fileid>4331</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3022</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>286200af60a4f1825370576bd609c339</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1516652</filesize>
+          <mtime>2025-06-11 03:12:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/146/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>146</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>67</userid>
+  <dir>disk0/00/00/01/46</dir>
+  <lastmod>2025-06-11 04:30:16</lastmod>
+  <status_changed>2025-06-11 03:32:18</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/146/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>nasidah</family>
+        <given>nasidah</given>
+      </name>
+      <id>nasidahhdy@gimail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>rahmat</family>
+        <given>rahmat</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>argarini</family>
+        <given>galuh mustika</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ismail</family>
+        <given>mohammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Ismail(210808601)</item>
+  </corp_creators>
+  <title>ANALISIS MANAJEMEN RISIKO PEMBIAYAAN RAHN PADA BMT NU JAWA TIMUR CABANG BANGKALAN KOTA</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+    <item>HJ</item>
+  </subjects>
+  <keywords>Analisis Menejemen, Resiko Pembiyaan Rahn, Pada BMT NU, Cabang Bangkalan kota.</keywords>
+  <abstract>Lembaga keuangan syariah di Indonesia menunjukkan tren yang positif dalam beberapa dekade terakhir. Salah satu lembaga keuangan mikro syariah yang berperan penting dalam mendukung perekonomian umat adalah Baitul Maal wat Tamwil (BMT). BMT hadir sebagai alternatif lembaga keuangan yang berlandaskan prinsip-prinsip syariah dengan memberikan layanan keuangan bagi masyarakat kecil dan menengah yang belum terjangkau oleh perbankan konvensional.&#13;
+	Penelitian ini bertujuan untuk menganalisis manajemen risiko dalam pembiayaan rahn (gadai syariah) yang diterapkan oleh Baitul Maal wat Tamwil (BMT) Nahdlatul Ulama Cabang Bangkalan. Pembiayaan rahn menjadi salah satu produk unggulan BMT dalam memenuhi kebutuhan likuiditas anggota, namun tidak terlepas dari risiko-risiko seperti risiko kredit, risiko operasional, dan risiko pasar. Penelitian ini menggunakan pendekatan kualitatif deskriptif dengan teknik pengumpulan data melalui wawancara mendalam, observasi, dan dokumentasi terhadap pihak manajemen BMT.&#13;
+	Hasil penelitian menunjukkan bahwa BMT NU Cabang Bangkalan telah menerapkan beberapa strategi manajemen risiko, seperti analisis kelayakan barang jaminan, monitoring berkala terhadap nasabah, serta penerapan prinsip kehati-hatian dalam proses akad rahn. Meskipun demikian, masih terdapat tantangan dalam hal evaluasi risiko dan sistem mitigasi yang belum terstandarisasi. Penelitian ini merekomendasikan penguatan sistem manajemen risiko berbasis teknologi serta peningkatan kapasitas SDM untuk meningkatkan efektivitas pengelolaan risiko pembiayaan rahn.</abstract>
+  <date>2025-06-11</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>institut agama islam syaichona mohammad cholill</institution>
+  <department>S1- Ekonomi syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

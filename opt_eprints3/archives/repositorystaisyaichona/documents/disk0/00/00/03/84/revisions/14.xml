@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/384">
+  <eprintid>384</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9544">
+      <docid>9544</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14132">
+          <fileid>14132</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9544</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5b91484c656919761445d8ac85a731fb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>782783</filesize>
+          <mtime>2025-07-15 09:26:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9545">
+      <docid>9545</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14134">
+          <fileid>14134</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9545</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>02a3e9ff7d095dae05de80b77eb21e9c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>402262</filesize>
+          <mtime>2025-07-15 09:26:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9546">
+      <docid>9546</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14136">
+          <fileid>14136</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9546</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c321de723e8e4799ae3ebb178609eaa8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>708319</filesize>
+          <mtime>2025-07-15 09:26:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9547">
+      <docid>9547</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14138">
+          <fileid>14138</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9547</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>65329c81ec1885f0dc417458f816536a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>295888</filesize>
+          <mtime>2025-07-15 09:27:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9548">
+      <docid>9548</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14140">
+          <fileid>14140</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9548</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>04ce4eff39fb9a134a0ba176f6e2bb64</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>512092</filesize>
+          <mtime>2025-07-15 09:27:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9549">
+      <docid>9549</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14142">
+          <fileid>14142</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9549</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>373a8e67430c246f21bf9f55163859c4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>212731</filesize>
+          <mtime>2025-07-15 09:28:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9550">
+      <docid>9550</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14144">
+          <fileid>14144</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9550</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>31dbcf5b2e98775fd4025ce83fb5a390</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>280882</filesize>
+          <mtime>2025-07-15 09:28:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/384/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>384</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>123</userid>
+  <dir>disk0/00/00/03/84</dir>
+  <datestamp>2025-07-15 10:38:22</datestamp>
+  <lastmod>2025-07-15 10:38:22</lastmod>
+  <status_changed>2025-07-15 10:38:22</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/384/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/384/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/384/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/384/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/384/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/384/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/384/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>SHALEH</family>
+        <given>BADRUS</given>
+      </name>
+      <id>bshaleh80@gmail.com</id>
+    </item>
+  </creators>
+  <title>IMPLEMENTASI AKAD IJARAH AL MANFA’AH PADA PERSEWAAN LAPANGAN FUTSAL DI JENGKEBUAN KELURAHAN PANGERANAN KECAMATAN BANGKALAN KABUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+  </subjects>
+  <keywords>Akad Ijarah Al Manfa’ah, Persewaan, Futsal, Ekonomi Syariah, Bangkalan.</keywords>
+  <abstract>Penelitian ini menemukan beberapa kendala dalam pelaksanaan akad Ijarah al-Manfa’ah pada persewaan lapangan futsal, antara lain tidak adanya pembayaran uang muka yang melemahkan komitmen penyewa, ketiadaan dokumentasi tertulis yang menyulitkan penanganan sengketa, serta rendahnya pemahaman terhadap prinsip akad Ijarah yang memicu kesalahpahaman. Padahal, pencatatan akad dianjurkan dalam QS. Al-Baqarah: 282 untuk menghindari sengketa.&#13;
+Di sisi lain, terdapat potensi yang bisa dikembangkan, seperti adanya ujrah yang jelas dan disepakati, partisipasi masyarakat yang tinggi yang mendukung kestabilan ekonomi, serta peluang penerapan akad tertulis guna memperkuat legalitas dan keadilan dalam transaksi.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>91</pages>
+  <institution>Institut Agama Islam Syaichona Moh. Cholil Bangkalan</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Bukhari (al), Abu Abdullah Muhammad Bin Ismail Bin Ibrahim Ibnu Maghirah Bin Bardizbah. Kitab Al Buyu’ Shaheh Bukhari, vol. 3. Beirut: Darul Fikri, 1981.&#13;
+&#13;
+Fadhallah. Wawancara. Jakarta Timur: UNJ PRESS, 2020.&#13;
+&#13;
+Hardani dkk. Penelitian Kualitatif &amp; Kuantitatif. Yogyakarta: CV Pustaka Ilmu Group Jogjakarta, 2020.&#13;
+&#13;
+Harun, Nasrun. Fiqh Muamalah. Jakarta: Gaya Media Pratama, 2007.&#13;
+&#13;
+Ibn Qudamah. Al-Mughni. Riyadh: Dar Alam al-Kutub, 1997.&#13;
+&#13;
+Ibnu Qudamah. Al-Mughni, penerjemah. Jakarta: Pustaka Azzam, 2008.&#13;
+&#13;
+Indriastuti, Rini. Penyajian Data Statistik. Yogyakarta: PT Citra Aji Parama, 2012.&#13;
+&#13;
+Malibari (al), Zainuddin. Fathul Mu’in. Beirut: Dar al-Fikr, 1994.&#13;
+&#13;
+Moleong, Lexy J. Metode Penelitian Kualitatif, edisi revisi. Bandung: PT Remaja Rosda Karya, 2016.&#13;
+&#13;
+Murhananto. Dasar-dasar Pemain Futsal. Jakarta: Kawan Pustaka, 2006.&#13;
+&#13;
+Muslich, Ahmad Wardi. Fikih Muamalah. Jakarta: Amzah, 2010.&#13;
+&#13;
+Nawawi. Metode Penelitian Fiqh dan Ekonomi Syariah. Malang: Madani Media, 2019.&#13;
+&#13;
+Pasaribu, Hairuman. Hukum Perjanjian Dalam Islam. Jakarta: Sinar Grafika, 2004.&#13;
+&#13;
+Sabiq, Sayid. Fiqh Sunnah. Sukoharjo: Insan Kamil, 2016.&#13;
+&#13;
+Sugiono. Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan R&amp;D. Bandung: Alfabeta, 2016.&#13;
+&#13;
+Suryani. Metode Riset Kuantitatif: Teori Bidang Penelitian Bidang Manajemen dan Ekonomi Islam. Jakarta: Kencana, 2015.&#13;
+ &#13;
+&#13;
+&#13;
+Tim Penyusun PPKI STAIS Bangkalan. Pedoman Penulisan Skripsi STAIS. Bangkalan: Lembaga Penerbitan dan Jurnal STAIS Bangkalan, 2024.&#13;
+&#13;
+Utsaimin (al), Syaikh Muhammad bin Shaleh. Tafsir al-Qur’an al-Karim. Mesir: Dar Ibnul Jauzi, 2016.&#13;
+&#13;
+Yaqin, Ainul. Fiqih Muamalah Kajian Komprehensif Ekonomi Islam. Pamekasan: Duta Media Publishing, 2020.&#13;
+&#13;
+&#13;
+Jurnal&#13;
+&#13;
+Anlar, O., My Ağargün, dan H. Kara. Tinjauan Umum Tentang Upah. Paper Knowledge. Toward A Media History Of Documents 7, no. 2. 2014.&#13;
+&#13;
+Devianita, Devianita. Penerapan Akad Ijarah Dalam Produk Pembiayaan Bank Syariah.” MUTAWAZIN (Jurnal Ekonomi Syariah) 2, no. 1. 2021.&#13;
+&#13;
+Insawan, Huasain. Al-Ijarah dalam Perspektif Hadis; Kajian Hadis dengan Metode Maudhu’iy. LI FALAH Jurnal Studi Ekonomi dan Bisnis Islam 2, no. 1. 2017.&#13;
+&#13;
+Makraja, Fahmi. Analisis Crowdfunding Syariah Berdasarkan Prinsip Syariah Compliance Serta Penerapannya Pada Produk Perbankan Syariah. Muamalat: Jurnal Kajian Hukum Ekonomi Syariah 15, no. 2. 2023.&#13;
+&#13;
+Makraja, Fahmi. Analisis Penerapan Akad Wadiah Dalam Produk Tabungan Pada Bank Syariah Indonesia. IJISS Indonesian Journal of Islamic and Social Science 1, no. 2. 2023.&#13;
+&#13;
+Rafiqie, Musyaffa. Konsep Ijarah Ala Al-‘Amal Dalam Penetapan Ujrah Buruh Tani Cabai Perspektif Hukum Ekonomi Syariah. Aghnina: Journal of Islamic Economic Law 1, no. 1. 2024.&#13;
+&#13;
+Setiawan, Firman. Al-Ijarah Al-A’mal Al-Mustarakah Dalam Perspektif Hukum Islam (Studi Kasus Urunan Buruh Tani Tembakau Di Desa Totosan Kecamatan Batang-Batang Kabupaten Sumenep Madura). Al-Ijarah Al-Mal Almustarakah Dalam Prespektif Hukum Islam 1, no. 2. 2015.</referencetext>
+</eprint>

@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/324">
+  <eprintid>324</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7555">
+      <docid>7555</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10965">
+          <fileid>10965</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7555</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ca854e2cc1c2c3aad70527d6fbd6940b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1264526</filesize>
+          <mtime>2025-07-09 23:45:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7556">
+      <docid>7556</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10967">
+          <fileid>10967</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7556</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f9dcdc5f883b2b918bbb32336ac7a882</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>403310</filesize>
+          <mtime>2025-07-09 23:45:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7557">
+      <docid>7557</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10969">
+          <fileid>10969</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7557</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4fe8436fd807a356ff4363e40a5e870c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>582273</filesize>
+          <mtime>2025-07-09 23:45:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7558">
+      <docid>7558</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10971">
+          <fileid>10971</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7558</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f77fc79ab59afc9c2442f3c905378edc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>378070</filesize>
+          <mtime>2025-07-09 23:45:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7559">
+      <docid>7559</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10973">
+          <fileid>10973</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7559</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6bd42a15c2481d9cd187324b768866ce</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>647431</filesize>
+          <mtime>2025-07-09 23:46:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7560">
+      <docid>7560</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10975">
+          <fileid>10975</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7560</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>481652d0ac882741c0e8d9361ab7c385</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>199043</filesize>
+          <mtime>2025-07-09 23:46:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7561">
+      <docid>7561</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10977">
+          <fileid>10977</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7561</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>647e40f67ec0ca2071e55556a35a4269</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2677499</filesize>
+          <mtime>2025-07-09 23:46:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/324/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>324</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>74</userid>
+  <dir>disk0/00/00/03/24</dir>
+  <lastmod>2025-07-10 00:51:24</lastmod>
+  <status_changed>2025-07-09 23:40:54</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/324/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/324/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/324/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/324/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/324/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/324/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/324/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>maulidiyah86</family>
+        <given>nur</given>
+      </name>
+      <id>nurmaulidiyah86@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>fera andriani djakfar (2123108001)</item>
+  </corp_creators>
+  <title>فعالية استخدام لعب الألغاز في إتقان المفردات العربية لدى الطلاب في نادى إنتان بيدوري سيلايانغ ماليزيا السنة الدراسية 2024-2025.</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>لعب الألغاز,فعالية, المفردات العربية</keywords>
+  <abstract>استنادًا إلى الملاحظات التي قام بها الباحث في نادي إنتان بيدوري سيلايانغ ماليزيا، تبين أن العديد من المتعلمين يواجهون صعوبة في توسيع مفرداتهم العربية. ويمكن ملاحظة ذلك من خلال انخفاض قدرتهم على تذكر واستخدام المفردات الجديدة في سياقات التعلم والمحادثات اليومية. تهدف هذه الدراسة إلى تحديد كيفية استخدام لعب الألغاز في عملية التعلم ومدى فعاليتها على إتقان المتعلمين لمفردات اللغة العربية. وقد أجري البحث في نادى إنتان بيدوريسيلايانغ ماليزيا.باستخدام الأسلوب الكمي، وتم جمع البيانات من خلال الملاحظة والتوثيق والاختبار القبلي والبعدي. وبلغ مجموع عينة البحث 10 متعلمين تم اختيارهم بشكل مقصود.وقد تم الحصول على البيانات من خلال الاختبار القبلي والاختبار البعدي، ثم تم تحليلها باستخدام اختبار العينة المزدوجة t-testمن خلال برنامج SPSS.أظهرت النتائج زيادة في متوسط الدرجات من الاختبار القبلي إلى الاختبار البعدي بمقدار 21 نقطة. وبلغت قيمة العد t-hitung-5.547 مع قيمة دلالة(p)قدرها0,000(p &lt;0,05) مما يعني وجود فرق ذي دلالة إحصائية. وبالتالي، يمكن استنتاج أن ألعاب الألغاز فعالة في تحسين إتقان المتعلمين لمفردات اللغة العربية.يُظهر هذا البحث أن دمج لعب الألغاز في تعليم اللغة العربية يمكن أن يسهم بشكل كبير في تحسين اكتساب المفردات لدى الطلاب به، حيث توفر هذه الطريقة بيئة تعليمية تفاعلية ومحفزة تساعد المتعلمين على استخدام المفردات بشكل طبيعي في مواقف مختلفة، وتزيد من دافعيتهم، وتحسن أداءهم اللغوي بشكل ملحوظ.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

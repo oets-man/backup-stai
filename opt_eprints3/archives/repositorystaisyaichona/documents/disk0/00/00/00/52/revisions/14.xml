@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/52">
+  <eprintid>52</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/504">
+      <docid>504</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/782">
+          <fileid>782</fileid>
+          <datasetid>document</datasetid>
+          <objectid>504</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ffa79f3010e413f18f86796d7e600966</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1301337</filesize>
+          <mtime>2025-06-03 07:14:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/507">
+      <docid>507</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/788">
+          <fileid>788</fileid>
+          <datasetid>document</datasetid>
+          <objectid>507</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>903dadc9a6342c05a7281c6bd8d96b07</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>246529</filesize>
+          <mtime>2025-06-03 07:14:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/508">
+      <docid>508</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/790">
+          <fileid>790</fileid>
+          <datasetid>document</datasetid>
+          <objectid>508</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>428db5516c2a7ee35c8850a3cccc9c63</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>458483</filesize>
+          <mtime>2025-06-03 07:14:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/509">
+      <docid>509</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/792">
+          <fileid>792</fileid>
+          <datasetid>document</datasetid>
+          <objectid>509</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>046b29c7fb8ae11b6726ae439059c481</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>390062</filesize>
+          <mtime>2025-06-03 07:15:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/510">
+      <docid>510</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/794">
+          <fileid>794</fileid>
+          <datasetid>document</datasetid>
+          <objectid>510</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5887ccfbe41f21eb713665dca9460249</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>734361</filesize>
+          <mtime>2025-06-03 07:15:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/511">
+      <docid>511</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/796">
+          <fileid>796</fileid>
+          <datasetid>document</datasetid>
+          <objectid>511</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ce6c8adb51e1557d494af09ff9d7d2af</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>110255</filesize>
+          <mtime>2025-06-03 07:15:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/513">
+      <docid>513</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/800">
+          <fileid>800</fileid>
+          <datasetid>document</datasetid>
+          <objectid>513</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c01f6b07c90f6579b10e1cfec1409e6e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1567211</filesize>
+          <mtime>2025-06-03 07:15:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/52/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>52</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>33</userid>
+  <dir>disk0/00/00/00/52</dir>
+  <lastmod>2025-06-03 07:44:40</lastmod>
+  <status_changed>2025-06-03 07:11:18</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/52/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/52/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/52/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/52/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/52/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/52/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/52/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Mutmainnah</family>
+        <given>Mutmainnah</given>
+      </name>
+      <id>mutmainnahpanda@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fathori</family>
+        <given>Fathori</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>iparamithasari@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewihidayati@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Dewi Hidayati (2110128001)</item>
+  </corp_creators>
+  <title>PENGARUH LITERASI KEUANGAN TERHADAP KEPATUHAN PEMBAYARAN ZAKAT EMAS DI LAZISNU BANGKALAN DALAM PERSPEKTIF EKONOMI ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>H1</item>
+    <item>HB</item>
+    <item>HG</item>
+    <item>HJ</item>
+  </subjects>
+  <keywords>Literasi, kepatuhan, pembayaran</keywords>
+  <abstract>Literasi Keuangan Terhadap Kepatuhan Pembayaran Zakat Emas Di Lazisnu&#13;
+Bangkalan Dalam Perspektif Ekonomi Islam Merupakan kemampuan untuk&#13;
+memahami kebutuhan keuangan, membaca, menganalisis dan berkomunikasi&#13;
+tentang kondisi keuangan pribadi yang merugikan materi. Kepatuhan dalam&#13;
+pembayaran zakat adalah sejauh mana seorang Muslim secara konsisten&#13;
+menunaikan kewajiban zakatnya sesuai dengan ajaran Islam. Faktor yang&#13;
+memengaruhi tingkat kepatuhan tersebut mencakup pemahaman terhadap hukum&#13;
+zakat, tingkat keimanan, kesadaran sosial, serta faktor-faktor ekonomi. Rendahnya&#13;
+kepatuhan pembayaran zakat sering kali dipengaruhi oleh kurangnya literasi&#13;
+keuangan dan pemahaman agama, serta kurangnya kesadaran akan pentingnya&#13;
+zakat bagi pemberdayaan masyarakat. Tujuan penelitian ini adalah Untuk&#13;
+mengetahui ada pengaruh literasi keuangan terhadap kepatuhan pembayaran zakat&#13;
+emas di LAZISNU Bangkalan dalam perspektif ekonomi Islam dan mengetahui&#13;
+pengaruh literasi keuangan terhadap kepatuhan pembayaran zakat emas di&#13;
+LAZISNU Bangkalan dalam perspektif ekonomi Islam.&#13;
+Desain penelitian ini adalah penelitian kuantitatif dengan pendekatan survey,&#13;
+dengan populasi dan sampel jenuh sejumlah 34 responden. Metode pengumpulan&#13;
+datanya dilakukan dengan cara menyebar angket kepada muzakki. Analisis&#13;
+datanya menggunakan deskriptif kuantitatif, Uji korelasi, Uji Hipotesis, Uji&#13;
+regresi linier sederhana, uji koefisien deteminasi.&#13;
+Hasil penelitian ini menunjukkan bahwa pemahaman keuangan syariah&#13;
+secara langsung memengaruhi perilaku seseorang dalam menunaikan kewajiban&#13;
+zakat. Dalam ekonomi Islam, literasi keuangan tidak hanya menyangkut aspek&#13;
+teknis pengelolaan uang, tetapi juga mencakup kesadaran etis dan spiritual dalam&#13;
+menggunakan harta. Dengan pemahaman yang baik, muzakki dapat mengenali&#13;
+kapan hartanya telah mencapai nisab, mengetahui besaran zakat yang harus&#13;
+dibayarkan (2,5%), menyalurkan zakat kepada lembaga resmi seperti LAZISNU,&#13;
+dan menganggap zakat sebagai bentuk ibadah bukan hanya kewajiban sosial.&#13;
+Literasi keuangan berpengaruh positif dan signifikan terhadap kepatuhan&#13;
+pembayaran zakat emas karena dengan tingkat pemahaman yang lebih baik&#13;
+tentang keuangan, seseorang akan lebih mudah memahami kewajiban zakat, cara&#13;
+menghitung zakat, serta manfaat spiritual dan sosial dari zakat itu sendiri. Dalam&#13;
+perspektif ekonomi Islam, literasi keuangan juga membantu individu mengelola&#13;
+harta secara amanah, menghindari praktik riba, dan memastikan zakat dikelola&#13;
+dengan baik dan tepat sasaran.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Al-faizin, wahid, abdul. Pengantar Lengkap Zakat Kontemporer Fiqih Empat&#13;
+Madzhab, Pengelolaan dan Kajian Sosisal Ekonomi. Jakarta: ANP Books.&#13;
+2022.&#13;
+Astini, A.P. &amp; Pasek, W. Pengaruh Literasi Keuangan Terhadap Keputusan&#13;
+Investasi di Kalangan Masyarakat: Jurnal Ekonomi dan Keuangan. Vol.13.&#13;
+No.3. 2022.&#13;
+Departemen Agama RI. Al-Qur’an dan Tafsirannya. Jakarta: Lembaga Percetakan&#13;
+Al-Qur’an. 2019.&#13;
+Diana, Rahma. Pengaruh Pendapatan, Religiusitas dan Sosialisasi Terhadap&#13;
+Kepatuham Muzakki dalam Membayar Zakat (Studi Kasus di BAZNAZ&#13;
+Kabupaten Tanjung Jabung Timur): Journal of Islamic Economic and&#13;
+Finance. Vol. 3, No. 2. 2022.&#13;
+Fadjar, A. et al. Pentingnya Literasi Keuangan Dalam Pengambilan Keputusan&#13;
+Investasi Bagi Generasi Milenial: Jurnal Of Economic, Business And&#13;
+Accounting. Vol.7, No.1.2023.&#13;
+Hamzah. Zakat Mal Dalam Perspektif Hadis Maudhu’iy: Jurnal Studi Islam.&#13;
+Vol.11. No.1. 2019.&#13;
+Holil. Lembaga Zakat Dan Peranannya Dalam Ekuitas Ekonomi Sosial Dan&#13;
+Distribusi: Jurnal Ekonomi Islam. Vol.10, No.1. 2019.&#13;
+Iqbal Muhammad. Hukum Zakat Dalam Perspektif Hukum Nasional: Jurnal AsySyukriyyah. Vol.20, No.1. 2019.&#13;
+Ivalaili. Religiusitas dan Pengaruh Faktor Demografi Terhadap Kepatuhan&#13;
+Dalam Berzakat: Jurnal Ekonomi Syariah dan Filantropi Islam. Vol. 3, No.&#13;
+1. 2019.&#13;
+Khasanah, U.et al. Literasi Zakat: Interpretasi Masyarakat Terhadap Kewajiban&#13;
+Membayar Zakat: Jurnal Manajemen Keuangan Sosial Islam. Vol.2, No.1.&#13;
+2021.&#13;
+Litamahuputty, V.J. &amp; Sipakoly, S. Peningkatan Literasi Keuangan Masyarakat&#13;
+Melalui Program Edukasi Dan Pelatihan Keuangan: Community&#13;
+Development Journal. Vol.5, No. 2. 2024.&#13;
+Lutfy, H.M. Manajemen Keuangan Syariah. Jakarta: Rajawali Pers, 2019.vi&#13;
+Muhammad dan Abu Bakar. Manajemen Organisasi Zakat. Malang: Madani,&#13;
+2011.Nasution, Juliana. Analisis Pengaruh Kepatuhan Membayar Zakat&#13;
+Terhadap Keberkahan: Jurnal Ekonomi Islam. Vol.2, No.2. 2017.&#13;
+Nuruddin, M. Tranpormasi Hadis-Hadis Zakat Dalam Mewujudkan Ketangguhan&#13;
+Ekonomi Pada Era Modern: Jurnal Zakat Dan Waqaf. Vol.1, No.2. 2024.&#13;
+Otoritas Jasa Keuangan. Indeks Literasi Dan Inklusi Keuangan. Jakarta: OJK.&#13;
+2021.&#13;
+Puspa, A.D. &amp; Sadiyah, .M. Pengaruh Literasi Keuangan Syariah, Digital&#13;
+Marketing, Dan Aksesibilitas Terhadap Minat Menabung Generasi Z Pada&#13;
+Bank Syariah: Jurnal Ekonomi Dan Bisnis Islam. Vol.3, No.2. 2024.&#13;
+Qurratulaini, I. Nilai Kejujuran Dan Amanah Dalam Ekonomi Dan Bisnis Islam,&#13;
+Jurnal Hukum Ekonomi Syariah, Vol. 5 No. 1 2024.&#13;
+Quthbi, Z.H. Dampak Pendapatan, Pemahaman dan Lingkungan Masyarakat&#13;
+Dalam Kepatuhan Membayar Zakat Masyarakat Kecamatan Selong: Jurnal&#13;
+Studi Keislaman dan Hukum Ekonomi Syariah. Vol. 10, No. 2. 2023.&#13;
+Tim penyusun PPKI STAIS LP2M Bangkalan. Pedoman Penulisan Skripsi Prodi&#13;
+Ekonomi Syariah. Bangkalan: STAI Syaichona Moh. Cholil Bangkalan.&#13;
+2024.&#13;
+Rahayu, S.D.K. &amp; Meitriana, A. Literasi Keuangan Dan Sikap Keuangan&#13;
+Terhadap Perilaku Pengelolaan Keuangan Mahasiswa Prodi Pendidikan&#13;
+Ekonomi Undiksha: Jurnal Pendidikan Ekonomi. Vol.11, No.2. 2023.&#13;
+Rinaldi, A., &amp; Devi, Y. Pengaruh Literasi Keuangan Syariah Terhadap&#13;
+Kepercayaan Muzakki Pada Lembaga Pengelola Zakat Dengan&#13;
+Akuntabilitas Dan Transparansi Sebagai Variabel Intervening: Jurnal&#13;
+Akuntansi Dan Keuangan Islam. Vol.3, No.1. 2022.&#13;
+Sahir, H. S. Metodologi Penelitian. Yogyakarta: KMB INDONESIA. 2021.&#13;
+Siregar, syofian. Metode Penelitian Kuantitatif Dilengkapi Perbandingan&#13;
+Perhitungan Manual dan SPSS. Jakarta: Kencana, 2017.&#13;
+Siti, Halilah. Zakat Emas Dan Perak Serta Cara Perhitungannya: Jurnal annadwah. Vol. 4, No. 1. 2021.&#13;
+Sugiyono. Metode Penelitian Kuantitatif, Kualitatif dan R&amp;D. Bandung: Alfabeta,&#13;
+2022.&#13;
+Sugiyono. Statistika Untuk Penelitian. Bandung: Alfabeta. 2021.vii&#13;
+Sujarweni Wiratna. Statistik Untuk Bisnis Dan Ekonomi. Yogyakarta: Pustaka&#13;
+Baru Press, 2022.&#13;
+Suryani &amp; Hendyadi. Metode Riset Kuantitatif: Teori dan Aplikasi Pada&#13;
+Penelitian Bidang Manajemen dan Ekonomi Islam. Jakarta: Prenada Media&#13;
+Grup. 2015.&#13;
+Suryanto &amp; Rasmini. Analisis Literasi Keuangan dan Faktor-Faktor Yang&#13;
+Mempengaruhinya: Jurnal Ilmu Politik Dan Komunikasi. Vol.8, No.2. 2018.&#13;
+Veriwati, S. et al. Pengaruh Literasi Keuangan Terhadap Perilaku Pengelolaan&#13;
+Keuangan Mahasiswa Program Studi Pendidikan Ekonomi: Jurnal&#13;
+Pendidikan Ekonomi. Vol.6, No.1. 2021.&#13;
+Yushita, A.N. Pentingnya Literasi Keuangan Bagi Pengelolaan Keuangan&#13;
+Pribadi: Jurnal Nominal. Vol.6, No.1. 2017.&#13;
+Zaki Asyraf &amp; Suriani. Pengaruh Pengetahuan, Pendapatan, Religiusitas, dan&#13;
+Motivasi Terhadap Minat Masyarakat Membayar Zakat di Baitul Mal Aceh&#13;
+Selatan: Jurnal Perspektif Ekonomi Darussalam. Vol. 5, No. 2. 2020.&#13;
+Zulkfili. Panduan Praktis Memahami Zakat, Infaq, Shadaqah, Wakaf Dan Pajak.&#13;
+Yogyakarta: kalimedia. 2020.</referencetext>
+</eprint>

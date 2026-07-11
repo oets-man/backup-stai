@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/292">
+  <eprintid>292</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6817">
+      <docid>6817</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9814">
+          <fileid>9814</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6817</objectid>
+          <filename>bab 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ed2f4dab0d1db73c3ffde68a6dd9dc2b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>415549</filesize>
+          <mtime>2025-07-04 19:58:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/292/2/bab%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>292</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6818">
+      <docid>6818</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9816">
+          <fileid>9816</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6818</objectid>
+          <filename>bab 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3e2dd216ba4849a81a1b6d593b79c48b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>750361</filesize>
+          <mtime>2025-07-04 19:59:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/292/3/bab%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>292</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6819">
+      <docid>6819</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9818">
+          <fileid>9818</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6819</objectid>
+          <filename>bab 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9215dd5430a90944276e903b61f657ec</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>254299</filesize>
+          <mtime>2025-07-04 19:59:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/292/4/bab%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>292</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>109</userid>
+  <dir>disk0/00/00/02/92</dir>
+  <lastmod>2025-07-04 20:39:56</lastmod>
+  <status_changed>2025-07-04 19:55:19</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/292/2/bab%201.pdf|/style/images/fileicons/text.png;/id/eprint/292/3/bab%202.pdf|/style/images/fileicons/text.png;/id/eprint/292/4/bab%203.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Marhali</family>
+        <given>Marhali</given>
+      </name>
+      <id>marhalish63@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+      <id>arifdyfaz31@gamail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Vicky izza</family>
+        <given>El rahma</given>
+      </name>
+      <id>arifdyfaz31@gamail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>R. Arif</family>
+        <given>Mulyohadi</given>
+      </name>
+      <id>arifdyfaz31@gamail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>R. Arif mulyo jadi(2105096601)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS KEDUDUKAN CLOSED CIRCUIT &#13;
+TELEVISION (CCTV) SEBAGAI ALAT BUKTI TERHADAP &#13;
+PASAL 184 AYAT 1 KITAB UNDANG-UNDANG HUKUM &#13;
+ACARA PIDANA (KUHAP) DALAM PERSPEKTIF HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <abstract>Marhali. 2025. 11636210018. Analisis Yuridis Kedudukan Closed Circuit &#13;
+Television (CCTV) Sebagai Alat Bukti Terhadap Pasal 184 Ayat 1 Kitab &#13;
+Undang-Undang Hukum Acara Pidana (KUHAP) Dalam Perspektif Hukum &#13;
+Pidana Islam Program Studi Hukum Pidana Islam IAI Syaichona Mohammad &#13;
+Cholil Bangkalan Madura. Pembimbing: Dr.R.Arif muljohadi, S.H.,M.Hum. &#13;
+Penelitian ini bertujuan untuk menganalisis kedudukan hukum Closed &#13;
+Circuit Television (CCTV) sebagai alat bukti dalam sistem pidana Indonesia &#13;
+berdasarkan Pasal 184 ayat (1) KUHAP serta meninjau kesesuaiannya dalam &#13;
+perspektif hukum pidana Islam.&#13;
+Penelitian ini menggunakan metode yuridis normatif dengan pendekatan &#13;
+peraturan perundang-undangan dan pendekatan konseptual.&#13;
+Hasil penelitian menunjukkan bahwa CCTV belum termasuk secara &#13;
+eksplisit dalam kategori alat bukti yang diatur dalam Pasal 184 ayat (1) KUHAP, &#13;
+namun dalam praktik persidangan, CCTV sering digunakan sebagai alat bukti &#13;
+petunjuk atau bukti tambahan yang dapat memperkuat alat bukti utama. Dalam &#13;
+perspektif hukum pidana Islam, bukti visual seperti CCTV dapat diterima &#13;
+sepanjang memenuhi syarat keadilan, keotentikan, dan tidak bertentangan dengan &#13;
+prinsip-prinsip syariah. Kesimpulannya, CCTV memiliki potensi yang signifikan &#13;
+sebagai alat bukti dalam pembuktian perkara pidana baik menurut hukum positif &#13;
+Indonesia maupun hukum pidana Islam, meskipun perlu adanya penguatan &#13;
+regulasi agar dalam penggunaannya memiliki dasar hukum yang lebih tegas.&#13;
+Kata Kunci : CCTV, Alat Bukti, KUHAP, Hukum Pidana Islam.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <official_url>marhalish63@gmail.com</official_url>
+  <contact_email>https://repository.iaisyaichona.ac.id/</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>75</pages>
+  <institution>Insitut agama islam syaichona mohammad cholil</institution>
+  <department>S1 HUKUM PIDANA ISLAM</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

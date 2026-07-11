@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/336">
+  <eprintid>336</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8059">
+      <docid>8059</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11769">
+          <fileid>11769</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8059</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f5ff60c96842a937aa20be8d71b0fe76</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1212444</filesize>
+          <mtime>2025-07-10 13:33:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8060">
+      <docid>8060</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11771">
+          <fileid>11771</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8060</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bc93b210f83150ea1fb477bb6724499c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>380625</filesize>
+          <mtime>2025-07-10 13:33:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8061">
+      <docid>8061</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11773">
+          <fileid>11773</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8061</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a43feaa9e3fcc49ecf6d898d3bc69a0e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455293</filesize>
+          <mtime>2025-07-10 13:34:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8062">
+      <docid>8062</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11775">
+          <fileid>11775</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8062</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b921a03822fba25107aa3bb24a9c686b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>251566</filesize>
+          <mtime>2025-07-10 13:34:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8063">
+      <docid>8063</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11777">
+          <fileid>11777</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8063</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a3fc53cba0eb54f9586b6cfc18bbcaae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>310575</filesize>
+          <mtime>2025-07-10 13:34:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8064">
+      <docid>8064</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11779">
+          <fileid>11779</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8064</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2044ff13cf8ab0c1cefbb9435db8e1f8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>204978</filesize>
+          <mtime>2025-07-10 13:34:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8065">
+      <docid>8065</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11781">
+          <fileid>11781</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8065</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2a4df3081969ed142d5a90ea5aa0740f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2179562</filesize>
+          <mtime>2025-07-10 13:34:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/336/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>336</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>119</userid>
+  <dir>disk0/00/00/03/36</dir>
+  <lastmod>2025-07-10 13:45:54</lastmod>
+  <status_changed>2025-07-10 13:33:09</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/336/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/336/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/336/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/336/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/336/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/336/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/336/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>arifin</family>
+        <given>samsul</given>
+      </name>
+      <id>sa9714045@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>hanifah</family>
+        <given>hanifah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>buhari</family>
+        <given>taufiq</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>mutmainah ( 2131127802 )</item>
+  </corp_creators>
+  <title>IMPLEMENTASI PEMBIAYAAN MODAL KERJA DENGAN MENGGUNAKAN AKAD MUDHARABAH DI BANK MUAMALAT KCU SURABAYA UNDAAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>AC</item>
+  </subjects>
+  <keywords>Keywords: Working Capital Financing, Mudharabah Agreement, Bank Muamalat.</keywords>
+  <abstract>Penelitian ini membahas implementasi pembiayaan modal kerja dengan menggunakan akad Mudharabah di Bank Muamalat KCU Surabaya Undaan. Pembiayaan ini merupakan salah satu instrumen utama yang digunakan untuk mendukung perputaran usaha nasabah, baik skala kecil maupun menengah. Bank Muamalat sebagai lembaga keuangan syari’ah memiliki peran penting dalam menyalurkan pembiayaan yang sesuai dengan prinsip syari’ah melalui kerja sama antara bank sebagai pemilik dana (Shahibul Maal) dan nasabah sebagai pengelola usaha (Mudharib).&#13;
+Tujuan dari penelitian ini adalah untuk mengidentifikasi implementasi pembiayaan modal kerja dengan akad Mudharabah serta menganalisis mekanisme penyaluran, skema pembagian hasil, dan bentuk-bentuk fleksibilitas yang diterapkan oleh pihak bank. Penelitian ini menggunakan metode kualitatif dengan pendekatan fenomenologi. Subjek penelitian terdiri dari pihak manager, staf pembiayaan dan nasabah. Data dikumpulkan melalui wawancara, observasi, dan dokumentasi. Teknik analisis data meliputi reduksi data, penyajian data, dan penarikan kesimpulan, serta keabsahan data diperoleh melalui triangulasi sumber.&#13;
+Hasil penelitian menunjukkan bahwa Bank Muamalat telah mengimplementasikan akad Mudharabah secara sesuai dengan prinsip syari’ah, dengan pendekatan yang fleksibel dan selektif sesuai kebutuhan dan kesiapan usaha nasabah. Selain akad Mudharabah, bank juga menggunakan akad lain seperti Murabahah dan Ijarah sesuai kondisi usaha. Skema pembagian hasil dilakukan berdasarkan nisbah yang disepakati di awal, sedangkan kerugian ditanggung oleh bank jika tidak terjadi kelalaian dari pihak nasabah.</abstract>
+  <date>2025-07-10</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>98</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+A.Wangsawidjaja, Pembiayaan Bank Syari’ah. Jakarta: PT Gramedia Pustaka Utama, 2012.&#13;
+Ahmad Maulidizen, Aplikasi Pembiayaan Modal Kerja Murabahah Bi Al Wakalah pada Bank Muamalat Indonesia Cabang Sungkono Surabaya.&#13;
+Buku Nota Anggaran Pendapatan dan Belanja Negara (APBN) 2020.&#13;
+Departemen Agama RI, Al-qur’an dan Terjemahnya Al-Juma Natul ‘Ali. Jakarta: CV Penerbit J-Art, 2005.&#13;
+Diana Yumanita, Bank Syari’ah Gambaran Umum, Pusat Pendidikan Dan Studi Kebanksentralan (PPSK), 2005.&#13;
+Enceng Iip Syaripudin, Perbedaan Antara Sistem Keuangan Islam Dan Konvensional.  Vol. 4, No. 2, 2020.&#13;
+Ervina, Kontribusi Pemikiran Etika Bisnis al-Ghazali terhadap Industri Perbankan Syari’ah di Indonesia, 2023.&#13;
+http://www.bankmuamalat.co.id/tentang/profil-muamalat diakses pada tanggal 16 Januari 2025 pukul 22.00 WIB.&#13;
+https://eprints.uny.ac.id/ di Akses 17 Januari 2025 pukul 10.01 WIB.&#13;
+https://peraturan.bpk.go.id/ diakses pada 17 Januari 2025 pukul 09.58 WIB.&#13;
+https://surabayakab. bps.go.id/publication/. diakses 16 Januari 2025 pukul 17.00 WIB&#13;
+Ibrahim Tawile, Samsida, Yusuf. Analisis Produk Tabungan Dan Produk Pembiayaan Pada PT. Bank Muamalat Kolaka, Sulawesi Tenggara. Vol. 2. No. 42. 2019.&#13;
+Iqbal, M.A. Management of The Oil and Gas Industry in Indonesia Managerial Perspective (Study in The Indonesian Upstream Oil and Gas Industry). Dinasti Internasional Journal of Management Science (2021).&#13;
+Jaka Setia, implementasi hak syuf'ah sebidang tanah menurut Imam Syafi'i bagi masyarakat desa batokorogan Kecamatan kokop Kabupaten Bangkalan. Skripsi Bangkalan STAI Syaichona Moh. cholil, 2021.&#13;
+L. Hamid. Jejak-Jejak Ekonomi Syari’ah. Jakarta: Senayan Abadi Publishing, 2003.&#13;
+M. Prawiro, “Pengertian Regulasi Secara Umum, Tujuan, Contoh Regulasi,” Maxmanroe, 2018.&#13;
+Mabruri Andatu, Regulasi Implementasi Keuangan Berkelanjutan Bank Syari’ah Dan Bank Konvensional di Indonesia Analisa Komparasi, 2021.&#13;
+Moleong, Metode Penelitian Kualitatif. Bandung: PT Remaja Rondakarya, 2015.&#13;
+Muhammad Nizar, “Implementasi Pembiayaan Murabahah Dalam Meningkatkan Profitabilitas, An-Nisbah”, Vol.02, No. 01, 2015.&#13;
+Muhammad Syafi’i Antonio, Bank Syari’ah dari Teori ke Praktek. Jakarta: Gema Insani, 2001.&#13;
+Muhammad, Manajemen Bank Syari’ah edisi revisi. Yogyakarta: UPP AMPYKPN, 2002, 13.&#13;
+Muhammad, Manajemen Pembiayaan Bank Syari’ah. Yogyakarta: UPP-AMP YKPN, 2005.&#13;
+Nota Keuangan (NK) dan Anggaran Pendapatan dan Belanja Negara (APBN) 2020.&#13;
+Notohamidjojo, Penemuan Hukum; Sebuah Pengantar, Liberty. Yogyakarta, 2001.&#13;
+Novi Fadhila, Analisis Pembiayaan Mudharabah Dan Murabahah Terhadap Laba Bank Syari’ah Mandiri.&#13;
+Ria Juliyanti, Kebijakan Bank Muamalat Indonesia Dalam Pembiyaan Kepada UKM. Jakarta. 27 maret 2008.&#13;
+Rini Indriastuti. Penyajian Data Statistik. Yokyakarta: PT Citra Aji Parama. 2012.&#13;
+Rusby, Zulkifli Manajemen Perbankan Syari’ah. Pusat Kajian Pendidikan Islam FAI UIR, Pekanbaru, Riau. 2017.&#13;
+Samsul Anwar, Bahan Kuliah S3 Ekonomi Islam, UIN Sunan Kalijaga. Yogyakarta, 2006.&#13;
+Satino Satino, Pengaruh Regulasi Hukum Perbankan Terhadap Stabilitas Sisitem Keuangan di Indonesia. Vol. 8, No. 7 Juli 2024.&#13;
+Shabri Abd. Majid, Regulasi Perbankan Syari’ah Studi Komparatif Antara Malaysia Dan Indonesia, Ketua Program Studi Ekonomi Islam, Fakultas Ekonomi, Universitas Syiah Kuala. 2014.&#13;
+Stephanie L. Brown Providing Social Support May Be More Beneficial Than Receiving it. Vol. 5, No. 2. 2022.&#13;
+Sudarsono. Metode Penelitian. Jakarta: Rajawali Pers. 2017.&#13;
+Sugiono, Metode Penelitian Kuantitatif Kualitatif dan R&amp;D, Teknik Pengumpulan Data. Bandung: Alfabeta, 2016.&#13;
+Suharsimi Arikunto, Prosedur Penelitian Suatu Pendekatan Implementasi. Jakarta: Rineka Cipta, 2013.&#13;
+Tim penyusun pedoman penulisan karya ilmiah (P3KI) STAIS. Pedoman Penulisan Skripsi. Bangkalan: Lembaga Penelitian, Penerbitan, dan Jurnal STAIS Bangkalan. 2021.&#13;
+Tuti Anggraini, Analisis strategi pemasaran produk pembiayaan pension, pada Bank Syari’ah Indonesia KCP stabat. 2021.&#13;
+Wa Ode Lili Suryani, Pengaruh Konsumen Mengenai Bank Syari’ah pada PT. Bank Tabungan Negara Syari’ah Cabang Makassar. 2017.&#13;
+Wahidatun Nafi‟ah, “Implementasi Prinsip Kehati-hatian dalam Pemberian Pembiayaan Warung Mikro di Bank Syari’ah Mandiri Area Surabaya 2 Jemur Handayani”, 2017.</referencetext>
+</eprint>

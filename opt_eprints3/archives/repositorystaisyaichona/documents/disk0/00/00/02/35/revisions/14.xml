@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/235">
+  <eprintid>235</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5482">
+      <docid>5482</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7841">
+          <fileid>7841</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5482</objectid>
+          <filename>1.Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>99cbadf60b9307c55de1beb06fe4fec5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3518169</filesize>
+          <mtime>2025-06-28 12:23:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/1/1.Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>1.Pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5483">
+      <docid>5483</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7843">
+          <fileid>7843</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5483</objectid>
+          <filename>2.BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f85ab97753a9304541c98351c01255dc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>407624</filesize>
+          <mtime>2025-06-28 12:23:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/2/2.BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>2.BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5484">
+      <docid>5484</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7845">
+          <fileid>7845</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5484</objectid>
+          <filename>3.BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>045d6815de4d3eb8892c3d08b037d7d8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>617995</filesize>
+          <mtime>2025-06-28 12:23:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/3/3.BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>3.BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5485">
+      <docid>5485</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7847">
+          <fileid>7847</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5485</objectid>
+          <filename>4.BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>279a35f63dbfce49ae90a0f2a130c698</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>308451</filesize>
+          <mtime>2025-06-28 12:23:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/4/4.BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>4.BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5486">
+      <docid>5486</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7849">
+          <fileid>7849</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5486</objectid>
+          <filename>5.BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9b6420bd57e95b6bbd05bd302232b809</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>583065</filesize>
+          <mtime>2025-06-28 12:24:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/5/5.BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>5.BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5487">
+      <docid>5487</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7851">
+          <fileid>7851</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5487</objectid>
+          <filename>6.BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>48a8eceb738c3b8eded2061939e0c342</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>222111</filesize>
+          <mtime>2025-06-28 12:24:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/6/6.BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>6.BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5488">
+      <docid>5488</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7853">
+          <fileid>7853</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5488</objectid>
+          <filename>7.Lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>70d0d63cefa0243317f7c1d2863a5b16</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>277387</filesize>
+          <mtime>2025-06-28 12:24:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/235/7/7.Lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>235</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>7.Lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>75</userid>
+  <dir>disk0/00/00/02/35</dir>
+  <datestamp>2025-07-01 07:04:32</datestamp>
+  <lastmod>2025-07-01 07:04:32</lastmod>
+  <status_changed>2025-07-01 07:04:32</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/235/1/1.Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/235/2/2.BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/235/3/3.BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/235/4/4.BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/235/5/5.BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/235/6/6.BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/235/7/7.Lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Kamiliyah</family>
+        <given>Siti</given>
+      </name>
+      <id>Kamelialia0121@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mufti</given>
+      </name>
+      <id>Shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Ahmad. NIDN 2103058502</item>
+  </corp_creators>
+  <title>Perlindungan hukum terhadap korban main hakim sendiri dalam kasus pencurian perspektif hukum pidana islam</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+    <item>K1</item>
+  </subjects>
+  <keywords>Keywords: Legal Protection, Victims, Taking the Law into One's Own Hand, Theft, Islamic Criminal Law.</keywords>
+  <abstract>Penelitian ini mengkaji perlindungan hukum terhadap korban main hakim sendiri (eigenrichting) dalam kasus pencurian dari perspektif hukum pidana Islam. Penelitian ini bertujuan untuk menganalisis konsep perlindungan hukum, bentuk perlindungan hukum, serta implikasi dari tindakan main hakim sendiri terhadap korban.Metode penelitian yang digunakan adalah penelitian hukum normatif dengan pendekatan konseptual. Data dikumpulkan melalui studi kepustakaan yang meliputi sumber hukum primer seperti Al-Qur'an, Hadis, Ijma', dan Qiyas, serta sumber hukum sekunder berupa kitab-kitab fiqh dan karya ulama. Teknik analisis data yang digunakan adalah analisis kualitatif dengan tahapan reduksi data, penyajian data, dan penarikan kesimpulan.Hasil penelitian menunjukkan bahwa hukum pidana Islam memberikan perlindungan komprehensif terhadap korban main hakim sendiri melalui konsep qisas, diat, dan larangan vigilante. Bentuk perlindungan hukum yang dapat diberikan meliputi ganti rugi materiil dan imateriil, serta penegakan hukum yang adil terhadap pelaku main hakim sendiri. Implikasi dari tindakan main hakim sendiri terhadap korban sangat merugikan, baik secara fisik, psikologis, maupun sosial.&#13;
+Kata kunci: Perlindungan Hukum, Korban, Main Hakim Sendiri, Pencurian, Hukum Pidana Islam.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>78</pages>
+  <institution>Institut Agama Islam syaichona mohammad cholil</institution>
+  <department>S-1 Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Buku :&#13;
+&#13;
+Abdussamad,Zuchri, Metode Penelitian Kualitatif,Makasar,Syakir Media Press,2021.&#13;
+&#13;
+Abu Zahrah, Muḥammad.Uqubat fi al-Fiqh al-Islami,Kairo: Dar al-Fikr al-‘Arabi, t.t.&#13;
+&#13;
+Agustianti,Rifka, Metode Penelitian Kuantitatif Dan Kualitatif, Gowa,Tohar Media,2022.&#13;
+&#13;
+Al-Bassam, Abdullah Abdurrahman. Syarah Bulughul Maram.Jilid.6 ( terj. Abu Nafi’). Jakarta: Pustaka Azzam, 2015.&#13;
+&#13;
+Al-Bukhari, Muhammad bin Ismail. Shahih al-Bukhari. Beirut,Dar Ibn Katsir, 2002.&#13;
+&#13;
+Al-Ghazali, Iḥyā’ ‘Ulūm ad-Dīn, Juz 3,Beirut: Dār al-Ma‘rifah, t.t.&#13;
+&#13;
+Al-Mawardi, Imam.Al-Aḥkam al-Sulṭaniyyah, Beirut: Dar al-Kutub al-‘Ilmiyyah,t.t.&#13;
+&#13;
+Al-Qurṭubī, Al-Jāmi‘ li Aḥkām al-Qur’ān, Juz 2, Beirut: Dār al-Kutub al-‘Ilmiyyah, 1993.&#13;
+&#13;
+Amir Hamzah, Metode Penelitian Kepustakaan,Malang, Literasi Nusantara, 2020.&#13;
+&#13;
+Asshiddiqie, Jimly. Kitab Advokat Indonesia, Bandung: PT. Alumni, 2007.&#13;
+&#13;
+Az-Zuhaili, Wahbah. Fiqih Islam wa Adillatuhu.Jilid 7 (terj. Tim Penerjemah Gema Insani). Jakarta: Gema Insani,2007.&#13;
+&#13;
+                               . Tafsir Al-Munir.Jilid 1 (terj. Abdul Hayyie al Kattani).Jakarta, Gema Insani,2013.&#13;
+&#13;
+                               . Fiqih Islam wa Adillatuhu.Jus 6 , Damaskus: Dar al-Fikr,1985.&#13;
+&#13;
+Fuady Munir.  Hak Asasi Tersangka Pidana, Jakarta,Kencana, 2015.&#13;
+&#13;
+Gunawan, Imam. Metode Penelitian Kualitatif Teori dan Praktik, Jakarta,Bumi  Aksara,2013.&#13;
+&#13;
+Hasan, Mustofa. Hukum Pidana Islam (fiqh Jinayah), Bandung,CV Pustaka Setia, 2013.&#13;
+&#13;
+Ibn Taymiyyah, Majmu‘ al-Fatawa, Juz 28,Riyadh,King Fahd Complex, 2004&#13;
+&#13;
+Ibnu Qudamah.Al-Mughni,Jus 10, Beirut: Dar al-Fikr,1998.&#13;
+&#13;
+Kementerian Agama Republik Indonesia,Al-Qur’an dan Terjemahannya,(Terj. Lajnah Pentashihan Mushaf Al-Qur’an).Jakarta,Badan Litbang dan Diklat,2019.&#13;
+&#13;
+Lubis, Zulkarnain. Dasar-Dasar Hukum Acara Jinayah. Jakarta: Kencana, 2016.&#13;
+&#13;
+Mardani. Hukum Pidana Islam, Jakarta,Kencana,2022.&#13;
+&#13;
+Masrukhin, Metodologi Penelitian Kualitatif, Media Ilmu Press,Kudus,2014.&#13;
+&#13;
+Rofiah, Nur. Kajian Tentang Hukum Dan Penghukuman Dalam Islam: Konsep Ideal Hudud Dan Praktiknya. Komnas Perempuan, 2016.&#13;
+&#13;
+Rokhmadi. Hukum Pidana Islam, Semarang,Karya Abadi Jaya,2015.&#13;
+&#13;
+Ronny ,Hanitidjo ,Soemitro, Metodologi Penelitian Hukum dan Jurimetri, Jakarta, Ghalia Indonesia,1990.&#13;
+&#13;
+Rukhmana,Trisna,Metode Penelitian Kualitatif,Rey Media Grafika,Batam,2022.&#13;
+&#13;
+Santoso, Topo. Membumikan Hukum Pidana Islam,Penegakan Syariat Dalam Wacana Dan Agenda. Jakarta, Gema Insani Press, 2003.&#13;
+&#13;
+Soerjono Soekanto,Pengantar Penelitian Hukum, UI Press, Jakarta,1984.&#13;
+&#13;
+Tabrani,Dasar-Dasar Metodologi Penelitian Kualitatif, Darussalam Publishing, Yogyakarta,2014.&#13;
+&#13;
+Thohari,Fuad.Hadis Ahkam Kajian Hadis-hadis Hukum Pidana Islam(Hudud, Qishash, dan Ta’zir) Yogyakarta: Deepublish,2016.&#13;
+&#13;
+Wahyuni,Fitri.Hukum Pidana Islam Aktualisasi Nilai-Nilai Hukum Pidana Islam Dalam Pembaharuan Hukum Pidana Indonesia. Tangerang: PT Nusantara Persada Utama,2018.&#13;
+&#13;
+Jurnal:&#13;
+&#13;
+Kaawoan, K.Gabriela. Perlindungan Hukum Terhadap Terdakwa Dan Terpidana Sebagai Pelaku Tindak Pidana Pembunuhan, Lex Administratum,Vol.V No. 1 Januari-Februari 2017,hal 125-131.&#13;
+&#13;
+Lysa Angrayni,Hukum Pidana Dalam Perspektif Islam Dan Perbandingannya Dengan Hukum Pidana Di Indonesia ,Vol. XV  No. 1 Juni 2015,hal. 46-60&#13;
+&#13;
+Sumardi,Dedy.Hudûd Dan Ham: Artikulasi Penggolongan Hudûd Abdullahi Ahmed An-Na’im, Miqot Vol. XXXV No. 2 Juli-Desember 2011,hal 372-390.&#13;
+&#13;
+Zulkarnain, I. G. A. K. K., and I. B. S. D. Jaya.Kriminalisasi perbuatan main hakim sendiri (eigenrichting) dalam hukum pidana di Indonesia.Kertha Wicara: Journal Ilmu Hukum 8.6 (2019): 1-17.&#13;
+&#13;
+Skripsi : &#13;
+&#13;
+Sholikhah Siti Dewi, Perlindungan Hukum Bagi Pelaku Pencurian Terhadap Tindakan Main Hakim Sendiri (Studi Kasus Di Polsek Kecamatan Ngaliyan),Program Ilmu Hukum Fakultas Syariah dan Hukum UIN Walisongo ,Semarang,2019.&#13;
+&#13;
+Yusuf M. Abu, Tindak Pidana Main Hakim Sendiri terhadap Perilaku Asusila dalam Perspektif Hukum Pidana Indonesia dan Hukum Pidana Islam, Program Studi Hukum Pidana Islam UIN Sulthan Thaha Saifuddin, Jambi,2019.</referencetext>
+</eprint>

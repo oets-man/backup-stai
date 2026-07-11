@@ -1,0 +1,407 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/68">
+  <eprintid>68</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/961">
+      <docid>961</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1439">
+          <fileid>1439</fileid>
+          <datasetid>document</datasetid>
+          <objectid>961</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>52b435c3c4ce9622b15c7c47c37e5acd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>933773</filesize>
+          <mtime>2025-06-04 03:00:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/962">
+      <docid>962</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1441">
+          <fileid>1441</fileid>
+          <datasetid>document</datasetid>
+          <objectid>962</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4924ebb7ee10c817a84cc7031dd03076</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>272683</filesize>
+          <mtime>2025-06-04 03:01:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/963">
+      <docid>963</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1443">
+          <fileid>1443</fileid>
+          <datasetid>document</datasetid>
+          <objectid>963</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6425903c758a7188603e18e7c4e57c9a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>371642</filesize>
+          <mtime>2025-06-04 03:01:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/964">
+      <docid>964</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1445">
+          <fileid>1445</fileid>
+          <datasetid>document</datasetid>
+          <objectid>964</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6f04d10203488a60bf105f344f2ac8bd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>128195</filesize>
+          <mtime>2025-06-04 03:01:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/965">
+      <docid>965</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1447">
+          <fileid>1447</fileid>
+          <datasetid>document</datasetid>
+          <objectid>965</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>12b95f44bc5fc7499a59e0e3f9ef1f77</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>472924</filesize>
+          <mtime>2025-06-04 03:01:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/966">
+      <docid>966</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1449">
+          <fileid>1449</fileid>
+          <datasetid>document</datasetid>
+          <objectid>966</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9af077ee9c88fbf6fedfc8a956904df2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>95159</filesize>
+          <mtime>2025-06-04 03:01:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/967">
+      <docid>967</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1451">
+          <fileid>1451</fileid>
+          <datasetid>document</datasetid>
+          <objectid>967</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>39409e3b352fcd6919ddeff1f1ea0552</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>62614</filesize>
+          <mtime>2025-06-04 03:02:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/68/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>68</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>21</userid>
+  <dir>disk0/00/00/00/68</dir>
+  <datestamp>2025-06-04 06:46:59</datestamp>
+  <lastmod>2025-06-04 06:46:59</lastmod>
+  <status_changed>2025-06-04 06:46:59</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/68/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/68/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/68/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/68/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/68/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/68/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/68/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ulfa</family>
+        <given>Maria</given>
+      </name>
+      <id>maariiaaulfa@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mubti</given>
+      </name>
+      <id>Shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Elrahma</family>
+        <given>Vicky</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Arif Mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>ANALISI YURIDIS SANKSI TINDAK PIDANA MAIN HAKIM SENDIRI (EIGENRICHTING) PERSPEKTIF PASAL 170 DAN 351 KITAB UNDANG -UNDANG HUKUM PIDANA DAN PERSPEKTIF HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>main hakim sendiri, massa, sanksi.</keywords>
+  <abstract>ABSTRAK&#13;
+Maria ulfa. 2025. 11636210038. Analisis sanksi tindak pidana main hakim sendiri (eigenrichting)  oleh massa dalam perspektif pasal 170 dan 351 Kitab Undang-Undang Hukum Pidana dan Hukum pidana islam. Program studi Hukum pidana Islam Institut Agama Islam Syaichona Mohammad Cholil Bangkalan Madura. Pembimbing Dr. R. Arif Muljohadi, S.H.,M.Hum.&#13;
+	Tindakam main hakim sendiri merupakan suatu perbuatan untuk menghukum suatu pihak tanpa melalui proses hukum yang berwenang dimana korban merupakan  pelaku kejahatan sebelumnya, hal ini terjadi karena massa merasa hukum di Negara Indonesia lemah dan ketidakpercayaannya  terhadap apparat penegak hukum. Sehingga dari emosi yang tidak terkontrol mengakibatkan korban kehilangan anggota tubuh atau bahkan berujung pada kematian. Tindakan ini jelas merupakan perbuatan yang dilarang baik oleh bangsa maupun agama islam maka dari itu penulis melakukan penelitian terkait sanksi terhadap pelaku tindak pidana main hakim sendiri yang dilakukan oleh massa menurut perspektif pasal 170 dan 351 Kitab Undang-undang Hukum Pidana dan perspektif Hukum pidana islam.&#13;
+	Jenis penelitian ini menggunakan metode literatur yang didapatkan dari teori-teori, konsep dan penelitian sebelumnya yang relevan dengan topik guna membangun landasan teori yang kuat. Serta menggunakan metode kepustakaan (Library Reseach) yaitu Teknik dengan cara menggali data dari dokumen-dokumen tertulis seperti buku, jurnal, karya ilmiah dan peraturan perundang-undangan.&#13;
+	Berdasarkan penelitian ini penulis menyimpulkan tindak pidana main hakim sendiri (eigenrichting) yang dilakukan oleh massa sebagai suatu bentuk kejahatan terhadap nyawa seseorang. Menurut Kitab Undang-Undang Hukum Pidana tindakan main hakim sendiri termasuk dalam kategori kekerasan yang terdapat dalam pasal 170 KUHP) diancam dengan pidana penjara paling lama lima tahun enam bulan dan pasal 351 KUHP tentang penganiayaan Penganiayaan yang menyebabkan luka-luka  berat dikenakan sanksi penjara 5 tahun, Jika mengakibatkan mati dipenjara paling lama tujuh tahun. Sedangkan menurut Hukum Pidana Islam adalah hukuman qishash sebagaimana yang telah dijelaskan dalam Al- Qur’an dan hukum penggantinya adalah diyat atau ta’dzir.&#13;
+Kata kunci: tindak pidana main hakim sendiri, massa, sanksi</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 HUKUM PIDANA ISLAM</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>BUKU:&#13;
+Ahmed,  Ishaq. 1996. Konstituisionalismei, HAM dan Reformasi islam dalam&#13;
+Reikonstruiksi Shari’ah II, Kritik, Konsep, penjelajahan lain, LKIS. Yogyakarta. &#13;
+Adji, Seno Indriyanto. 2002. korupsi dan hukum pidana, Jakarta Diadit Media&#13;
+&#13;
+Adami, Chazawi. 2002. Pelajaran Hukum Pidana, Teori-teori Pemidanaan dan &#13;
+Batas beirlakunya Hukum Pidana, Jakarta: PT Raja Grafindo. &#13;
+&#13;
+Adami,  Chazawi, 2002.  percobaan dan penyertaan, Jakarta, PT.Raja Grafindo &#13;
+	Perkasa.&#13;
+&#13;
+Andi,  Hamzah. 1996. kamus Hukum. Jakarta:Gala Indonesia. &#13;
+&#13;
+Andi, Hamzah. 2009. Delik-delik tertentu (speisiale delicten) di dalam KUiHP.&#13;
+jakarta: sinar Grafika &#13;
+Ali, Zainuiddin. 2007. Hukum pidana islam, jakarta: sinar grafika. &#13;
+&#13;
+Ali,  Moh Dauid. 1996. Hukum islam. Jakarta: Rajawali press. &#13;
+Ali, 1999. al-ta’rifat  jakarta dar alhikmah. &#13;
+&#13;
+Al-qurr’an dan terrjemahan. 1989 Surabaya: CV Jaya Sakti Departemen Agama RI. &#13;
+Airman, fahmi Raghib. Hukum pidana . 2015. malang: setara press.&#13;
+&#13;
+Alfaruq, Assadulloh. 2009. Hukum pidana dalam system huukum islam  jakrta &#13;
+	Ghalia Indonesia.&#13;
+&#13;
+Amin, Muhammad. 2001.  pidana islam di Indonesia, peluiang, prospek dan &#13;
+	tantangan dalam menepis citra neigativei huikuim pidana islam (Jakarta &#13;
+	Pustaka Firdaus.&#13;
+&#13;
+Bassar. 1986. Tindak-tindak pidana tertentu, Ghalia, Bandung. &#13;
+Chandra, Tofik yanuar. 2002 Hukum pidana.  Sangir multi usaha. &#13;
+&#13;
+Djasuli. 2002. Fiqih jinayah penanggulangan kejahatan dalam islam. Jakarta:  &#13;
+Grafindo persada&#13;
+&#13;
+Djamal, Abdoel. 2010. peingantar hukum di Indonesia. Jakarta: Raja Grafindo &#13;
+	persada&#13;
+&#13;
+Eiffendi, Erdianto. 2011.  Hukum pidana Indonesia, Bandung:Refika Aditama. &#13;
+&#13;
+Eiddy,  Herarji, prinsip-prinsip hukum pidana. 2016. Yogyakarta: atma jaya. &#13;
+&#13;
+&#13;
+Hakim, Lukman. 2019. Asas – asas hukum pidana buku ajar bagi mahasiswa. CV&#13;
+	Budiutama&#13;
+&#13;
+Hakim, Rahmat. 2000 . Hukum Pidana islam (fiqh jinayah). Bandung: Pustaka &#13;
+	Setia&#13;
+&#13;
+Hanafi, Ahmad. 1993. asas-asas hukum pidana islam. Jakarta PT. Bulan Bintang.&#13;
+&#13;
+Hutewitz, Stephan. 1986. [disadur oleh Ny. L. Moeiljatno]. Kriminologi. Jakarta:&#13;
+	Bina aksara&#13;
+&#13;
+Kartanegara, Satahocid. 2001. Hukum Pidana Kumpulan Kuliah Bagian Satu, &#13;
+	Jakarta: Balai Leiktuir Mahasiswa.&#13;
+&#13;
+Marpaung, Ledeng.  2012.  Asas-Teori-Praktik Hukum Pidana, Jakarta: Sinar &#13;
+	Grafika.&#13;
+&#13;
+Mardani, 2019. huikuim pidana islam. Jakarta. Keincana. &#13;
+Mawardi, Ahmad mawardi. 2006. peingantar dan asas huikuim pidana  islam  &#13;
+	Jakarta: sinar Grafika&#13;
+&#13;
+Meirtokuisuimo. Suidikno. 1996. Hukum Acara perdata Indonesia. &#13;
+&#13;
+Nasution. Bahder john. 2008. Metode peneilitian ilmu huikum. Mandar Maju. &#13;
+&#13;
+Nurul Irfan. 2013. Fiqh Jinayah. Jakarta: AMZAH. &#13;
+Nurul Irfan, Masyrofah. 2015.  Fiqih jinayah  Jakarta: Amzah. &#13;
+&#13;
+Reksodiputro Mardjono. 1994. Kriminologi dan system peradilan pidana, pusat  &#13;
+ 	pelayanan hukum uiniversitas, Jakarta. &#13;
+&#13;
+Sabiq, Sayyid.2015.   Fikih Sunnah, Jilid 10. Bandung: Alma’arif. &#13;
+&#13;
+Syahni, Abdul. 1987. sosiologi, kriminalitas. Bandung: remaja karya.&#13;
+&#13;
+Sudarsono. 2011. Pokok-Pokok Huikuim Islam. Jakarta: Sinar Grafika. &#13;
+Soekan, Soerjono. 1990.  Sosiologi suatu pengantar. Jakarta PT Raja Grapindi  &#13;
+persad,  &#13;
+&#13;
+Santuri, 1998. Asas-asas Hukum Pidana dan penerapannya di Indonesia. Alumni&#13;
+AHAEM  PTHAEM Jakarta. &#13;
+Santoso, Topo. 2003. membumikan hukum pidana islam Jakarta: gema insani. &#13;
+Tongat. 2003. Hukum pidana materil: tujuan atas tindak pidana teirhadap suibjeik &#13;
+	huikuim dalam kitab undang-undag hukuum pidana. Jakarta: penerbit &#13;
+	Djambtana.  &#13;
+&#13;
+JURNAL:&#13;
+Ahmadi, Zulfan. 2023. Pertanggungjawaban pidana bagi perilaku eigeinrichting &#13;
+(main hakim seindiri) yang meingakibatkan korban mengalami luka.  jurnal meita hukum vol 2.&#13;
+	&#13;
+Ananda, Rizka. 2024. Analisis komparatif pertanggungjawaban pidanaTindakan &#13;
+main Hakim seindiri dalam perspeiktif hukum pidana islam dan hukum nasional.  jurnal ilmiah mahasiswa hukum vol 4.&#13;
+&#13;
+Atika, putri  2024 Analisis Yuiridis Perlindungan Hukum teirhadap Perilaku Tindak &#13;
+	pidana Pencurian dalam Kasus Main Hakim Sendiri oleh Masyarakat di &#13;
+	Indonesia dintinjau dari perspeiktif Hak Asasi Manusia, Jurnal Kajian &#13;
+	Hukum Dan Keibijakan Publik Vol. 2&#13;
+https://jurnal.kopusindo.com/indeix.php/jkhkp/articlei/vieiw/433/446&#13;
+&#13;
+Didik purwad eit al, 2022, konsep tindakan main hakim seindiri dalam hukum&#13;
+	Pidana, Jurnal Kertha Semaya, Vol.10 &#13;
+	https://do.org/10.24843/KS.2022.v10.i03.p20&#13;
+&#13;
+ Joshua eit al, penegakan hukum main hakim sendiri (eiigeinrichting) studi kasus &#13;
+	tindak pidana peinganiayaan dan pembakaran terhadap seorang wanita di &#13;
+	kota sorong,  Leix Privatum .3 Mar 2024 dalam &#13;
+https://eijouirnal.unsrat.ac.id/v3/index.php/leixprivatuim/articlei/vieiw/54778/45948&#13;
+&#13;
+Lukman hakim, 2016, buidaya main hakim seindiri (eiigeinreichting ) teirhadap &#13;
+	Perilaku keijahatan yang tertangkap, Arrisalah, vol 17, No 2.&#13;
+	&#13;
+Ramadhani, yauma. 2023. Tindakan main hakim sendiri (Eiigeinrichting) dalam &#13;
+	Hukum positif, Vol 4.&#13;
+&#13;
+Ridwan. 2012. membangun inteigritas penegak hukum bagi terciptanya &#13;
+&#13;
+Penegakan hukum pidana yang berwibawa. jurnal meidia huikuim. Vol 19.&#13;
+&#13;
+Soteirio, Ei.M.Mauidoma, 2015. penggunaan kekerasan secara Bersama dalam &#13;
+	pasal  170 dan pasal 358 KUHP. Lex crmen.  Vol  4 .&#13;
+&#13;
+Pratiwi, Siswantari. 2022. Delik penyertaan dalam Kitab Undang-Undang Hukum &#13;
+	Pidana, Binamulia hukum, Vol. 11.&#13;
+https://ejournal.hukumuinkris.id/index.php/binamulia/article/download/307/62&#13;
+ &#13;
+UNDANG-UNDANG&#13;
+Pasal (1) ayat 3 Undang-Undang 1945 tentang negara hukum.&#13;
+Pasal 4 Undang – Undang Nomor 39 tentang Hak Asasi Manusia.&#13;
+pasal 1 Undang-undang Nomor 39 tahun 1999 tentang Hak Asasi Manusia&#13;
+Pasal 55 dan 56 KUHP tentang penyertaan dalam melakukan peirbuiatan pidana&#13;
+Pasal 170 KUHP tentang kekerasan&#13;
+Pasal  338 KUHP tentang kejahatan terhadap nyawa&#13;
+Pasal 351 KUHP tentang Penganiayaan&#13;
+&#13;
+MEDIA ONLINE&#13;
+Farik Dimas “kasus main hakim sendiri Bangkalan di bakar hidup-hidup”, kabar  &#13;
+peitang.com (online), 6 oktober 2021, dalam https://www.youtube.com/watch/v=OUQc_IAU5qc &#13;
+&#13;
+Perilaku kolektif dan Gerakan sosial&#13;
+	., https://saylordotorg-github-o.translate.goog/text_sociology-uinderstandng-and-changing-thei-social-world-comprehensive-eidition/s24-02-explaining-collectve-behavor.html?_x_tr_sl=auito&amp;_x_tr_tl=id&amp;_x_tr_hl=id&amp;_x_tr_pto=tc &#13;
+Muilky, tindak pidana penganiayaan, http://reipositery.uinpas.ac.id diakses pada &#13;
+	tanggal 10 juli 2020&#13;
+&#13;
+&#13;
+ENSIKLOPEDIA&#13;
+Syeikh Muhammad bin ibrahim bin Abdullah At-tuwajiru, Einsiklopeidia Islam Al-&#13;
+	kamil, (Jakarta: Darus sunnah 1427) h. 1095</referencetext>
+</eprint>

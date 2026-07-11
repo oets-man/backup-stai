@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/186">
+  <eprintid>186</eprintid>
+  <rev_number>19</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4527">
+      <docid>4527</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6466">
+          <fileid>6466</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4527</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>592de3c9e3a311a09a2e605f3698790a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>315934</filesize>
+          <mtime>2025-06-12 18:06:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4528">
+      <docid>4528</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6468">
+          <fileid>6468</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4528</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ffe65877312fc00257bfff13c4594f3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>409467</filesize>
+          <mtime>2025-06-12 18:06:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4529">
+      <docid>4529</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6470">
+          <fileid>6470</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4529</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0342c6dd229eb957d2d8e54a745ce399</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>251861</filesize>
+          <mtime>2025-06-12 18:06:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4530">
+      <docid>4530</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6472">
+          <fileid>6472</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4530</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4753f903ea6de00c9e7fadc53e2d5fe7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>642748</filesize>
+          <mtime>2025-06-12 18:07:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4531">
+      <docid>4531</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6474">
+          <fileid>6474</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4531</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>aeb3fd657f1755aec1eaa52dccae4288</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>191460</filesize>
+          <mtime>2025-06-12 18:07:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4532">
+      <docid>4532</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6476">
+          <fileid>6476</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4532</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>82d6b9663ffab43056ec2f09fea98486</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>114031</filesize>
+          <mtime>2025-06-12 18:07:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4533">
+      <docid>4533</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6480">
+          <fileid>6480</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4533</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>74142383dc7367f6d43f5c4d1926fd23</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1353200</filesize>
+          <mtime>2025-06-12 18:45:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/8/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>8</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>60</userid>
+  <dir>disk0/00/00/01/86</dir>
+  <lastmod>2025-06-12 18:56:20</lastmod>
+  <status_changed>2025-06-12 18:05:45</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/186/8/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/186/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/186/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/186/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/186/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/186/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/186/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Alfian</family>
+        <given>Annas</given>
+      </name>
+      <id>annasukhsafi6@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali </family>
+        <given>Munali </given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif </given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Yakup</family>
+        <given>Muhammad </given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Munali (1938771672130412)</item>
+  </corp_creators>
+  <title>TINJAUAN HUKUM PIDANA ISLAM DAN HUKUM POSITIF TERHADAP PENGANIAYAAN HEWAN DALAM TRADISI KARAPAN SAPI DI MADURA</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Tindak Pidana, Penganiayaan Hewan, Hukum Islam</keywords>
+  <abstract>ABSTRAK&#13;
+&#13;
+Annas Alfian  11636210008,  Tinjauan Hukum Positif Dan Hukum Pidana Islam Terhadap Penganiayaan Hewan Dalam Tradisi Karapan Sapi Dimadura, Program Studi Hukum Pidana Islam, Institut Agama Islam Syaichona Moh. Cholil Bangkalan.&#13;
+Pembimbing : Munali S.H, M.H&#13;
+Kata kunci : Tindak Pidana, Penganiayaan Hewan, Hukum Islam&#13;
+	Indonesia sebagai negara hukum memiliki peran penting dalam menjaga masyarakat. Tujuannya supaya menegakkan stabilitas dan hormoni dalam hidup bermasyarakat. menegakkan hubungan antar manusia, negara berupaya melindungi kehidupan alam dan makhluk hidup lainnya, termasuk hewan. Hal ini tercermin dalam beberapa pasal di (KUHP) Pasal 302 dan Undang-Undang Nomor 41 Tahun 2014 yang  tentang Peternakan dan Kesehatan Hewan,dan Instruksi gubernur jawa timur No. 1/INST/2012 Tentang karapan sapi tanpa kekerasan, penelitian ini bertujuan untuk melakukan kajian dan analisis mengenai tindak penganiayaan pada hewan dari dua perspektif hukum tersebut, serta untuk mengeksplorasi sanksi yang dikenakan terhadap pelanggaran ini dalam masing-masing sistem hukum. &#13;
+	Metode yang digunakan dalam penelitian ini adalah metode penelitian hukum normatif, yang berfokus pada analisis norma-norma hukum yang terdapat dalam peraturan perundang-undangan, konseptual, komparatif. Penelitian ini mengambil sumber dari bahan hukum primer dan sekunder, seperti KUHP, Undang-Undang Nomor 18 Tahun 2009 yang telah diubah dengan Undang-Undang Nomor 41 Tahun 2014 tentang Peternakan dan Kesehatan Hewan, serta sumber-sumber dari Al-Qur’an dan Hadist, data yang dikumpulkan dari berbagai sumber tersebut kemudian menganalisis secara deskrptif untuk menghasilkan pemahan yang lebih detail dan mendalam. Kesimpulan dari penelitian ini menunjukkan bahwa penyiksaan hewan termasuk kategori pelanggaran terhadap norma kesusilaan, sebagai pertanggungjawaban pelaku atas perbuatan yang dilakukan. Kedua, dalam hukum pidana Islam tindak pidana penganiayaan hewan termasuk dalam jarimah ta’zīr  yang mana  diserahkan pada ulil amri.</abstract>
+  <date_type>completed</date_type>
+  <contact_email>repository.aiasyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>62</pages>
+  <institution>INSTITUT AGAMA ISLAM  SYAICHONA MOHAMMAD CHOLIL BANGKALAN</institution>
+  <department>S1-HUKUM PIDANA ISLAM</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+&#13;
+BUKU&#13;
+Abd. Shomad. (2012). Hukum Islam (Penormaan Prinsip Syariah dalam Hukum 	Indonesia). Jakarta: Kencana Prenada Media Group.&#13;
+A. Djazuli. (2000). Fiqh Jinayah, Upaya Menanggulangi Kejahatan Dalam Islam. 	Jakarta: PT. Raja Grafindo Persada.&#13;
+Abul Fadl Mohsin Ebrahim. (2007). Fikih Kesehatan (Terj. Mujiburohman). 	Jakarta: PT. Serambi Ilmu Semesta.&#13;
+Andi Hamzah. (2014). KUHP &amp; KUHAP. Jakarta: Rineka Cipta.&#13;
+Fachruddin M. Mangunjaya, dkk. (2017). Pelestarian Satwa Langka untuk 	Keseimbangan Ekosistem: Penuntun Sosialisasi Fatwa MUI No. 4 Tahun 	2014. Jakarta: Majelis Ulama Indonesia (MUI) Pusat.&#13;
+Herry Lisbijanto. (2013). Kerapan Sapi. Yogyakarta: Graha Ilmu.&#13;
+Hassan Hanafi. (2015). Studi Filosofi: Pembacaan Atas Tradisi Islam 	Kontemporer. Yogyakarta: PT. LKiS Printing Cemerlang.&#13;
+Islamul Haq. (2020). Fiqh Jinayah. Parepare: IAIN Parepare Nusantara Press.&#13;
+Joko Subagyo. (2004). Metode Penelitian dalam Teori dan Tindak Pidana. Jakarta: 	PT. Rineka Cipta.&#13;
+Moh. Tidjani Djauhari. (1996). Ruh Islam dalam Budaya Bangsa. Jakarta: 	Yayasan Festival Istiqlal.&#13;
+Muhammad bin Ismail Abu Abdullah Al-Bukhariy Al-Ja’fiya. (1987). Lijami’i 	Ash-Shahih Al-Mukhtashar (Sahih al-Bukhariy). Beirut: Dar Al-Kutub Al-	Ilmiyah.&#13;
+Muslich Ahmad Wardi. (2005). Hukum Pidana Islam. Jakarta: Sinar Grafika.&#13;
+Mustofa Hasan &amp; Beni Ahmad Saebani. (2013). Hukum Pidana Islam Fiqh 	Jinayah (Dilengkapi Dengan Kajian Hukum Pidana Islam). Bandung: CV. 	Pustaka Setia.&#13;
+N. Fardhilah. (2008). Kerapan Sapi Mengenal Kesenian Nasional 2. Semarang: 	PT. Bengawan Ilmu.&#13;
+Peter Mahmud Marzuki. (2011). Penelitian Hukum (Cetakan ke-3). Jakarta: 	Kencana Prenada Media Group.&#13;
+Rokhmadi. (2015). Hukum Pidana Islam. Semarang: CV Karya Abadi Jaya.&#13;
+S. Nasution. (2003). Metode Research (Penelitian Ilmiah). Jakarta: PT. Bumi 	Aksara.&#13;
+Siswanto Sunarso. (2005). Hukum Pidana Lingkungan Hidup. Jakarta: Rineka 	Cipta.&#13;
+Sri Hajati, dkk. (2018). Buku Ajar Pengantar Hukum Indonesia. Surabaya: 	Airlangga University Press.&#13;
+Tim Penyusun Pedoman Penulis Karya Ilmiah (LP2M) STAIS. Pedoman 	Penulisan Skripsi Program Studi Hukum Pidana Islam. STAI Syaichona 	Moh. Cholil.&#13;
+ JURNAL&#13;
+Anak Agung Ngurah Bayu Kresna Wardana &amp; I Gusti Ayu Agung Ari 	Krisnawati. (2016). Penjatuhan hukuman untuk pelaku tindak pidana 	penganiayaan hewan. Kertha Wicara: Journal Ilmu Hukum, 5(6).&#13;
+Balma Ariagan. (2020). Pertanggungjawaban pidana lembaga konservasi atas 	eksploitasi satwa liar dilindungi dalam peragaan satwa. Jurist-Diction, 	3(3).&#13;
+Indah Triastuti. (2017). Kajian filsafat tentang kesejahteraan hewan dalam 	kaitannya dengan pengelolaan di lembaga konservasi. Jurnal Ilmiah 	Fakultas Hukum Universitas Ibn Khaldun Bogor, 1(1).&#13;
+Jonathan Toar Mampow. (2017). Suatu kajian atas tindak pidana kejahatan 	terhadap hewan berdasarkan peraturan perundang-undangan. Lex 	Administratum, 5(2).&#13;
+Marina E. (2021). Tindak pidana penganiayaan hewan dalam perspektif Pasal 302.&#13;
+Nur Rezawati, dkk. (2020). Pertanggungjawaban hukum dan perlindungan hukum 	terhadap penganiayaan hewan peliharaan (domestik) di Kota Balikpapan. 	Jurnal Lex Suprema, 2(1).&#13;
+Thrischa Vidia Kusuma. (2015). Penegakan hukum terhadap tindak pidana 	penganiayaan atau kekerasan hewan dalam tradisi kerapan sapi di 	Kabupaten Bangkalan Madura. Recidive, 4(1).&#13;
+ UNDANG-UNDANG &#13;
+Instruksi Gubernur Jawa Timur Nomor 1/INST/2012&#13;
+Kitab Undang-Undang Hukum Pidana (KUHP).&#13;
+Undang-Undang Republik Indonesia Nomor 18 Tahun 2009 tentang Peternakan dan Kesehatan Hewan.&#13;
+Kementerian Agama RI. (2021). Qur'an Kemenag.&#13;
+Muttafaq ‘Alaih sebagaimana termaktub dalam Al-Lu’lu wa Al-Marjan, HR. Al-	Bukhari dalam kitab Ash-Shayd wa adz-Dzaba’ih no. 5515.&#13;
+Ahmad Sayuti. Wawancara. Stadion Kerapan Sapi R.P Moh Noer, Kabupaten 	Bangkalan Madura, 6 Oktober 2019.&#13;
+Sucipto. Wawancara. Stadion Kerapan Sapi R.P Moh Noer, Kabupaten Bangkalan 	Madura, 6 Oktober 2019.&#13;
+Observasi. Stadion Kerapan Sapi R.P Moh Noer, Kabupaten Bangkalan Madura, 6 	Oktober 2019</referencetext>
+</eprint>

@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/186">
+  <eprintid>186</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4527">
+      <docid>4527</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6466">
+          <fileid>6466</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4527</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>592de3c9e3a311a09a2e605f3698790a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>315934</filesize>
+          <mtime>2025-06-12 18:06:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>2</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4528">
+      <docid>4528</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6468">
+          <fileid>6468</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4528</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ffe65877312fc00257bfff13c4594f3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>409467</filesize>
+          <mtime>2025-06-12 18:06:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4529">
+      <docid>4529</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6470">
+          <fileid>6470</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4529</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0342c6dd229eb957d2d8e54a745ce399</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>251861</filesize>
+          <mtime>2025-06-12 18:06:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4530">
+      <docid>4530</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6472">
+          <fileid>6472</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4530</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4753f903ea6de00c9e7fadc53e2d5fe7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>642748</filesize>
+          <mtime>2025-06-12 18:07:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4531">
+      <docid>4531</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6474">
+          <fileid>6474</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4531</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>aeb3fd657f1755aec1eaa52dccae4288</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>191460</filesize>
+          <mtime>2025-06-12 18:07:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4532">
+      <docid>4532</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6476">
+          <fileid>6476</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4532</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>82d6b9663ffab43056ec2f09fea98486</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>114031</filesize>
+          <mtime>2025-06-12 18:07:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4533">
+      <docid>4533</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6480">
+          <fileid>6480</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4533</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>74142383dc7367f6d43f5c4d1926fd23</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1353200</filesize>
+          <mtime>2025-06-12 18:45:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/186/8/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>186</eprintid>
+      <pos>8</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>60</userid>
+  <dir>disk0/00/00/01/86</dir>
+  <lastmod>2025-06-12 18:45:46</lastmod>
+  <status_changed>2025-06-12 18:05:45</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/186/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/186/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/186/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/186/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/186/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/186/7/LAMPIRAN.pdf|/style/images/fileicons/text.png;/id/eprint/186/8/PENDAHULUAN.pdf</fileinfo>
+  <title>TINJAUAN HUKUM PIDANA ISLAM DAN HUKUM POSITIF TERHADAP PENGANIAYAAN HEWAN DALAM TRADISI KARAPAN SAPI DI MADURA</title>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

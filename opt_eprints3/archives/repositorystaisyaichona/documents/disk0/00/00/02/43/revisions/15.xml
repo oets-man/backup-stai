@@ -1,0 +1,323 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/243">
+  <eprintid>243</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5766">
+      <docid>5766</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8228">
+          <fileid>8228</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5766</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ed6dbd8748b6520c3402459b65d69f3a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1596919</filesize>
+          <mtime>2025-07-02 01:31:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5767">
+      <docid>5767</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8230">
+          <fileid>8230</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5767</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>843b4ecc33e65fdbc837e7163633a2ee</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>330977</filesize>
+          <mtime>2025-07-02 01:31:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5768">
+      <docid>5768</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8232">
+          <fileid>8232</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5768</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>865ffd13897d13740e343b49ad2fc705</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>389087</filesize>
+          <mtime>2025-07-02 01:31:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5769">
+      <docid>5769</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8234">
+          <fileid>8234</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5769</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bef71c0e1b5c63ae1448c6fd224402f5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>342855</filesize>
+          <mtime>2025-07-02 01:32:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5770">
+      <docid>5770</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8236">
+          <fileid>8236</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5770</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>14d011ba0a38201dc1c5b53ed563f9a8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>742722</filesize>
+          <mtime>2025-07-02 01:32:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5771">
+      <docid>5771</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8238">
+          <fileid>8238</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5771</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ac60c88f705164f9f55a0f0571eebf5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>202294</filesize>
+          <mtime>2025-07-02 01:32:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5772">
+      <docid>5772</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8240">
+          <fileid>8240</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5772</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0ad5dfa7df11e6d5736205c183a34b61</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1240237</filesize>
+          <mtime>2025-07-02 01:32:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/243/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>243</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>83</userid>
+  <dir>disk0/00/00/02/43</dir>
+  <datestamp>2025-07-02 02:52:24</datestamp>
+  <lastmod>2025-07-02 03:02:33</lastmod>
+  <status_changed>2025-07-02 03:02:33</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/243/1.hassmallThumbnailVersion/PENDAHULUAN.pdf;/id/eprint/243/1/PENDAHULUAN.pdf|/243/2.hassmallThumbnailVersion/BAB%20I.pdf;/id/eprint/243/2/BAB%20I.pdf|/243/3.hassmallThumbnailVersion/BAB%20II.pdf;/id/eprint/243/3/BAB%20II.pdf|/243/4.hassmallThumbnailVersion/BAB%20III.pdf;/id/eprint/243/4/BAB%20III.pdf|/243/5.hassmallThumbnailVersion/BAB%20IV.pdf;/id/eprint/243/5/BAB%20IV.pdf|/243/6.hassmallThumbnailVersion/BAB%20V.pdf;/id/eprint/243/6/BAB%20V.pdf|/243/7.hassmallThumbnailVersion/LAMPIRAN.pdf;/id/eprint/243/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Subaidi</family>
+        <given>Mahrus</given>
+      </name>
+      <id>Mahrus@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>indriparamithasari@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Indri Paramithasari(2113058704)</item>
+  </corp_creators>
+  <title>STUDI KOMPARASI PADA PENCATATAN SISTEM PEMBAYARAN UANG KOS LAMA DAN BARU DI PONDOK PESANTREN PUTRI SYAICHONA MOH CHOLIL BANGKALAN PERSPEKTIF EKONOMI SYARIAH</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HJ</item>
+  </subjects>
+  <keywords>Sistem pencatatan, uang kos, pondok pesantren</keywords>
+  <abstract>Penelitian ini bertujuan untuk membandingkan sistem pencatatan pembayaran uang kos lama dan sistem baru yang diterapkan di Pondok Pesantren Putri Syaichona Moh. Cholil Bangkalan. Sistem pembayaran uang kos merupakan bagian penting dalam manajemen keuangan pesantren, terutama dalam menjamin kelangsungan operasional dan transparansi administrasi. Namun, perubahan sistem pencatatan dari metode lama ke metode baru menimbulkan berbagai dinamika, baik dari sisi efisiensi, akurasi, maupun penerimaan oleh para pengelola dan santri.&#13;
+Metode penelitian yang digunakan adalah pendekatan kualitatif deskriptif dengan teknik pengumpulan data melalui wawancara mendalam, observasi langsung, dan dokumentasi. Informan dalam penelitian ini meliputi pengurus bagian keuangan pondok, ustadzah yang bertugas sebagai pencatat keuangan, serta beberapa santri perwakilan dari setiap angkatan. Penelitian ini menganalisis dua sistem pencatatan: sistem lama yang bersifat manual dan kurang terdokumentasi dengan baik, serta sistem baru yang telah menggunakan pencatatan yang lebih baik dan terstruktur&#13;
+Hasil penelitian menunjukkan Sistem pencatatan lama di pondok pesantren putri Syaichona Moh. Cholil Bangkalan masih bersifat manual dan sederhana, hanya mencatat nama santri dan jumlah setoran tanpa informasi tambahan. Sistem baru telah mengalami perbaikan dengan pencatatan yang lebih lengkap dan sistematis, mencakup nama lengkap, alamat asal, asrama tempat tinggal, dan periode pembayaran. Hal ini memudahkan pelacakan, evaluasi, dan pelaporan keuangan. Pondok Pesantren Putri Syaichona Moh. Cholil Bangkalan telah beralih dari sistem pencatatan manual (buku tulis) ke sistem pencatatan baru yang lebih terstruktur. Sistem lama memiliki kelebihan dalam kesederhanaan dan kemudahan penggunaan, tetapi banyak kelemahan seperti rawan kehilangan data, sulit dilacak, dan tergantung pada media fisik. Sistem baru mencatat data secara lebih lengkap, termasuk nama lengkap santri, alamat asal, dan asrama, serta menggunakan buku khusus untuk pencatatan. Keunggulan sistem baru terletak pada transparansi, akuntabilitas, kemudahan verifikasi, dan pengarsipan yang lebih baik, sehingga mendukung manajemen keuangan yang lebih profesional dan bertanggung jawab.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>75</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Al-Qur’an Kementerian Agama RI, Al-Qur’an dan Terjemah, Jakarta :Lajnah          pentashihan Mushaf Al-Qur’an, 2015.&#13;
+&#13;
+Anggita, Destiara Putri. Memahami Pengertian dan cara Membuat Kerangka Konseptual. Dkatadata.co.id  2022.&#13;
+&#13;
+Arikunto, Suharsimi. Prosedur penelitian suatu pendekatan praktik Jakarta: Rineka Cipta, 2014.&#13;
+&#13;
+Arip, Hidayatulloh. Studi Komparasi Pentingnya Pencatatan Keuangan. kabar madura, 2021.&#13;
+&#13;
+Aisyah Santri putri pondok pesantren syaichona moh cholil, Wawancara          Langsung (21 april 2025)&#13;
+&#13;
+Bhikhusnil, Cucun Laili. Pengelolaan Rumah Makan Sederhana Oleh  Santri Pondok Pesantren Al-Washoya Desa Kertorejo Kecamatan Ngoro Kabupaten Jombang Ditinjau Dari Manajemen Syariah.  2023.&#13;
+&#13;
+Desthian, Rully pahlephi. Data primer pengertian fungsi contoh dan cara mendapatkannya. 2022.&#13;
+&#13;
+Fahmi, Mohamadi rijal. Tahapan pencatatan Transaksi keuangan. 2022.&#13;
+&#13;
+Faizin, Muhammad. Kepemimpinan TGH Mustiadi Abhar dalam mengembangakan sumber Daya manusia di Pondok Pesantren Darul Falah Mataram Tesis MPI UIN Mataram: Mataram, 2017.&#13;
+&#13;
+Fastabiqulkhoirat, Abiqs. Pembuatan Sistem Informasi Pembayaran Berbasis Web Pondok Pesantren Islam Al-mukmin (PPIM). Surakarta: Universitas Muhamadiyah, 2021.&#13;
+&#13;
+Herviani, Vina dan Angky Febriansyah. Tinjauan Atas Proses Penyusunan  Laporan Keuangan Pada Young Enterpreneur Academy Indonesia BandungJurnal  Riset Akuntansi, Vol. 8, No 2. 2016&#13;
+.&#13;
+Hery. Pengantar Akuntansi . Jakarta: PT Grasindo,2020.&#13;
+&#13;
+Hilyatin. Manajemen keuangan Pondok Pesantren, Jawa pos ,2022.&#13;
+&#13;
+Indah, Nuning Pratiwi. Penggunaan Media Video Call Dalam Teknologi Komunikasi jurnal ilmiah Dinamika Sosial.Vol.1,No.2, 2017.&#13;
+&#13;
+ &#13;
+Ishak. Menuju Era Pembayaran Tanpa Uang tunai Tren dan Tantangan Pembayaran Digital di Indonesia DTI, 2023.&#13;
+&#13;
+Istianah, Ketua Asrama Al-Azhar, Wawancara Langsung (19 april 2025)&#13;
+&#13;
+Jimat. Jurnal Ilmiah Mahasiswa Akuntansi Universitas Pendidikan Ganesha. vol . 11,No. 2. 2020.&#13;
+&#13;
+Kompas.com. kerangka konseptual pengertian tujuan dan contohnya. 2023.&#13;
+&#13;
+Moelong. Metodologi penelitian kualitatif. Bandung: PT Remaja ronsdakarya, 2021.&#13;
+&#13;
+Moleong. Metode Penelitian Kualitatif . Bandung: PT Remaja Rondakarya, 2015.&#13;
+&#13;
+Mukhlisin. Pesantren Syaichona Moh. Cholil Bangkalan laduni.ID. 2023.&#13;
+&#13;
+Mutaqin Kikin, Sulaeman dan Yadi Janwari, Dkk. Teori Pemikiran Ekonomi Mikro Islam Perspektif Abu Ubaid dan Imam Al-Syaibani Jurnal Economina. 3, No.6. 2024. Mutakinkikin@gmail.com.&#13;
+&#13;
+Matthew B. Miles dan A. Michael Huberman. Analisis data kualitatif. Jakarta: UI- press. 1992, 16&#13;
+&#13;
+Nusa Great. prinsip dasar akuntansi untuk membuat laporan yang baik. 2023.PPK&#13;
+&#13;
+ LP2M STAIS. Pedoman Penulisan Skripsi Prodi Ekonomi Syariah Stai Syaichona Moh. Cholil   Bangkalan. 2024.&#13;
+&#13;
+Pondok Pesantren putri Syaichona Moh. Cholil. Data Administrasi Pembayaran Kos,2023.&#13;
+&#13;
+Rijali Ahmad. Analisis Data Kualitatif, Jurnal Alhadharah, Vol. 17, No. 33. 2018.&#13;
+&#13;
+Ruth Haliza Wandha. Dampak Penggunaan Santri link Dalam Transaksi Santriwati di Pondok Pesantren Sunan Drajat, 2024.&#13;
+&#13;
+Rosiyah Santri putri pondok pesantren syaichona moh cholil, Wawancara Langsung (22 april 2025)&#13;
+&#13;
+salim, Syahrum. Metodelogi Penelitian Kualitatif Bandung: Ciptapustaka Media, 2012.&#13;
+&#13;
+Sidiq Umar. Metode Penelitian Kualitatif di Bidang Pendidikan. Ponorogo: CV. Nata Karya , 2019.&#13;
+&#13;
+Sugiono. Observasi  Bandung: Alfabeta,2019.&#13;
+&#13;
+Sugiyono. Memahami Penelitian Kualitatif  Bandung: Alfabeta,2014.&#13;
+&#13;
+Sugiyono. Metode penelitian kuantitaf,kualitatif dan R&amp;D  Bandung: Alfabeta,2017.&#13;
+&#13;
+Silqi Abidah, Ketua Asrama Al-Ikhlas, Wawancara Langsung ( 16 april 2025)&#13;
+&#13;
+syarifah,Ketua Asrama Al- choliliyah, Wawancara Langsung (17 april 2025)&#13;
+&#13;
+Tim Penyusun PPKI LP2M STAIS, Pedoman Penulisan Skripsi Program Studi Ekonomi Syariah STAI Syaichona Moh. Cholil Bangkalan. Bangkalan: Tim Penyusun&#13;
+&#13;
+Tim Turots Ilmie Madrasah Al-Ma’arif Syaichona Moh. Cholil, PONDHUK DEMMANGAN (Bangkalan: Tiemas,2024),203.&#13;
+&#13;
+Ustadahz Muayyanah, Bendahara umum pondok pesantrren syaichona moh cholil putri, Wawancara Langsung (21 april 2025)&#13;
+&#13;
+Ustadahz Muslimah, Ketua koperasi pondok pesantren putri syaichona moh cholil, Wawancara Langsung (21 april 2025)&#13;
+&#13;
+vidya Syifa sofwan, muhammad iqbal, dkk. penerapan metode pencatatan persediaan obat di puskesmas cipedas fakultas Ekonomi Program Studi Akuntansi Universitas Bale Bandung 10 No. 2020.&#13;
+&#13;
+Zaiful Moh, dkk. Pesantren dan Pengelolaannya Pamekasan: Duta Media Publishing, 2020.&#13;
+&#13;
+zainullo Ahmad, jeni susyanti. analisis kos makan santri dalam manajemen proses bisnis untuk mengoptimalkan produktivitas, efesiensi dalam menujang efektifitad kegiatan santri. universitas islam malang, 1 no. 4,  2024 https://doi.org/10.62017/jimea.</referencetext>
+</eprint>

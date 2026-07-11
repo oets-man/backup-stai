@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/206">
+  <eprintid>206</eprintid>
+  <rev_number>5</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4791">
+      <docid>4791</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6867">
+          <fileid>6867</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4791</objectid>
+          <filename>pendahuluan dof.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4f43cccd82968dd9c56ddd13a733379</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3156629</filesize>
+          <mtime>2025-06-17 08:49:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/206/1/pendahuluan%20dof.pdf</url>
+        </file>
+      </files>
+      <eprintid>206</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan dof.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4792">
+      <docid>4792</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6869">
+          <fileid>6869</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4792</objectid>
+          <filename>lampiran dof.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cf9580da6eb87b219d2415d6769ec8b3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>742452</filesize>
+          <mtime>2025-06-17 08:49:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/206/2/lampiran%20dof.pdf</url>
+        </file>
+      </files>
+      <eprintid>206</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran dof.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4793">
+      <docid>4793</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6871">
+          <fileid>6871</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4793</objectid>
+          <filename>BAB_I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9af094eef067e07f227b04b3ed9ae2f9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375857</filesize>
+          <mtime>2025-06-17 08:51:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/206/3/BAB_I.pdf</url>
+        </file>
+      </files>
+      <eprintid>206</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB_I.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>64</userid>
+  <dir>disk0/00/00/02/06</dir>
+  <lastmod>2025-06-17 08:51:30</lastmod>
+  <status_changed>2025-06-17 08:49:08</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/206/1/pendahuluan%20dof.pdf|/style/images/fileicons/text.png;/id/eprint/206/2/lampiran%20dof.pdf|/style/images/fileicons/text.png;/id/eprint/206/3/BAB_I.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/79">
+  <eprintid>79</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1195">
+      <docid>1195</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1799">
+          <fileid>1799</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1195</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>da46fbadf2d4dfd188980978642c6b62</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2685295</filesize>
+          <mtime>2025-06-04 07:57:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1196">
+      <docid>1196</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1801">
+          <fileid>1801</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1196</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>15b60a2bfd3935d3cbcb7ad11dbc513e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>350729</filesize>
+          <mtime>2025-06-04 07:57:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1197">
+      <docid>1197</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1803">
+          <fileid>1803</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1197</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>87a24c8cad095b26ad948b1760a9c9f3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>414305</filesize>
+          <mtime>2025-06-04 07:57:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1198">
+      <docid>1198</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1805">
+          <fileid>1805</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1198</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>06279ded7a1159996bc5faa7cdcb577e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>268703</filesize>
+          <mtime>2025-06-04 07:57:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1199">
+      <docid>1199</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1807">
+          <fileid>1807</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1199</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ca9de4f085724fc3fd0540623f995bf6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>627817</filesize>
+          <mtime>2025-06-04 07:57:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1200">
+      <docid>1200</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1809">
+          <fileid>1809</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1200</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9971fe4715f3d8952ae0e0f143611e84</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>233623</filesize>
+          <mtime>2025-06-04 07:57:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1201">
+      <docid>1201</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/1811">
+          <fileid>1811</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1201</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>101428c9d1b17f8493eb943d0a4ade5f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>166910</filesize>
+          <mtime>2025-06-04 07:57:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/79/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>79</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>34</userid>
+  <dir>disk0/00/00/00/79</dir>
+  <lastmod>2025-06-04 07:59:49</lastmod>
+  <status_changed>2025-06-04 07:59:49</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/79/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/79/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/79/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/79/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/79/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/79/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/79/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>LIWAK</family>
+        <given>MOCHAMMAD SYOHIBUL</given>
+      </name>
+      <id>ahibliwak2442@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Achmad</family>
+        <given>Achamd</given>
+      </name>
+      <id>achamd@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+      <id>nurhidayah@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Yakup</family>
+        <given>Mohammad</given>
+      </name>
+      <id>mohammadyakup@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Achamd (2126108302)</item>
+  </corp_creators>
+  <title>STUDI KOMPARATIF PANDANGAN EMPAT MADZHAB TERHADAP PENERAPAN SANKSI TA’ZIR PADA PELAKU TINDAK PIDANA PUNGLI OLEH JURU PARKIR LIAR</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>Komparatif, Empat Madzhab, Ta’zir, Pungli. Juru Parkir Liar</keywords>
+  <abstract>Mochammad Syohibul Liwak. 2025. 11636210020. Studi Komparatif Pandangan Empat Madzhab Terhadap Penerapan Sanksi Ta’zir Pada Pelaku Tindak Pidana Pungli Oleh Juru Parkir Liar. Program Studi Hukum Pidana Islam Fakultas Hukum Syari’ah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan Madura.&#13;
+Pembimbing: Achmad, S.Pd.i., M.H.&#13;
+&#13;
+Praktik pungutan liar (pungli) merupakan tindakan yang merugikan masyarakat dan bertentangan dengan prinsip keadilan dalam hukum Islam. Permasalahan yang diangkat dalam penelitian ini adalah bagaimana bentuk dan penjelasan hukum terkait pungli dalam perspektif Islam, serta bagaimana pandangan empat mazhab fiqih—Hanafi, Maliki, Syafi’i, dan Hanbali—terhadap praktik pungli. Para imam mazhab berbeda pendapat mengenai klasifikasi dan sanksi atas perbuatan pungli, namun secara umum sepakat bahwa pungli termasuk dalam perbuatan yang dilarang dan dapat dikenakan sanksi ta’zir oleh penguasa sebagai bentuk pencegahan dan penegakan keadilan.&#13;
+Penelitian ini menggunakan pendekatan kualitatif dengan metode komparatif dan konseptual. Metode komparatif digunakan untuk menganalisis perbedaan dan persamaan pandangan antara empat mazhab dalam menyikapi praktik pungli, sedangkan pendekatan konseptual dilakukan untuk memahami kedudukan pungli dalam konteks hukum Islam secara teoritis. Data diperoleh melalui studi literatur terhadap kitab-kitab fiqih klasik dan kontemporer yang membahas ta’zir serta kejahatan terhadap hak publik.&#13;
+Pungutan liar (pungli) merupakan tindakan ilegal, seperti halnya yang telah dilakukan oleh juru parkir liar yang sangat merugikan masyarakat dan bertentangan dengan prinsip keadilan dalam hukum positif maupun hukum Islam, yang dalam literatur fikih disebut al-muksu. Islam mengecam keras praktik ini karena merampas hak orang lain tanpa dasar yang sah, dan mengganggu tujuan syariat dalam melindungi harta dan keadilan sosial. Dalam pandangan empat mazhab—Hanafi, Maliki, Syafi’i, dan Hanbali pungli dapat dikenakan hukuman taʿzīr, yakni sanksi fleksibel yang diserahkan pada kebijaksanaan hakim untuk pelanggaran di luar kategori hudud dan qishash. Meski berbeda dalam detail pelaksanaannya, keempat mazhab sepakat bahwa taʿzīr harus dijalankan dengan mempertimbangkan keadilan, konteks sosial, dan tidak boleh melampaui batas hukuman hudud, dengan tujuan utama edukatif dan preventif untuk menjaga ketertiban serta integritas masyarakat.</abstract>
+  <date>2025-05-25</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>73</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN &#13;
+Adz-Dzahabi. Al-Kabair Li Adz-Dzahabi. Beirut: Dar An-Nadwah Al-Jadidah, tanpa tahun, h. 115.&#13;
+Al-Ghazy, Muhammad Ibnu Qasim. Fathu Al-Qarib Al-Mujib. Beirut: Dar Ibnu Hazm, 2005, h. 189.&#13;
+Ali, Syaifudin. “Komparasi Hukuman Pidana Masyarakat Pinggiran dalam Perspektif Hukum Positif dan Hukum Islam.” El-Faqih: Jurnal Pemikiran dan Hukum Islam, 5(1), 2019.&#13;
+Ali, Zainuddin. Metode Penelitian Hukum. Jakarta: Sinar Grafika, 2018.&#13;
+Al-Kasai, “Badai’u As-Shonai’i Fi Tartibi As-Syarai’i”, Dar Al-Kutub Al-Ilmiyah, Juz 7.&#13;
+Al-Maqdisi, Muhammad Abdul Wahhab. Al-Kafi fi Fiqh Al-Imam Ahmad. Dar Al-Kutub Al-Islamiyah, Juz 4, 1994.&#13;
+Al-Mawardi. Al-Ahkamus Sulthoniyah lil Mawardi. Kairo: Dar Al-Hadis Al-Qahirah, tanpa tahun, h. 344.&#13;
+Al-Qarafi, Dzahabi Syihabuddin. Adz-Dzakhirah li Al-Qarafi. Beirut: Dar Al-Gharbi Al-Islamy, Juz 12, 1994.&#13;
+Anis, Ibrahim, dkk. Al-Mu’jam Al-Wasith. Diakses dari https://app.turath.io/book/11430.&#13;
+An-Nawawi. Al-Majmu’ fi Syarh Al-Muhadzdzab. Beirut: Dar Al-Fikr, Juz 20, 2005.&#13;
+An-Nawawi. Syarhu An-Nawawy ‘Ala Muslim. Beirut: Dar Ihyaut Turots Al-Araby, Juz 11, h. 203.&#13;
+Darmawan, Abu Muslim Nurwan. “Qawa’id Fiqhiyyah: Harus Ada Saling Ridha Dalam Akad Jual Beli.” Diakses dari https://alukhuwah.com/2022/05/16/qawaid-fiqhiyyah-harus-ada-saling-ridha-dalam-akad-jual-beli/, 15 April 2025.&#13;
+Departemen Penelitian &amp; Ensiklopedia Islam Kuwait. Al-Mausu’ah Al-Fiqhiyah Al-Kuwaitiyah. Diakses dari https://app.turath.io/book/11430.&#13;
+Fitriadi, M. Deni. “Unsur Tindak Pidana Pungutan Liar dalam Perspektif Hukum Islam dan Hukum Positif.” Skripsi. Fakultas Syari’ah dan Hukum, UIN Ar-Raniry, Banda Aceh, 2019, h. 14.&#13;
+Ghofir, Jamaluddin &amp; Umam, Hasyim. “Transformasi Nilai Pendidikan Keberagamaan pada Generasi Milenial.” Tadris: Jurnal Penelitian dan Pemikiran Pendidikan Islam, 14(1), 2020.&#13;
+Hajar Al-Haitami, Ibnu. Az-Zawajir ‘An Iqtirafil Kabair. Beirut: Darul Fikr, Juz 1, h. 302.&#13;
+Hakim, Taufiq. Kamus At-Taufiq. Bangsri: Amtsilati Press, 2004.&#13;
+Hamim, Khairul. Fikih Jinayah. Mataram: Sanabil, 2005.&#13;
+Hamka, dkk. “Edukasi dan Promosi Produk Halal (Kajian Literatur).” JIEL, Vol. 1, No. 1, 2024, h. 33.&#13;
+Handoko, Duwi. “Hudud Terhadap Pencurian Dan Penodongan Atau Perampokan Dibandingkan Dengan Ketentuan Hukum Pidana Positif Indonesia.” Al-Daulah: Jurnal Hukum Dan Perundangan Islam, Vol. 9, No. 02, 2019.&#13;
+Haris, Ahmad &amp; Rahmi, Murniati. Kajian Komprehensif: Teori, Sumber Hukum dan Metode Istinbath Hukum. Samarinda: Sinar Media, 2020.&#13;
+Hasan, Hamzah &amp; Hamsir. “Pungutan Liar Perspektif Hukum Islam.” Siyasatuna, Vol. 02, No. 03, 2021, h. 628–629.&#13;
+Hutapea, J. A. (2021). “Perbuatan Pungutan Liar (Pungli) Sebagai Tindak Pidana Korupsi”. Jurnal NESTOR Magister Hukum, 2021.&#13;
+Ibnu Mandzur. Lisanul ‘Arab. Beirut: Dar Shodir, 1414 H, Juz 6, h. 220.&#13;
+Irfan, Muhammad Nur, Masyrofah. Fiqh Jinayah, 2023.&#13;
+Juli Antoro Hutapea, “Perbuatan Pungutan Liar (Pungli) Sebagai Tindak Pidana Korupsi” Jurnal Nestor Magister Hukum, 2021, h, 32.&#13;
+Kementerian Pendidikan dan Kebudayaan. Kamus Besar Bahasa Indonesia (KBBI) VI. Daring, 2016. https://kbbi.kemdikbud.go.id&#13;
+Kuswadi, M., dkk. Pedoman Penulisan Skripsi (Edisi 2). Bangkalan: LP2M, 2024.&#13;
+Litiloly, Hasyim A. H. &amp; Supusepa, Rully. “Penegakan Hukum Terhadap Praktik Pungutan Liar Dalam Penerbitan Kendaraan Bermotor.” SANISA: Jurnal Kreativitas Mahasiswa Hukum, 4(1), 2024.&#13;
+M. Rendi Salipu, “Penegakan Hukum Terhadap Pungutan Liar Sebagai Bentuk Penyalahgunaan Wewenang Melalui Saber Pungli”, Jurnal Hukum Progresif, 2023, h, 25.&#13;
+Mahardita, Putri Aurelia. “Pengelolaan Praktik Parkir Ilegal di Kecamatan Tembalang.” Journal of Politic and Government Studies, 13(4), 2024.&#13;
+Musolli, Muhammad. “Maqasid Syariah: Kajian Teoritis dan Aplikatif.” AT-TURAS: Jurnal Studi Keislaman, 5(1), 2018.&#13;
+Nugroho, Slamet A. “Tinjauan Kriminologi Tindak Pidana Premanisme.” Diponegoro Law Journal, Vol. 6, No. 1, 2017.&#13;
+Oktavira, Bernadetha Aurelia. “Mengenal Unsur Tindak Pidana dan Syarat Pemenuhannya.” https://www.hukumonline.com/klinik/a/mengenal-unsur...&#13;
+Rohman, Irfan Fauzi. “Analisis Yuridis Tentang Larangan Menjual Azimat.” Skripsi. STAI Syaichona Moh. Cholil, Madura, 2023.&#13;
+Salipu, M. R. Penegakan Hukum Terhadap Pungutan Liar Sebagai Bentuk Penyalahgunaan Wewenang Melalui Saber Pungli. Jurnal Hukum Progresif, 2023.&#13;
+Shintamy N. S. &amp; Tundjung H. S, “Perlindungan Hukum Atas Praktik Pungutan Liar Di Kantor Pelayanan Publik”, Jurnal Muara Ilmu Sosial Dan Humaniora, 2022, h, 54.&#13;
+Sunnatulloh. “Larangan Berbuat Zalim dan Pembelaan Islam.” https://nu.or.id/syariah/larangan-berbuat-zalim... 2025.&#13;
+Syahril, S. N., &amp; Sitabuana, T. H. Perlindungan Hukum Atas Praktik Pungutan Liar di Kantor Pelayanan Publik. Jurnal Muara Ilmu Sosial, Humaniora, dan Seni, 2022.&#13;
+Wahyudi, Eko Dian. “Pj. Bupati Bangkalan Hapus Pajak Parkir.” https://bangkalankab.go.id/read/berita/5328... 2025.&#13;
+Wahyuni, Farihah. Hukum Pidana Islam. Tangerang Selatan: PT Nusantara Persada Utama, 2018.&#13;
+Wahyuni, Wila. “Objek Penelitian Hukum Normatif untuk Tugas Akhir.” https://www.hukumonline.com/berita/a/objek-penelitian-hukum-normatif...&#13;
+Wahyuni, Wila. “Pungli dan Jerat Hukumnya.” https://www.hukumonline.com/berita/a/pungli-dan-jerat-hukumnya... 2025.&#13;
+Wijayanti, Rina &amp; Meftahudin, Muhlis. “Kaidah Fiqh dan Ushul Fiqh Tentang Produk Halal.” International Journal Ihya’ ‘Ulum al-Din, 20(2), 2018.&#13;
+Zaruni, Ahmad &amp; Isnaeni, Ahmad. “Pemaknaan Ghulul Dalam Al-Qur’an.” UNISAN, Vol. 02, No. 03, 2023, h. 25.</referencetext>
+</eprint>

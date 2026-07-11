@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/154">
+  <eprintid>154</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3282">
+      <docid>3282</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4697">
+          <fileid>4697</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3282</objectid>
+          <filename>PENDAHULUAN.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>98ec4582abcb8bcdf10647c03ee9b9a5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1339021</filesize>
+          <mtime>2025-06-11 05:51:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/1/PENDAHULUAN.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3283">
+      <docid>3283</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4699">
+          <fileid>4699</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3283</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>28281ea51b4b08887729c0f8d03b4ade</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>279189</filesize>
+          <mtime>2025-06-11 05:51:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3284">
+      <docid>3284</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4701">
+          <fileid>4701</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3284</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fc9c807bbb9377a5b8e4451694a5f3f7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>435717</filesize>
+          <mtime>2025-06-11 05:51:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3285">
+      <docid>3285</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4703">
+          <fileid>4703</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3285</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6b60f4a2a403ac71abed792daf5a4c27</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>272339</filesize>
+          <mtime>2025-06-11 05:52:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3286">
+      <docid>3286</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4705">
+          <fileid>4705</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3286</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ba38497fd2335e5ea2a0ea356a338897</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>444618</filesize>
+          <mtime>2025-06-11 05:52:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3287">
+      <docid>3287</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4707">
+          <fileid>4707</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3287</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9dfe0232019efa14917b532048e883f4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>115328</filesize>
+          <mtime>2025-06-11 05:52:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3288">
+      <docid>3288</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4709">
+          <fileid>4709</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3288</objectid>
+          <filename>LAMPIRAN.pdf.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a8643b0913eca2b84818fedde147a1a2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1154309</filesize>
+          <mtime>2025-06-11 05:52:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/154/7/LAMPIRAN.pdf.pdf</url>
+        </file>
+      </files>
+      <eprintid>154</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>58</userid>
+  <dir>disk0/00/00/01/54</dir>
+  <datestamp>2025-06-11 06:10:27</datestamp>
+  <lastmod>2025-06-11 06:10:27</lastmod>
+  <status_changed>2025-06-11 06:10:27</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/154/1/PENDAHULUAN.pdf.pdf|/style/images/fileicons/text.png;/id/eprint/154/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/154/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/154/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/154/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/154/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/154/7/LAMPIRAN.pdf.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Farid</family>
+        <given>M</given>
+      </name>
+      <id>mhmmdfaridd499@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hidayati</family>
+        <given>Dewi</given>
+      </name>
+      <id>dewihidayati@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fathori</family>
+        <given>Fathori</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+      <id>indriparamithasari@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Indri Paramithasari (2113058704)</item>
+  </corp_creators>
+  <title>PENGARUH LIVE STREAMING TIKTOK TERHADAP PENINGKATAN PENJUALAN PRODUK  PERSPEKTIF EKONOMI SYARI’AH DI KONTER KOPONCELL BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+    <item>HN</item>
+  </subjects>
+  <keywords>Live Streaming, Sales Increase, Koponcell.</keywords>
+  <abstract>Live streaming Tiktok merupakan fitur inovatif yang memungkinkan penjual mempromosikan produk secara langsung dan interaktif kepada calon pembeli. Dengan fitur ini, penjual dapat melakukan siaran langsung untuk menampilkan produk mereka, menjawab pertanyaan dari calon pembeli, dan memberikan informasi lebih lanjut tentang produk, sehingga dapat meningkatkan penjualan dan membangun hubungan yang lebih dekat dengan pelanggan. Penelitian ini bertujuan untuk ulntulk melngeltahuli bagaimana livel strelaming tiktok perspektif ekonomi syari’ah di kontelr koponcelll Bangkalan, ulntulk melngeltahuli bagaimana pelningkatan pelnjulalan produlk perspektif ekonomi syari’ah di kontelr koponcelll Bangkalan dan untuk mengetahui pengaruh live streaming Tiktok terhadap peningkatan penjualan produk di konter koponcell Bangkalan serta meninjau praktik tersebut dalam perspektif ekonomi syariah.&#13;
+	Penelitian ini menggunakan pendekatan kuantitatif dengan metode regresi linear sederhana terhadap 72 responden. Teknik pengumpulan data menggunakan kuesioner dan pengolahan data serta pengujian hipotesis menggunakan IBM SPSS Statistics 25. Variabel independen yang diteliti mencakup indikator daya tarik (attractiveness), kepercayaan (trustworthiness), keahlian (expertise), kegunaan produk (product usefulness), dan kemudahan pembelian (purchase convenience). Sedangkan untuk variable dependen mencakup indikator meraih volume penjualan, mendapatkan laba, dan menunjang pertumbuhan perusahaan.&#13;
+	Hasil penelitian menunjukkan bahwa yang pertama Live Streaming tiktok berpengaruh dan signifikan terhadap peningkatan penjuala produk di Konter Koponcell Bangkalan. Hal ini dibuktikan hasil t hitung sebesar 3,522 &gt; t tabel yang memiliki nilai 1.666 memperoleh nilai signifikansi sebesar 0,000 &lt; 0,05, sedangkan diperoleh nilai R (korelasi) sebesar 0,715 mengindikasikan adanya hubungan yang cukup kuat antara kedua variabel tersebut dan nilai r square 0,511 menunjukkan bahwa live streaming mempengaruhi peningkatan penjualan sebesar 51,1%, sedangkan sisanya 48,9% di pengaruhi oleh faktor faktor lain seperti pelayanan pelanggan dan persaingan pasar, yang kedua  Pengaruh live streaming TikTok di Konter Koponcell Bangkalan terbukti efektif meningkatkan penjualan secara signifikan, baik dari jumlah transaksi, omzet, maupun produk terjual. Strategi ini berhasil menarik minat konsumen melalui promosi interaktif dan diskon langsung saat siaran. Dari perspektif ekonomi syariah, aktivitas ini sah selama mengikuti  prinsip kejujuran, kejelasan produk, serta bebas dari unsur riba dan maysir. Produk yang dijual pun termasuk barang halal. Dengan demikian, live streaming dapat menjadi strategi pemasaran yang efektif dan sesuai dengan nilai-nilai Islam jika dijalankan secara etis dan bertanggung jawab.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>73</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S - 1 Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Al-Qulr’an, al-Baqarah (2): 275.&#13;
+&#13;
+Al-Qulr’an, an-Nisa (4): 135.&#13;
+&#13;
+Adamson, K. A. &amp; Prion, S, “ Relliability : melasulring intelrnal consistelncy ulsing cronbach’s” Clinical Simullation in Nulrsing, 9,(2013) :179-180.&#13;
+&#13;
+Anggita Pultri Kinanti, Annisa Dzakiah Karimah, Karmila, Cindy Aullia Fahra, “Livel Shopping TikTok dalam Pelrspelktif Elkonomi Syariah selrta Kelbelrlanjultan Pasar,” Joulrnal of Islamic Elconomy, Financel, and Banking, vol 8, no.1 (2024): 38.&#13;
+&#13;
+Eldo Rinaldo, Irwansyah,”Felnomelna Treln Livel Strelaming Pada Meldia Sosial Dalam Pelrspelktif Social Construlction of Telchnology,”ARTCOMM,Vol 2,No.5(2022): 85&#13;
+&#13;
+Elvelrvista Partnelrs,” Manfaat Livel Strelaming di TikTok ulntulk Bisnis Onlinel,”elvelrvista partnelrs, (23 Oktobelr 2024),3.&#13;
+&#13;
+Faradiba, B., &amp; Syarifulddin, M. (2021),”Pelngarulh Livel Strelaming Videlo Promotion Dan Ellelctronic Word Of Moulth Telrhadap Bulying Pulrchasing”, Julrnal Ilmiah Eldulnomika, 4(April), 1–9.&#13;
+&#13;
+Ghozali I,”Aplikasi Analisis Mulltivarieltel Delngan Program IBM SPSS 23,” Selmarang: Badan Pelnelrbit Ulnivelrsitas Diponelgoro, (2016) : Eldisi 8.&#13;
+&#13;
+HR.Tirmidzi dan Ibnul Majah, shahih dilihat dari jalulr lain.&#13;
+&#13;
+Indrawan, dkk. Metode Penelitian: Kuantitatif ,Kualitatif dan Campuran Untuk Manajemen, Pembangunan dan Pendidikan. Bandung: PT. Refika Aditama. 2016, 95&#13;
+&#13;
+Janna, Nilda Miftahull, “Konselp Ulji Validitas Dan Relliabilitas Delngan Melnggulnakan Spss,” STAI DDI,(2020).&#13;
+&#13;
+Kim, H. L., &amp; Hyuln, S. S,”Thel Rellationships among Pelrceliveld Valulel , Intelntion to Ulsel Hashtags, elWOM , and Brand Loyalty of Air Travellelrs”. Sulstainability,(2019): 1–12. &#13;
+&#13;
+Laila, “Cara Livel di Tiktok: Langkah-Langkah Belselrta Tips-nya”, dalam Bulkul Telknologi, (Grameldia Blog, 2024), 3.&#13;
+&#13;
+Ma, Y., &amp; Hul, Y,”Bulsinelss Modell Innovation and Elxpelrimelntation in Transforming Elconomiels : BytelDancel and TikTok”, Managelmelnt and Organization Relvielw, (May 2021):382–388. https://doi.org/10.1017/mor.2020.69&#13;
+&#13;
+Mulsrifah Mardiani Sanaky, La Moh. Salelh, Helnrielttel D. Titalely, “Analisis Faktor-Faktor Pelnyelbab Keltelrlambatan Pada Proyelk Pelmbangulnan Geldulng Asrama Man 1 Tullelhul Malulkul Telngah,” JUlRNAL SIMElTRIK VOL 11, NO. 1, (Julni 2021): 433&#13;
+&#13;
+Nanda Sapultra, Meltodologi Pelnellitian Kulantitatif, n.d.37.&#13;
+&#13;
+Philip Kotlelr, K. K. “Markelting Managelmelnt” (14th eld.). Pelarson Eldulcation,(2012), 15.&#13;
+&#13;
+Sa’adah, A. N., Rosma, A., &amp; Aullia,” Pelrselpsi Gelnelrasi Z Telrhadap Fitulr Tiktok Shop Pada Aplikasi Tiktok”. Transelkonomika: Akulntansi, Bisnis Dan Kelulangan,(2022)vol 2,no(5), 131–140. https://doi.org/10.55047/transelkonomika.v2i5.176&#13;
+&#13;
+Saadah, Nelng Ayul. "Dakwah Mellaluli Livel Strelaming Tiktok Pada Mobilel Lelgelnds; Stuldi Felnomelnologis Akuln@ Abiazkakiaa." Al Mulnir: Julrnal Komulnikasi dan Pelnyiaran Islam 13.02 (2022): 144-155.&#13;
+&#13;
+Sinta Wahyul Aristha, Hadiah Fitriyah, “Melningkatkan Pelnjulalan mellaluli Stratelgi Pelmasaran dan Kelpulasan Pellanggan pada UlMKM Kullinelr,” Indonelsian Joulrnal of Law and Elconomics Relvielw, vol 19, no.3 (Agulstuls 2024): 8.&#13;
+&#13;
+Sulgiyono, Meltodel Pelnellitian Kulantitatif, Kulalitatif, Dan R&amp;D. Bandulng: Alfabelta, 2013. &#13;
+&#13;
+Tim Penyusun PPKI STAIS Bangkalan. Pedoman Penulisan Skripsi Program Studi Ekonomi Syari’ah. Bangkalan: STAI Syaichona Moh.Cholil Bangkalan. 2024.&#13;
+&#13;
+Wang, S., Lin, T., &amp; Liao, Y.” Thel Intelrmeldiary Elffelct of Attachmelnt Belhavior in Livel Strelaming Markelting”. Modelrn Elconomics &amp; Managelmelnt Forulm, (2015): 262–268. https://doi.org/10.32629/melmf.v3i4.1023</referencetext>
+</eprint>

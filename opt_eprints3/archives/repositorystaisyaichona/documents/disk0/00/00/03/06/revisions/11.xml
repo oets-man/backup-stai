@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/306">
+  <eprintid>306</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7151">
+      <docid>7151</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10388">
+          <fileid>10388</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7151</objectid>
+          <filename>bab4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>89ceb0342986d57eedd53f179b1e414f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>453261</filesize>
+          <mtime>2025-07-08 08:31:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/1/bab4.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7152">
+      <docid>7152</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10390">
+          <fileid>10390</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7152</objectid>
+          <filename>pendahuluan-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1b347ecf770e2223c6087ee6e7c6c3b4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2014112</filesize>
+          <mtime>2025-07-08 08:35:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/2/pendahuluan-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7153">
+      <docid>7153</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10392">
+          <fileid>10392</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7153</objectid>
+          <filename>bab1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>151e74659cd41573b242ced72458a10f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>264257</filesize>
+          <mtime>2025-07-08 08:35:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/3/bab1.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7154">
+      <docid>7154</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10394">
+          <fileid>10394</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7154</objectid>
+          <filename>bab2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2af20657e625b19fa59979158b9f5b2d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>580052</filesize>
+          <mtime>2025-07-08 08:36:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/4/bab2.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7155">
+      <docid>7155</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10396">
+          <fileid>10396</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7155</objectid>
+          <filename>bab3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5d204184f0a3a9bf5622b89063679aa7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>348637</filesize>
+          <mtime>2025-07-08 08:37:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/5/bab3.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7156">
+      <docid>7156</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10398">
+          <fileid>10398</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7156</objectid>
+          <filename>bab4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>89ceb0342986d57eedd53f179b1e414f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>453261</filesize>
+          <mtime>2025-07-08 08:37:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/6/bab4.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7157">
+      <docid>7157</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10400">
+          <fileid>10400</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7157</objectid>
+          <filename>bab5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>20551857bb4bb01178ccad1bdf59de49</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>247879</filesize>
+          <mtime>2025-07-08 08:37:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/7/bab5.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7158">
+      <docid>7158</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10402">
+          <fileid>10402</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7158</objectid>
+          <filename>lampiran-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9445062d915092d2c30b4274a259faa0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1510489</filesize>
+          <mtime>2025-07-08 08:38:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/306/8/lampiran-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>306</eprintid>
+      <pos>8</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran-1.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>97</userid>
+  <dir>disk0/00/00/03/06</dir>
+  <lastmod>2025-07-08 09:12:18</lastmod>
+  <status_changed>2025-07-08 08:16:46</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/306/1/bab4.pdf|/style/images/fileicons/text.png;/id/eprint/306/2/pendahuluan-1.pdf|/style/images/fileicons/text.png;/id/eprint/306/3/bab1.pdf|/style/images/fileicons/text.png;/id/eprint/306/4/bab2.pdf|/style/images/fileicons/text.png;/id/eprint/306/5/bab3.pdf|/style/images/fileicons/text.png;/id/eprint/306/6/bab4.pdf|/style/images/fileicons/text.png;/id/eprint/306/7/bab5.pdf|/style/images/fileicons/text.png;/id/eprint/306/8/lampiran-1.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Argarini</family>
+        <given>Galuh mustika</given>
+      </name>
+      <id>mustik4rin@gmail.com</id>
+    </item>
+  </creators>
+  <title>STRATEGI PENGEMBANGAN USAHA DALAM MENINGKATKAN KUALITAS PRODUK PERSPEKTIF EKONOMI SYARI’AH (STUDI PADA USAHA TAHU UD JAWI SUKRI DI DESA JANGKAR KECAMATAN TANAH MERAH BANGKALAN)</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>H1</item>
+  </subjects>
+  <keywords>Kata kunci : Strategi pengembangan usaha, Peningkatan kualitas produk</keywords>
+  <abstract>Strategi pengembangan usaha yaitu tujuan suatu organisasi atau perusahaan dalam hal arah dan ruang lingkup. Menghasilkan laba dengan mengonfigurasi sumberdaya di lingkungan untuk memenuhi permintaan pasar dan berkontribusi pada organisasi dalam jangka Panjang.peningkatan kualitas produk proses yang dilakukan untuk meningkatkan layanan atau sistem melalui perbaikan berkelanjutan untuk memenuhi dan melampaui harapan pelanggan Ud jawi sukri. &#13;
+&#13;
+		Penelitian ini merupakan penelitian kualitatif dengan pendekatan etnografi. Teknik penentuan subjek adalah purposive sampling, dengan subjek pemilik, karyawan dan konsumen Ud jawi sukri. Metode pengumpulan data dengan observasi, wawancara, dan dokumentasi. Teknik pengecekan keabsahan data yaitu triangulasi.&#13;
+&#13;
+		Berdasarkan hasil dari penelitian terhadap pengembangan yang efektif dalam menigkatkan kualitas produk tahu dari tahun 2017- 2025 sudah memenuhi staandar kualitas yang tinggi, menunjukkan kekuatan dalam meningkatkan kulitas produk dengan cara menggunakan bahan baku yang berkualitas. Dan kelemahan nya yaitu produk tahu tidak selalu tahan lama. Dan dapat disimpulkan bahwa Ud jawi sukri ini yang harus diterapkan yaitu mempertahankan kualitas produk yang dihasilkan.&#13;
+Penerapan prinsip ekonomi syari’ah dalam strategi pengembangan usaha ud jawi sukri yaitu sesuai dengan ekonomi syari’ah. Dengan memastikan bahwa bahan baku yang digunakan untuk memproduksi tahu bersertifikat halal serta menjaga kebersihan dan keamanan untuk menjaga kehalalan produk dan kenyamanan konsumen selain itu UD Jawi Sukri juga melakukan kewajibannya yaitu berhenti bekerja saat waktu sholat.&#13;
+Adapun kendala dan solusi dalam meningkatkan kualitas produk tahu UD Jawi Sukri. Kendala pertama yaitu terletak pada kualitas bahan baku yang digunakan tidak selalu berkualitas tinggi. Kendala kedua UD Jawi Sukri juga masih menggunakan peralatan traditional hal ini meyebabkan kesulitan dalam mengontrol suhu dan waktu pengolahan. Adapun solusi kendala pertama yaitu harus memperhatikan bahan baku dalam pemilihan kualitas bahan yang tinggi. Solusi kedua yaitu dengan memperbarui peralatan yang modern agar tidak lagi kesulitan dalam mengontrol suhu dan waktu pengolahan.</abstract>
+  <date>2025-07-12</date>
+  <date_type>completed</date_type>
+  <contact_email>Repository.iAisyachona@Gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 ekonomi syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR PUSTAKA&#13;
+Amiruddin, Dasar-dasar Eìkoìnoìmi Islam, Makassar Alauddin Univeìrsity Preìss, 2014. 27&#13;
+&#13;
+Apri Wingeì Adindoì, Studi Keìlayakan Meìmulai dan Meìnjalankan Wirausaha dan Bisnis (Yoìgyakarta:CV. Budi Utama, 2021, hlm. 40&#13;
+&#13;
+Arif. R. J., 19659002. Toìtal Quality Manageìmeìnt (Jakarta:Seìleìmba Eìmpat, 2020), 56&#13;
+&#13;
+B.N. Marbun, Kamus Manajemen, (Jakarta : Pustaka Sinar Harapan,2003), 340 &#13;
+&#13;
+Didin Hanifuddin dan Heìnri Tanjung, Manajeìmeìn Syariah dalam Praktik, Jakarta:Jeìma Insani Preìss, 2012. 29&#13;
+&#13;
+Dewi Tri Rahayu dan Endang Dwi Retnani, “Penerapan Analisis SWOT Dalam Perumusan Strategi Bersaing Pada Eddy Jaya Photo”, Jurnal Ilmu dan Riset Akuntansi, No. 2 Vol 5, (Februari, 2016), 3&#13;
+&#13;
+David, F. R. Manajemen Strategis. Jakarta Salemba Empat. (2011)&#13;
+Faiza Laila Maulida dan Reìneìeì Oìktafiah, Strateìgi Peìngeìmbangan Usaha Keìcil Meìneìngah di Peìreìkoìnoìmian Islam Deìsa Kweìdeìn, Keìcamatan Tariq, Proìvinsi Sidoìarjoì dan Dampaknya teìrhadap Usaha Keìcil dan Keìseìjahteìraan Masyarakat Deìsa, Jurnal Ilmu Eìkoìnoìmi Islam 6, Noì. 03&#13;
+       ( 2020):571&#13;
+&#13;
+Freddy Rangkuti, Teknik Membedah Kasus Bisnis Analisis SWOT, Jakarta: Gramedia, 1997, 16&#13;
+&#13;
+Fred, R. David, Manajemen Strategik (Jakarta: Salemba Empat, 2011), 17.&#13;
+&#13;
+Heìlda Poìltak eìt al., Keìwirausahaan (Eì-Bisnis dan Eì-Coìmmeìrceì) (Bandung: CV. Indoìneìsia Scieìnceì Meìdia, 2022), 252&#13;
+&#13;
+Heìrmansyah, H. (2018). Peìmanfaatan tahu dalam gizi masyarakat. Jurnal Pangan dan Gizi, 25&#13;
+&#13;
+Husein Umar, Desain Penelitian Manajemen Strategik, Jakarta: Rajawali Pers, 2013. 16&#13;
+&#13;
+Koìtleìr, S. dan Keìlleìr, K. L Muhammad, Djunaidi Ghoìny dan Mansyur Meìtoìdeì Peìneìlitian Kualitatif. Yoìgyakarta:Ar-Ruzz Meìdia.2012,165&#13;
+&#13;
+Kamus Besar Bahasa Indonesia (KBBI). “Data“ Jakarta : Badan Pengembangan Dan Pembinaan Bahasa (2016 ).&#13;
+&#13;
+Kotler, P., &amp; Keller, K. L. (2016). Marketing Management (15th ed.). Pearson Education.Halaman 174-190.&#13;
+&#13;
+Muhammad, Prinsip  Eìkoìnoìmi Islam, Yoìgyakarta:Graha Ilm, 2007. 1&#13;
+Teìhru Loìkman, Koìnseìp Kasab dalam Hadits Imam Bukhari (Ibn Khaldun Univeìrsity Preìss, Boìgoìr), 8 &#13;
+&#13;
+Mudraja Kuncoro, Strategi Bagaimana Meraih Keunggulan Kompetitif (Yogyakarta: PT Gelora Aksara Pratama, 2005), 51.&#13;
+&#13;
+Muhammad Neìjatullah Siddiqui, Peìrbankan dan Keìuangan Islam:Tantangan Abad 21, Institut Eìkoìnoìmi Islam, 2004, 4&#13;
+&#13;
+Munroìkhim Misanam eìt al., Eìkoìnoìmi Islam, Jakarta:PT. Raja Grafindoì Peìrsada, 2008. 17.&#13;
+&#13;
+Ma'ruf Abdullah, "Keìwirausahaan Beìrbasis Syariah", Banjarmasin:Peìneìrbit Antasari Preìss, 2011. 40.&#13;
+&#13;
+Meìry Ayu Lita. Analisis strateìgi peìngeìmbangan usaha pabrik tahu di Deìsa Palopot pijokorling. Teìsis keìlulusan. Sheìikh Ali Hasan Ahmad Adali Univeìrsitas Islam Neìgeìri Padangsidinpuan.2022&#13;
+	&#13;
+M. Djunaìidi Ghony &amp; Maìnsyur Metode Penelitiaìn Kuaìlitaìtif. Jogjaìkaìrtaì:Aìr-Ruzz Mediaì.2012,167&#13;
+		&#13;
+ Nasution, M. (2018). Teori dan Praktik Pengembangan Usaha Mikro dan Kecil. Medan: Pustaka Timur.Halaman 78-95.&#13;
+&#13;
+Nasution, S. M., &amp; Muda, I. (2018). Manajemen Kualitas Produk dan Layanan (2nd ed.). Bandung: Alfabeta.Halaman 80-100.&#13;
+&#13;
+Prasetyo, A., &amp; Wibowo, B. (2021). Strategi Pengembangan Usaha di Era Digital. Yogyakarta: Andi Publisher.Halaman 45-67.&#13;
+&#13;
+Penelitian Kualitatif, Wekepedia Ensklopedia Bebas, Http://Id.Wiki.Org.Wikipedia. Penelitian Kualitatif Diakses 15 Januari 2025	&#13;
+&#13;
+Pearce Robinson, Manajemen Stratejik Formulasi, Implementasi dan Pengendalian, 231.&#13;
+&#13;
+&#13;
+Pontas M. Pardede, Manajemen Strategik Dan Kebijakan Perusahaan (Jakarta: Mitra Wacana Media, 2011), 28.&#13;
+&#13;
+Roìsalinda. Teìoìri Eìkoìnoìmi Islam dan Aplikasinya pada Keìgiatan Eìkoìnoìmi2010&#13;
+&#13;
+Sukarnoì Wiboìwoì &amp; Deìdi Supriadi, "Eìkoìnoìmi Mikroì Islam." Pt. Peìrpustakaan Peìneìrbit :Bandung. 212-215	&#13;
+&#13;
+Suginoì. Meìtoìdeì peìneìlitian peìndidikan: Peìndeìkatan kualitatif, kuantitatif, dan R&amp;D. Jakarta: Alfabeìt . 2017, 198&#13;
+&#13;
+Sedarmayanti, Manajemen Strategi (Bandung: PT Refika Aditama, 2014), 109.&#13;
+&#13;
+Sugioìnoì. Meìtoìdeì Peìneìlitian Peìndidikan Peìndeìkatan Kualitatif, Kuantitatif, Dan R&amp;D. Jakarta: Alfabeìta. 2015, 231&#13;
+&#13;
+Supriyadi, B., dan Suryantoì, D. (2017). Manajeìmeìn Peìmasaran:Teìoìri dan Soìlusi. Jakarta:Diteìrbitkan oìleìh Raja Grafindoì Peìrsada&#13;
+&#13;
+Siti Khodijah Matondang. Strategi Pengembangan Usaha Menggunakan Analisis Swot (Studi Kasus Pada Ud. Rahmat Kotanopan). Skripsi IAIN &#13;
+Padangsidimpuan, 2016.&#13;
+&#13;
+Supriyadi, H. (2020). Pemberdayaan dan Pengembangan UMKM di Indonesia. Bandung: Alfabeta.Halaman 90-105.&#13;
+&#13;
+Taufiq Loìkman, Manajeìmeìn Strateìgis (Jakarta: Fakultas Ilmu Soìsial dan Ilmu Poìlitik, Univeìrsitas Agama Moìeìstoìpoì, 2016)21&#13;
+&#13;
+Tohir, M. (2019). Manajemen Pengembangan Usaha Kecil dan Menengah. Jakarta: PT. Gramedia.Halaman 112-130.&#13;
+&#13;
+Tjiptono,F. (2017). Strategi Pemasaran. Yogyakarta: Andi Publisher.Halaman 212-230.&#13;
+Tim penyusun PKKI STAIS Bangkalan. Pedoman Penulisan Skripsi Prodi Ekonomi Syari’ah. Bangkalan: STAI Syaichona Moh. Cholil Bangkalan 2025&#13;
+&#13;
+Umeìr Chapra, Eìkoìnoìmi dan Tantangan Eìkoìnoìmi dalam Islam Koìnteìmpoìreìr, Surabaya:Risaleì Gusti, 1999. 215 Keìmeìnteìrian Agama RI, "Al-Quran dan Teìrjeìmahannya,", 523.&#13;
+&#13;
+Wheelen T. L, Manajemen Strategis dan Kebijakan Perusahaan . Jakarta Prenada Media Group. (2012)&#13;
+&#13;
+Yuan Badriantoì eìt al., Manajeìmeìn Strateìgis (Bandung: CV. Meìdia Sains Indoìneìsia, 2021). 2&#13;
+&#13;
+Yogi Imam Bakery. Analisis Strategi Pengembangan Usaha Pembuatan Tahu Pada Pengrajin Tahu Bandung Kecamatan Balai Jaya Rokan Hilir. Skripsi UMSU Medan, 2021&#13;
+&#13;
+Zuliani Litoìnga, Buku Ajar Manajeìmeìn Strateìgis (Teìoìri dan Aplikasi), Yoìgyakarta CV. Budi Utama, 2020), hlm. 12.</referencetext>
+</eprint>

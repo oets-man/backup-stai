@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/230">
+  <eprintid>230</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5296">
+      <docid>5296</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7594">
+          <fileid>7594</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5296</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d8670ce067c4907d9fc9c2d72b4df3d1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1033750</filesize>
+          <mtime>2025-06-20 07:17:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5297">
+      <docid>5297</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7596">
+          <fileid>7596</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5297</objectid>
+          <filename>bab 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bc65d6761d8f93f59c5d3c2ed4b81a5f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>987452</filesize>
+          <mtime>2025-06-20 07:17:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/2/bab%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5298">
+      <docid>5298</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7598">
+          <fileid>7598</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5298</objectid>
+          <filename>bab 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8431d820842844cba8cf94630a21bcc</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>595288</filesize>
+          <mtime>2025-06-20 07:17:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/3/bab%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5299">
+      <docid>5299</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7600">
+          <fileid>7600</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5299</objectid>
+          <filename>bab 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8e11d74fdecdc7f9ae315857e4fbd49</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>600571</filesize>
+          <mtime>2025-06-20 07:18:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/4/bab%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5300">
+      <docid>5300</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7602">
+          <fileid>7602</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5300</objectid>
+          <filename>bab 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a84198d89de8d366b49c9fec9d36f429</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>942082</filesize>
+          <mtime>2025-06-20 07:18:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/5/bab%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5301">
+      <docid>5301</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7604">
+          <fileid>7604</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5301</objectid>
+          <filename>bab 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>277739ae28d0910cf2efe1ed1f1e6a5d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>638334</filesize>
+          <mtime>2025-06-20 07:18:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/6/bab%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5302">
+      <docid>5302</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7606">
+          <fileid>7606</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5302</objectid>
+          <filename>Lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>aa1d321fa706d3b019e5122b998f5c5b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2389744</filesize>
+          <mtime>2025-06-20 07:18:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/230/7/Lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>230</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>68</userid>
+  <dir>disk0/00/00/02/30</dir>
+  <lastmod>2025-06-20 07:37:58</lastmod>
+  <status_changed>2025-06-20 07:17:02</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/230/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/230/2/bab%201.pdf|/style/images/fileicons/text.png;/id/eprint/230/3/bab%202.pdf|/style/images/fileicons/text.png;/id/eprint/230/4/bab%203.pdf|/style/images/fileicons/text.png;/id/eprint/230/5/bab%204.pdf|/style/images/fileicons/text.png;/id/eprint/230/6/bab%205.pdf|/style/images/fileicons/text.png;/id/eprint/230/7/Lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>zainuddin</family>
+        <given>m</given>
+      </name>
+      <id>zayn.afaf@gmail.com </id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Nur Fauzi (2106078704)</item>
+  </corp_creators>
+  <title>Efektivitas Media Audiovisual dalam Penguasaan Keterampilan Menyimak di Kelas X Madrasah Aliyah Nurul Karomah paterongan, Galis, Bangkalan Tahun Ajaran 2024–2025</title>
+  <ispublished>unpub</ispublished>
+  <keywords>keterampilan menyimak, media digital, audio visual, pembelajaran bahasa Arab, siswa madrasah</keywords>
+  <abstract>Muhammad Zainuddin: “Efektivitas Media Audiovisual dalam Penguasaan Keterampilan Menyimak di Kelas X Madrasah Aliyah Nurul Karomah paterongan, galis, Bengkalan Tahun Ajaran 2024–2025” — Penelitian ilmiah ini dilakukan di Program Studi Pendidikan Bahasa Arab Institut Agama Islam Syaichona Mohammad Cholil Bangkalan.&#13;
+&#13;
+Penelitian ini bertujuan untuk mengetahui efektivitas media audiovisual dalam meningkatkan penguasaan keterampilan menyimak pada siswa kelas X di Madrasah Aliyah Nurul Karomah selama tahun ajaran 2024–2025. Jenis penelitian ini adalah penelitian eksperimen semu (Quasi Experimental Research) dengan menggunakan desain pre-test dan post-test control group, serta pendekatan kuantitatif.&#13;
+&#13;
+Subjek dalam penelitian ini adalah siswa kelas X di madrasah yang sama, dengan jumlah peserta sebanyak 30 siswa. Pengumpulan data dilakukan melalui observasi, dokumentasi, serta tes awal (pre-test) dan tes akhir (post-test). Data yang diperoleh dianalisis secara deskriptif.&#13;
+&#13;
+Hasil penelitian menunjukkan bahwa rata-rata nilai tes awal keterampilan menyimak dalam bahasa Arab adalah 59,55, yang termasuk dalam kategori rendah. Sedangkan rata-rata nilai tes akhir mencapai 90,12, yang termasuk dalam kategori tinggi. Terjadi peningkatan yang signifikan pada nilai siswa setelah penerapan media audiovisual.&#13;
+&#13;
+Berdasarkan hasil analisis statistik, nilai signifikansi (Sig. 2-tailed) lebih kecil dari 0,05, yang berarti hipotesis nol (Ho) ditolak dan hipotesis alternatif (Ha) diterima. Dengan demikian, dapat disimpulkan bahwa terdapat peningkatan yang signifikan dalam keterampilan menyimak siswa setelah penerapan media audiovisual.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email> https://repository.iaisyaichona.ac.id/ </contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab </department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

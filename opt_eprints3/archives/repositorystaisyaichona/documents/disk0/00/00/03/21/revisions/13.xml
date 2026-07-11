@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/321">
+  <eprintid>321</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7432">
+      <docid>7432</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10801">
+          <fileid>10801</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7432</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>baff2ce38d865772d61b690f06063415</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>340898</filesize>
+          <mtime>2025-07-09 05:45:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/321/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>321</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7433">
+      <docid>7433</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10803">
+          <fileid>10803</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7433</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>54454365d7a0df0eb6779c5373b9404a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>440754</filesize>
+          <mtime>2025-07-09 05:45:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/321/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>321</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7434">
+      <docid>7434</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10805">
+          <fileid>10805</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7434</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b6d243e30a73c128b4ca9984a757a197</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>295916</filesize>
+          <mtime>2025-07-09 05:45:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/321/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>321</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7435">
+      <docid>7435</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10807">
+          <fileid>10807</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7435</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4805eb4684990f08f623d1fe6c6865f4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1888254</filesize>
+          <mtime>2025-07-09 05:46:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/321/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>321</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>118</userid>
+  <dir>disk0/00/00/03/21</dir>
+  <lastmod>2025-07-10 06:36:03</lastmod>
+  <status_changed>2025-07-09 05:44:50</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/321/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/321/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/321/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/321/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>HIDAYAH</family>
+        <given>NURUL</given>
+      </name>
+      <id>nuruhdyh@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Mutmainah (2131127802)</item>
+  </corp_creators>
+  <title>IMPLEMENTASI BLUE AND GREEN ECONOMY SYARI'AH DALAM PENGEMBANGAN UMKN PEMUDA BANCARA DI KELURAHAN BANCARAN KECAMATAN BANGKALAN KABUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <abstract>Hidayah, Nurul. 2025. NIM: 11629210067.Implementasi blue and green economy syari’ah&#13;
+dalam pengembangan UMKM Pemuda Bancaran di Kelurahan Bancaran Kecamatan&#13;
+Bangkalan Kabupaten Bangkalan. Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona&#13;
+Mohammad Cholil (INSYA) Bangkalan Madura. Pembimbing: Dr. Mutmainah, M.Si., M.Pd.I&#13;
+Kata kunci: blue and green economy, ekonomi syari’ah&#13;
+Penelitian ini mengkaji implementasi konsep blue and green economy berbasis syari’ah&#13;
+dalam pengembangan UMKM Pemuda Bancaran di Kelurahan Bancaran, Kecamatan Bangkalan.&#13;
+Konsep ini menggabungkan pengelolaan sumber daya laut dan darat secara berkelanjutan dengan&#13;
+prinsip ekonomi Islam yang menekankan etika, keadilan, dan keberkahan. Blue economy diwujudkan&#13;
+melalui pemanfaatan kulit kerang untuk kerajinan, sementara green economy diterapkan lewat&#13;
+pembuatan pupuk kompos dari jerami dan daun kering, serta budidaya sayuran seperti terong,&#13;
+kangkung, tomat, dan cabai. Kelurahan Bancaran memiliki potensi besar dalam hal sumber daya alam&#13;
+dan pemuda, namun masih menghadapi tantangan seperti keterbatasan modal, rendahnya pemahaman&#13;
+wirausaha berkelanjutan, dan kurangnya integrasi prinsip syari’ah dalam bisnis. Tujuan penelitian ini&#13;
+adalah untuk mengetahiu implementasi blue and green economy syari’ah dalam pengembangan&#13;
+UMKM Pemuda Bancaran di kelurahan Bancaran Kecamatan Bangkalan Kabupaten Bangkalan dan&#13;
+untuk mengetahui hambatan dan Solusi mengetahiu implementasi blue and green economy syari’ah&#13;
+dalam pengembangan UMKM Pemuda Bancaran di kelurahan Bancaran Kecamatan Bangkalan&#13;
+Kabupaten Bangkalan.&#13;
+Penelitian ini adalah penelitian kualitatif dengan pendekatan fenomonologi. Subjek&#13;
+penelitian adalah Bapak Lurah Bancaran, pengelolaan UMKM, pendamping pengembangan&#13;
+UMKM. Metode pengumpulan data dilakukan dengan observasi, wawancara, dokumentasi, analisis&#13;
+triangulasi, redaksi data, suplay data dan kesimpulan, terkait keabsahan data denagan Triangulasi,&#13;
+sumber, teknik, dan waktu.&#13;
+Penelitian ini bertujuan untuk mengkaji implementasi konsep blue and green economy&#13;
+berbasis syari’ah dalam pengembangan UMKM Pemuda di Kelurahan Bancaran, Kecamatan&#13;
+Bangkalan, Kabupaten Bangkalan. Hasil penelitian menunjukkan bahwa penerapan konsep ini&#13;
+memiliki potensi besar dalam mendorong pembangunan ekonomi lokal yang berkelanjutan, inklusif,&#13;
+dan selaras dengan nilai-nilai Islam. Melalui kolaborasi antara lembaga pendidikan, organisasi&#13;
+masyarakat, dan dukungan pemerintah, pemuda yang sebelumnya belum memiliki pekerjaan tetap&#13;
+dapat diberdayakan menjadi pelaku usaha yang kreatif, mandiri, dan peduli lingkungan. Meskipun&#13;
+dihadapkan pada berbagai hambatan seperti keterbatasan bahan baku, lahan sempit, gangguan hama,&#13;
+dan rendahnya pemahaman tentang keberlanjutan, solusi strategis berhasil diterapkan melalui&#13;
+pendekatan edukatif, pendampingan berkelanjutan, kemitraan lokal, serta pelatihan berbasis nilai spiritual dan teknis. Implementasi ini tidak hanya menguatkan ekosistem UMKM yang ramah&#13;
+lingkungan, tetapi juga mencerminkan integrasi antara prinsip syari’ah, pelestarian alam, dan&#13;
+kemandirian ekonomi. Penelitian ini merekomendasikan pengelola UMKM agar lebih aktif dalam&#13;
+mengelola sumber daya alam lokal secara bijak, sementara para pembimbing diharapkan terus&#13;
+memberikan pendampingan yang berkelanjutan dan berbasis nilai-nilai Islam. Untuk penelitian&#13;
+selanjutnya, disarankan agar memperluas kajian terkait integrasi ekonomi syari’ah dengan ekonomi&#13;
+hijau dan biru, serta mengeksplorasi peran kebijakan pemerintah dan inovasi teknologi dalam&#13;
+menciptakan ekosistem UMKM yang berkelanjutan.</abstract>
+  <date>2025-06-12</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil Bangkalan</institution>
+  <department>(S-1)</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

@@ -1,0 +1,307 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/373">
+  <eprintid>373</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9013">
+      <docid>9013</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13255">
+          <fileid>13255</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9013</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0bfd8600ac83e2f107185dfaefb7ef56</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>766265</filesize>
+          <mtime>2025-07-11 11:48:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9014">
+      <docid>9014</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13257">
+          <fileid>13257</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9014</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8387e89c7ba9bd34890688a57a2ca1ae</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>280164</filesize>
+          <mtime>2025-07-11 11:48:15</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9015">
+      <docid>9015</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13259">
+          <fileid>13259</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9015</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2f72efad43964dcf82fc258fca310a75</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>308498</filesize>
+          <mtime>2025-07-11 11:48:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9016">
+      <docid>9016</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13261">
+          <fileid>13261</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9016</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0e72c7f110083baa00a2a81caeea7a77</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>139774</filesize>
+          <mtime>2025-07-11 11:48:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9017">
+      <docid>9017</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13263">
+          <fileid>13263</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9017</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a6da388c1cffd5b0f4403e7de31684f2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>742293</filesize>
+          <mtime>2025-07-11 11:48:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9018">
+      <docid>9018</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13265">
+          <fileid>13265</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9018</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d22d45de4c2ae58efc13a607b7829f42</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>121056</filesize>
+          <mtime>2025-07-11 11:48:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9019">
+      <docid>9019</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13267">
+          <fileid>13267</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9019</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c998c73446bd63f74b8b654c3f7a5716</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>273730</filesize>
+          <mtime>2025-07-11 11:48:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/373/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>373</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>113</userid>
+  <dir>disk0/00/00/03/73</dir>
+  <datestamp>2025-07-11 12:31:57</datestamp>
+  <lastmod>2025-07-11 12:31:57</lastmod>
+  <status_changed>2025-07-11 12:31:57</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/373/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/373/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/373/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/373/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/373/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/373/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/373/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>saifulloh</family>
+        <given>saifulloh</given>
+      </name>
+      <id>saifullohchomas123@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>shohib</family>
+        <given>mubti</given>
+      </name>
+      <id>shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>munali</family>
+        <given>munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ahmad</family>
+        <given>ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>ahmad (2103058502)</item>
+  </corp_creators>
+  <title>ANALISIS PEMBERIAN REMISI PADA KASUS PEMBUNUHAN BERENCANA PERSPEKTIF HUKUM PIDANA ISLAM DAN PERATURAN MENTERI HUKUM DAN HAK ASASI MANUSIA NOMOR 7 TAHUN 2022</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>AM</item>
+    <item>AS</item>
+  </subjects>
+  <keywords>keywords: remission, al afwu, premeditated murder</keywords>
+  <abstract>Penelitian ini membahas ketentuan dan mekanisme pemberian remisi terhadap narapidana kasus pembunuhan berencana dari perspektif hukum pidana Islam dan peraturan perundang-undangan positif di Indonesia, khususnya Permenkumham Nomor 7 Tahun 2022. Adapun permasalahan yang diangkat dalam penelitian ini adalah Bagaimana ketentuan pemberian remisi pada kasus pembunuhan berencana menurut perspektif hukum pidana islam, Bagaimana mekanisme pemberian remisi pada kasus pembunuhan berencana berdasarkan peraturan menteri hukum dan hak asasi manusia nomor 7 tahun 2022 serta Bagaimana analisis perbandingan antara ketentuan pemberian remisi dalam hukum pidana islam dengan peraturan menteri hukum dan hak asasi manusia nomor 7 tahun 2022 pada kasus pembunuhan berencana.&#13;
+&#13;
+Remisi adalah pengurangan masa tahanan yang disebabkan oleh fakor tertentu. Sedangkan pembunuhan adalah suatu tindak pidana yang yang menghilangkan nyawa seseorang. Istilah remisi dalam hukum islam itu tidak ada, akan tetapi ada beberapa konsep yang mendekati, meskipun tidak pas juga dan beda teori dan pelaksanaannya. Yaitu al-afwu. Al-afwu adalah pemberian maaf oleh korban atau ahli waris korban kepada pelaku yang nanti konsekensi nya adalah membayar diyat. para ulama berbeda pandangan mengenai definisi pengampunan, apakah itu dilakukan secara sukarela atau melalui pembayaran diyat. Menurut Imam Malik dan Imam Abu Hanifah, penghilangan hak qisas dengan mengganti diyat lebih dianggap sebagai perdamaian (al-sulh) daripada pengampunan (al-‘afwu), karena menurut mereka, kewajiban qisas dalam tindak pidana yang disengaja adalah bersifat ‘aini (terikat pada pelaku itu sendiri). Mereka juga berpendapat bahwa diyat tidak wajib dibayar kecuali jika pelaku bersedia melakukannya. Oleh karena itu, apabila pengguguran qisas disertai dengan pembayaran diyat, itu dianggap sebagai perdamaian yang memerlukan kerelaan dari kedua belah pihak, bukan pengampunan. Sementara itu, menurut pandangan Imam Syafi'i dan Imam Ahmad bin Hambal, pengguguran qisas dengan ganti diyat dianggap sebagai bentuk pengampunan, bukan perdamaian. Menurut mereka, dalam kasus pembunuhan yang disengaja, pilihan antara qisas atau diyat sepenuhnya berada di tangan korban atau ahli warisnya, tanpa memerlukan persetujuan dari pelaku. Dengan demikian, penghapusan qisas melalui pembayaran diyat adalah keputusan murni dari satu pihak (yakni korban atau walinya), tanpa melibatkan persetujuan pelaku tindak pidana. &#13;
+Sedangkan peraturan yang dibahas mengenai remisi dalam pembhasan ini, adalah Permenkumham Nomor 7 Tahun 2022. Permenkumham Nomor 7 Tahun 2022 merupakan peraturan yang menetapkan pedoman hukum terkait tata cara pemberian hak-hak tertentu bagi narapidana, termasuk mereka yang terlibat dalam tindak pidana pembunuhan berencana, seperti remisi, pembebasan bersyarat, cuti menjelang bebas, dan cuti bersyarat. Secara prinsip, remisi merupakan pengurangan masa hukuman yang dapat diberikan kepada narapidana dan anak pidana yang telah memenuhi syarat tertentu. Dalam regulasi ini disebutkan bahwa hak atas remisi dapat diberikan apabila narapidana memenuhi ketentuan administratif dan substantif yang telah ditentukan. Hasil penelitian menunjukkan bahwa Dalam hukum Islam, pemberian pengampunan (remisi) bagi pelaku pembunuhan bergantung pada kesediaan pihak keluarga korban untuk memaafkan, sebagai wujud dari prinsip keadilan, rahmat, dan pemulihan sosial. Sementara dalam sistem hukum positif Indonesia, remisi diberikan berdasarkan evaluasi administratif dan substantif oleh negara, tanpa keterlibatan langsung keluarga korban. Meskipun terdapat perbedaan otoritas dan prosedur, kedua sistem hukum tersebut memiliki titik temu dalam tujuan kemanusiaan, rehabilitasi, dan transformasi perilaku narapidana.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>92</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abi al-Husain Ahmad bin Faris bin Zakariyya al-Razy, Mujmal al-Lughat, (Beirut: Dar alFikr, 1414 H/ 1994 M),&#13;
+Bustanul Ahbar Mukhtasar Nailul Autar; Terjemahan Nailul Authar; Himpunan Hadis-hadis Hukum Jilid 5, terjemah Mu‘ammal Hamidy et.al. (Surabaya: PT. Bina Ilmu, 2002),&#13;
+Abdul Qadir Audah, al-Tasyri‘ al-Jina’i al-Islamiy Muqaranan bil Qanunil Wad‘iy, Penerjemah Tim Tsalisah, Ensiklopedi Hukum Pidana Islam III, (Bogor: P.T. Kharisma Ilmu, tt&#13;
+Ahmad Warson Munawwir, Kamus Al-Munawwir Arab-Indonesia Terlengkap, (Surabaya: Pustaka Progressif, 1997),&#13;
+Abdul Aziz Dahlan (et al.)., Ensiklopedia Hukum Islam,&#13;
+Quraish Shihab, Tafsir al-Misbah: Pesan, Kesan dan Keserasian al-Qur’an, Vol. 2, (Jakarta: Lentera Hati, Cet. I, 2002),&#13;
+HR. Abu Dawud (no. 4565) dan dinilai hasan oleh Al-Albani dalam Shahih Sunan Abu Dawud&#13;
+Al-Syafi'i, Muhammad bin Idris, "Al-Umm",&#13;
+Al-Nawawi, "Al-Majmu' Syarh Al-Muhadzdzab",&#13;
+Wahbah az-Zuhaili, Tafsir al-Munir fi al-‘Aqidah wa al-Shari’ah wa al-Manhaj, Dar al-Fikr, 1991&#13;
+Departemen Agama, al-Qur’an Dan Terjemahannya,&#13;
+H.A Djazuli, Fiqih Jinayah ( Upaya Menanggulangi Kejahatan Dalam Islam )&#13;
+H.A.Ali, Terjemahan Fikih Sunnah, juz 10&#13;
+H.A Djazuli, Fiqih Jinayah ( Upaya Menanggulangi Kejahatan Dalam Islam )&#13;
+Ahmad Wardi Muslich, Hukum Pidana Islam&#13;
+Abi Isa Ibn Isa Ibn as-Saurah, Sunan Tirmizi, Juz 2&#13;
+al-Mawardi,al-Ahkam as-Sultaniyah,&#13;
+Abdul Qadir Audah, at-Tasyri' al-Jinai al-Islami,&#13;
+M. Ali Zaidan, op.cit, &#13;
+&#13;
+Eva Achjani Zulfa, op.cit, &#13;
+Peraturan Menteri Hukum dan Hak Asasi Manusia Republik Indonesia Nomor 7 Tahun 2002,&#13;
+Direktorat Jenderal Pemasyarakatan, Pedoman Teknis Pemberian Remisi, 2003.  &#13;
+Andi Hamzah, Sistem Pidana dan Pemidanaan di Indonesia, (Jakarta: Pradnya Paramita, 2019),&#13;
+Muladi dan Barda Nawawi Arief, Teori-Teori dan Kebijakan Pidana, (Bandung: Alumni, 2020),&#13;
+Dwidja Priyatno, Sistem Pelaksanaan Pidana Penjara di Indonesia, (Bandung: Refika Aditama, 2021),&#13;
+Muladi, Kapita Selekta Sistem Peradilan Pidana, Bandung: Alumni, 2005&#13;
+Barda Nawawi Arief, Masalah Penegakan Hukum dan Kebijakan Hukum Pidana, Jakarta: Prenadamedia Group, 2010&#13;
+Republik Indonesia, Undang-Undang Nomor 12 Tahun 1995 tentang Pemasyarakatan.&#13;
+Al-Ghazali, Ihya' Ulumuddin, (Beirut: Dar Al-Ma'rifah, tt.), Jilid IV.&#13;
+&#13;
+Ibn Rusyd, Bidayatul Mujtahid wa Nihayatul Muqtashid, (Kairo: Dar Al-Hadits, 2004), Jilid II, &#13;
+&#13;
+Sayyid Sabiq, Fiqh As-Sunnah, (Beirut: Dar Al-Fikr, 1983), Jilid II.&#13;
+&#13;
+Wahbah Az-Zuhaili, Al-Fiqh Al-Islami wa Adillatuhu, Jilid VI.&#13;
+&#13;
+Muhammad Abu Zahrah, Al-Jarimah wa Al-'Uqubah fi Al-Fiqh Al-Islami.&#13;
+&#13;
+Abdul Qadir Audah, At-Tasyri' Al-Jina'i Al-Islami, Jilid I.&#13;
+&#13;
+Ibn Qudamah, Al-Mughni, (Kairo: Maktabah Al-Qahirah, 1968), Jilid VIII&#13;
+Ibn Qayyim Al-Jauziyyah, Madarij Al-Salikin, Jilid I.&#13;
+Republik Indonesia, Undang-Undang Nomor 12 Tahun 1995 tentang Pemasyarakatan, Penjelasan Umum.&#13;
+&#13;
+Republik Indonesia, Peraturan Pemerintah Nomor 32 Tahun 1999 tentang Syarat dan Tata Cara Pelaksanaan Hak Warga Binaan Pemasyarakatan, Penjelasan Umum.&#13;
+Ibn Rusyd, Bidayatul Mujtahid wa Nihayatul Muqtashid, Jilid II&#13;
+Malik bin Anas, Al-Muwatta, (Abu Dhabi: Muassasah Zayed bin Sultan, 2004.&#13;
+Al-Mawardi, Al-Ahkam Al-Sultaniyyah, (Kairo: Dar Al-Hadits, 2006),&#13;
+Angga Kurniawan, "Efektivitas Pemberian Remisi terhadap Narapidana di Lembaga Pemasyarakatan", Jurnal Hukum dan Keadilan, Vol. 5, No. 2, 2021&#13;
+Eva Achjani Zulfa, "Keadilan Restoratif dan Revitalisasi Lembaga Adat di Indonesia", Jurnal Kriminologi Indonesia, Vol. 6, No. 2, 2010</referencetext>
+</eprint>

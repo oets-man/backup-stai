@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/332">
+  <eprintid>332</eprintid>
+  <rev_number>12</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7898">
+      <docid>7898</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11565">
+          <fileid>11565</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7898</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a73c1a5bed42ab176c271dd6df200ea0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>931133</filesize>
+          <mtime>2025-07-10 09:09:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7899">
+      <docid>7899</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11567">
+          <fileid>11567</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7899</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>91a02ab4a26cd9e76e9596229fd5d59a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>370459</filesize>
+          <mtime>2025-07-10 09:10:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7900">
+      <docid>7900</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11569">
+          <fileid>11569</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7900</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a5e54c339c102229b8757b4337c83829</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>647713</filesize>
+          <mtime>2025-07-10 09:10:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7901">
+      <docid>7901</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11571">
+          <fileid>11571</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7901</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>29829afd03b2fab47115b30f0e6e38b5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>354326</filesize>
+          <mtime>2025-07-10 09:10:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7902">
+      <docid>7902</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11573">
+          <fileid>11573</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7902</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fa8ddd5e7e43a2b9515eb3d65a43a13a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>608247</filesize>
+          <mtime>2025-07-10 09:10:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7903">
+      <docid>7903</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11575">
+          <fileid>11575</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7903</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d0f310884c1eb8405e279f6b90324618</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>151701</filesize>
+          <mtime>2025-07-10 09:10:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7904">
+      <docid>7904</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11577">
+          <fileid>11577</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7904</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>047280861209f3030ac4e3afa2ce1970</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2143107</filesize>
+          <mtime>2025-07-10 09:10:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/332/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>332</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>124</userid>
+  <dir>disk0/00/00/03/32</dir>
+  <lastmod>2025-07-10 09:19:00</lastmod>
+  <status_changed>2025-07-10 09:06:39</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/332/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/332/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/332/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/332/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/332/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/332/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/332/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>ABIDAH</family>
+        <given>SILQI</given>
+      </name>
+      <id>sqabd18@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>M. Rofi'i</item>
+  </corp_creators>
+  <title>استراتيجيات المعلم في حل صعوبات تعلم اللغة العربية لدى طالبة&#13;
+ دورة اللغة العربية بمعهد السلفي شيخنا محمّد خليل &#13;
+سنة الدراسية 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <abstract>ملخص البحث&#13;
+سلقي عابدة، 2025" استراتيجيات المعلم في حل صعوبات تعلم اللغة العربية لدى طالبة دورة اللغة العربية بمعهد السلفي شيخنا محمّد خليل سنة الدراسية 2024-2025" بحث علمي - قسم تعليم اللغة شيخنا محمد خليل بنكلان.&#13;
+المشرف محمد رافعي الماجستير&#13;
+كلمة الاساسية: صعوبات التعلم، استراتيجية المعلم، تعليم اللغة العربية.&#13;
+يهدف هذا البحث إلى وصف استراتيجيات المعلم في حل صعوبات تعلم اللغة العربية لدى طالبة دورة  اللغة العربية بمعهد السلفي شيخنا محمد خليل بنكلان. تُعدّ دراسة اللغة العربية ذات أهمية كبيرة في تنمية مهارات التواصل وفهم النصوص الإسلامية لدى طالبة. ومع ذلك، يواجه العديد من الطالبة صعوبات ناتجة عن عوامل داخلية مثل ضعف الثقة بالنفس، قلة الاهتمام بتعلم اللغة، وضعف الأساس المعرفي للغة العربية، بالإضافة إلى عوامل خارجية مثل قصر وقت التعلم، تفاوت مستوى الطالبات، وقلة الوسائل التعليمية.  اما منهج البحث في هذا البحث هي استخدم المنهج النوعي بالأسلوب الوصفي، وتم جمع البيانات من خلال الملاحظة، والمقابلات المعمقة مع المعلم والطالبة ومسؤول الدورة، وكذلك من خلال الوثائق. وقد اظهرت نتائج البحث أن المعلمين قد طبقوا عدة استراتيجيات لحل على تلك الصعوبات منها: الاسلوب الشخصي والفردي، استخدام الاساليب التفاعلية مثل تمثيل الأدوار والمناقشات، اقامة دروس إضافية، تنظيم الصفوف حسب المستوى او القدرة، استخدام الوسائل البسيطة في التعليم. وقد ثبت أن هذه الاستراتيجيات فعالة في زيادة تفاعل الطالبة، وتحسين فهمهم للمادة، وخلق بيئة تعليمية أكثر إيجابية.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>institut agama islam syaichona mohammad cholil</institution>
+  <department>S-1</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

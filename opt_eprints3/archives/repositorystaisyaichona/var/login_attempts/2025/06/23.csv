@@ -1,0 +1,2 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-06-23T16:14:05Z","norhayati","","180.253.166.116","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","73","80c709685c8def6798f501bad1993b27"

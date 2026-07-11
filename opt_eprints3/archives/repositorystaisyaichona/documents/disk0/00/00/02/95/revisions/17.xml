@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/295">
+  <eprintid>295</eprintid>
+  <rev_number>17</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6868">
+      <docid>6868</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9913">
+          <fileid>9913</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6868</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e44de726c5e3aeb1a8fe5ba16014de13</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1697314</filesize>
+          <mtime>2025-07-05 06:40:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6869">
+      <docid>6869</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9915">
+          <fileid>9915</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6869</objectid>
+          <filename>BAB 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4bec6bcd5a791e76513012546e8ffef1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>374350</filesize>
+          <mtime>2025-07-05 06:40:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/2/BAB%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6870">
+      <docid>6870</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9919">
+          <fileid>9919</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6870</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8453618b47fa235e39b39d8fbe3e0069</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>545909</filesize>
+          <mtime>2025-07-05 06:41:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6871">
+      <docid>6871</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9921">
+          <fileid>9921</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6871</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>54b3585e4b5bdf024ebbccdf6681eed3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>295201</filesize>
+          <mtime>2025-07-05 06:41:42</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6872">
+      <docid>6872</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9923">
+          <fileid>9923</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6872</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ab7d5a3725eb6b2d7f7f282fdd956a98</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>453901</filesize>
+          <mtime>2025-07-05 06:41:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6873">
+      <docid>6873</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9925">
+          <fileid>9925</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6873</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>12ab4453868ca0c112130296e09a9b38</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>267366</filesize>
+          <mtime>2025-07-05 06:41:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6874">
+      <docid>6874</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9927">
+          <fileid>9927</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6874</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f07a100fdc1c89e1605d74fbdbf1e6ef</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>566607</filesize>
+          <mtime>2025-07-05 06:41:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/295/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>295</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>115</userid>
+  <dir>disk0/00/00/02/95</dir>
+  <lastmod>2025-07-05 07:17:28</lastmod>
+  <status_changed>2025-07-05 06:35:35</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/295/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/295/2/BAB%201.pdf|/style/images/fileicons/text.png;/id/eprint/295/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/295/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/295/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/295/6/BAB%205.pdf|/style/images/fileicons/text.png;/id/eprint/295/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ridho</family>
+        <given>Ali</given>
+      </name>
+      <id>d.azriell615@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Achmad</family>
+        <given>Achmad</given>
+      </name>
+      <id>achmad@domain.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>El Rahma</family>
+        <given>Vicky</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Vicky Izza El Rahma (2101048901)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PERAMPASAN ASET MENURUT NCB &#13;
+ASSET FORFEITURE BAGI PELAKU TINDAK PIDANA &#13;
+KORUPSI DALAM PERSPEKTIF HUKUM PIDANA &#13;
+INDONESIA DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+    <item>KD</item>
+    <item>KZ</item>
+  </subjects>
+  <keywords>Perampasan Aset, Non-Confiction Based, Korupsi, Hukum Pidana Islam</keywords>
+  <abstract>Corruption is an extraordinary crime that causes significant harm to the state and society. One of the key instruments in combating corruption is asset forfeiture, including the use of Non-Conviction Based Asset Forfeiture (NCB Asset Forfeiture), which allows the seizure of assets without a prior criminal conviction. This study aims to analyze the implementation of NCB Asset Forfeiture against perpetrators of corruption from the perspective of Indonesian criminal law and Islamic criminal law. This research employs a normative legal approach, utilizing statutory and conceptual approaches, as well as case studies of relevant jurisprudence. The legal sources include primary, secondary, and non-legal materials from both Indonesian positive law and Islamic jurisprudence (fiqh). The findings reveal that while NCB Asset Forfeiture is recognized in Indonesia through the ratification of UNCAC and specific national regulations, its application raises concerns regarding the presumption of innocence. In Islamic criminal law, asset forfeiture may be understood through the concepts of ta’zir bi akhdzil mal (disciplinary punishment through confiscation) and dlaman (compensation). However, the in rem nature of NCB, which bypasses criminal conviction, is considered inconsistent with the strict evidentiary principles and the presumption of innocence (al-bara’ah al-ashliyyah) upheld in Islamic legal doctrine. Therefore, the application of NCB Asset Forfeiture must balance substantive justice and legal certainty in both legal frameworks.&#13;
+Keywords: Corruption, Asset Forfeiture, NCB Asset Forfeiture, Indonesian Criminal Law, Islamic Criminal Law.&#13;
+&#13;
+Korupsi merupakan kejahatan luar biasa yang menimbulkan kerugian besar bagi negara dan masyarakat. Salah satu instrumen penting dalam pemberantasannya adalah melalui perampasan aset, termasuk dengan pendekatan Non-Conviction Based Asset Forfeiture (NCB Asset Forfeiture), yakni perampasan aset tanpa putusan pidana. Penelitian ini bertujuan untuk menganalisis penerapan NCB Asset Forfeiture bagi pelaku tindak pidana korupsi dalam perspektif hukum pidana Indonesia dan hukum pidana Islam. Metode penelitian yang digunakan adalah penelitian hukum normatif dengan pendekatan perundang-undangan dan pendekatan konseptual, serta analisis studi kasus yurisprudensi. Sumber hukum yang digunakan meliputi bahan hukum primer, sekunder, dan non-hukum, baik dari sistem hukum positif Indonesia maupun dari literatur fiqh Islam. Hasil penelitian menunjukkan bahwa NCB Asset Forfeiture diakui secara terbatas dalam sistem hukum Indonesia melalui ratifikasi UNCAC dan sejumlah regulasi terkait, meskipun masih menghadapi tantangan terhadap asas praduga tak bersalah. Dalam hukum pidana Islam, perampasan aset dapat dianalisis melalui konsep ta’zir bi akhdzil mal dan dlaman (ganti rugi), namun konsep NCB yang bersifat in rem dan tanpa pemidanaan dinilai kurang sejalan dengan prinsip pembuktian yang ketat dan asas al-bara’ah al-ashliyyah (asas bebas tanggungan) dalam fiqh pidana Islam. Oleh karena itu, penerapan NCB Asset Forfeiture harus mempertimbangkan prinsip keadilan substantif dan kepastian hukum, baik dari sisi positif maupun syar'i.&#13;
+Kata Kunci: Korupsi, Perampasan Aset, NCB Asset Forfeiture, Hukum Pidana Indonesia, Hukum Pidana Islam</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>69</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

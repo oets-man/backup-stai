@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/290">
+  <eprintid>290</eprintid>
+  <rev_number>3</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6729">
+      <docid>6729</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9694">
+          <fileid>9694</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6729</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b892b05dd0ffb001b6d7a361fbcce292</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>735765</filesize>
+          <mtime>2025-07-04 14:07:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/290/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>290</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>106</userid>
+  <dir>disk0/00/00/02/90</dir>
+  <lastmod>2025-07-04 14:07:58</lastmod>
+  <status_changed>2025-07-04 14:07:19</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/290/1/PENDAHULUAN.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/365">
+  <eprintid>365</eprintid>
+  <rev_number>24</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8784">
+      <docid>8784</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12807">
+          <fileid>12807</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8784</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>50c739370862e9eb99532db4a75b65f9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1182583</filesize>
+          <mtime>2025-07-11 08:40:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/1/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>1</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8785">
+      <docid>8785</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12809">
+          <fileid>12809</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8785</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a2743396a023d0cbdbf655e082d64a63</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1418529</filesize>
+          <mtime>2025-07-11 08:40:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/2/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>2</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8786">
+      <docid>8786</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12813">
+          <fileid>12813</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8786</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b3ab490863b416847c57f725999ee644</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>209433</filesize>
+          <mtime>2025-07-11 08:40:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/3/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>3</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8787">
+      <docid>8787</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12818">
+          <fileid>12818</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8787</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bdeb418480e1ccd26aad89c5fef3975a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>403751</filesize>
+          <mtime>2025-07-11 08:40:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/4/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>4</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8791">
+      <docid>8791</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12825">
+          <fileid>12825</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8791</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>94dac2a2d22bb519df328f4618686b38</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>624221</filesize>
+          <mtime>2025-07-11 08:41:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/5/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>5</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8806">
+      <docid>8806</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12843">
+          <fileid>12843</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8806</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2bd0519c4cfc930b756d9c635c53a602</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>596046</filesize>
+          <mtime>2025-07-11 08:41:24</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/6/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>6</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8809">
+      <docid>8809</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12849">
+          <fileid>12849</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8809</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ba91312e603c09816b877c6cb6e22929</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>190011</filesize>
+          <mtime>2025-07-11 08:41:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/365/7/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>365</eprintid>
+      <pos>7</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>112</userid>
+  <dir>disk0/00/00/03/65</dir>
+  <lastmod>2025-07-11 08:53:59</lastmod>
+  <status_changed>2025-07-11 08:40:00</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/365/2/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/365/3/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/365/4/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/365/5/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/365/6/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/365/7/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/365/1/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>-</family>
+        <given>Mahfud</given>
+      </name>
+      <id>www.mahfudpelok@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Indri Paramithasar M.M  (2113058704)</item>
+  </corp_creators>
+  <title>KELAYAKAN PRODUK SIAGA BMT NU JAWA TIMUR CABANG KLAMPIS KABUPATEN BANGKALAN PERSPEKTIF EKONOMI SYARIAH</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HC</item>
+  </subjects>
+  <divisions>
+    <item>sch_mat</item>
+  </divisions>
+  <keywords>Kelayakan Produk, SIAGA, BMT NU, Akad Musyarakah, Ekonomi Syariah</keywords>
+  <abstract>Penelitian ini bertujuan untuk menganalisis kelayakan produk SIAGA (Simpanan dan Pembiayaan Anggota) yang diterapkan oleh BMT NU Jawa Timur Cabang Klampis dalam perspektif ekonomi syariah. Tiga fokus utama dalam penelitian ini meliputi strategi pemasaran, prinsip syariah yang digunakan, serta dampaknya terhadap keuangan anggota dan pembangunan ekonomi umat.&#13;
+Penelitian ini menggunakan pendekatan kualitatif dengan teknik pengumpulan data melalui wawancara, observasi, dan dokumentasi. Sumber data yang dapat memberikan informasi terkait permasalahan yang akan diteliti adalah Ketua Cabang BMT NU, Karyawan, Nasabah. &#13;
+Hasil penelitian menunjukkan bahwa strategi pemasaran produk SIAGA dilakukan secara langsung dan berbasis komunitas melalui kegiatan sosial, edukasi keuangan syariah, serta pemanfaatan media digital. Dari sisi prinsip syariah, produk ini menggunakan akad musyarakah, yaitu kerja sama modal antara BMT dan anggota, dengan pembagian hasil yang transparan, tanpa unsur riba, maysir, maupun gharar. Seluruh proses dilakukan dengan menjunjung tinggi nilai-nilai keadilan dan amanah. Adapun dampak dari produk SIAGA sangat signifikan, yaitu meningkatkan akses pembiayaan syariah bagi pelaku usaha mikro dan kecil, memperkuat kondisi keuangan anggota, serta mendorong perputaran ekonomi masyarakat Klampis. Berdasarkan temuan tersebut, produk SIAGA dinilai layak secara syariah dan ekonomi serta potensial untuk dikembangkan sebagai solusi keuangan mikro yang adil dan berkelanjutan bagi kesejahteraan umat.</abstract>
+  <date>2025-05-12</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>90</pages>
+  <institution>Insitut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>A, Syamsuddin, Kelayakan Produk Keuangan Mikro Syariah di Baitul Maal Wat Tamwil (BMT) NU, (Jurnal Ekonomi Islam 2015) V10(2)&#13;
+Abdul goni, karyawan BMT NU cabang klampis, wawancara langsung (03 mei 2025)&#13;
+Alfabeta, Metode Penelitian Kuantitatif, Kualitatif, dan RandD, (Bandung 2017)&#13;
+Arifin, M, Baitul Mal Wat Tamwil (BMT): Pembiayaan Syariah Untuk Pemberdayaan Ekonomi Umat, (Jakarta 2018)&#13;
+Arifin, Muhammad, Baitul Maal wa Tamwil: Solusi Ekonomi Umat, (Jakarta 2022)&#13;
+Departemen agama RI, al-quran dan terjemahan (QS. Al-Maidah:2)&#13;
+Erlangga, Majemen pemasaran, (jakarta 2016)&#13;
+Erlangga, Manajemen Pemasaran, (Jakarta 2020)&#13;
+Erlangga, Manajemen Pemasaran, (Jakarta 2020)&#13;
+Erlangga, Manajemen Pemasaran, (Jakarta 2020)&#13;
+H, Mardani, Studi Kelayakan Operasional dan Keuangan pada Produk Siaga di BMT NU: Pendekatan Praktik Keuangan Syariah, (Jurnal Keuangan dan Perbankan Syariah 2020), V15(2)&#13;
+Hasanah, Hasyim, Tekhnik-tekhnik Observasi, sebuah Alternatif Metode Pengumpulan Data Kualitatif Ilmu-ilmu Sosial (Jurnal at-Taqaddum, Volume 8, Nomor 1, 2016)&#13;
+Hendarwin, Erwin, Manajemen Koperasi (Sukabumi: CV Al Fath Zumar, 2014)&#13;
+I, Fitriani, F, Zahra, Peran Produk Siaga BMT NU dalam Menghadapi Krisis Ekonomi Sosial: Studi kasus di Jawa Timur, (Jurnal Ekonomi Syariah 2017), V5(1)&#13;
+Imaniyati, Sri, Neni, Asek-Aspek Hukum BMT (Bandung: PT. Citra Aditya Bakti, 2018)&#13;
+M. Syafi’i Antonio, Bank Syariah: Dari Teori ke Praktik, (Jakarta: Gema Insani, 2001), hlm. 103&#13;
+M. Syafi’i Antonio, Bank Syariah: Dari Teori ke Praktik, (Jakarta: Gema Insani, 2001), hlm. 103.&#13;
+Miftahul ulum, ketua BMT NU cabang klampis, wawancara langsung (03 mei 2025)&#13;
+Moleong, J., Lexy, Metodologi Penelitian Kualitatif (Bandung: PT Remaja Rosdakarya, 2010)&#13;
+Muhammad, Teknik Perhitungan Bagi Hasil di Bank Syariah (Yogyakarta: UII Press, 2001)&#13;
+N, Maimunah, Analisis Kelayakan Pengembangan Produk Siaga di Lembaga Keuangan Mikro Syariah: Studi kasus pada BMT NU di Jawa Tengah, (Jurnal Ekonomi dan Keuangan Islam 2018) V11(1)&#13;
+Nawawi. Metode Penelitian Fiqh dan Ekonomi Syari’ah (Malang: Madani Media, 2019)&#13;
+Penyusun, Tim, Penulisan, Karya, Pedoman, ilmiah, STAIS, Skripsi, (PPKI). Pedoman Penulisan Skripsi Program Studi Ekonomi Syariah Tahun 2023-2024 (Bangkalan: STAIS Bangkalan. 2023)&#13;
+Person, Qualitative Research Methods for the Social Sciences, (Boston 2012)&#13;
+Press, Insani, Gama, Ekonomi Islam: Teori dan Aplikasi Dalam Ekonomi Umat, (Jakarta 2017)&#13;
+Publications, Sage, Research Design: Qualitative, Quantitative, and Mixed Methods Approaches, (Thousand Oaks, CA Edisi Ke-4)&#13;
+Ridwan, Muhammad, Manajemen Baitul Maal Wat Tamwil (Yogyakarta: UII Press, 2004)&#13;
+Rosdakarya, Remaja, Metodologi Penelitian Kualitatif (Edisi Revisi), (Bandung 2017),&#13;
+Rosdakarya, Remaja, Metodologi Penelitian Kualitatif (Edisi Revisi). (Bandung 2017).&#13;
+Rosdakarya, Remaja, Metodologi Penelitian Kualitatif, (Edisi REvisi), (Bandung 2017)&#13;
+Setiadi, Purnomo dan Akbar, Umar, Husaini, Metodologi Penelitian Sosial, (Jakarta: PT Bumi Aksara, 2000)&#13;
+Sugiyono. Metode Penelitian Kantitatif, Kualitatif dan R &amp; D. Bandung (Alfabeta, 2019)&#13;
+Suharsimi, Arikunto. Prosedur Penelitian Suatu Pendekatan Praktek (Jakarta: PT Rineka Cipta, 2010)&#13;
+Syafnidawanty, Penelitian Kualitatif (Tanggerang: Universitas Raharja, 2020)&#13;
+Tim Pedoman Skripsi Prodi Ekonomi Syariah STAIS Bangkalan 2024&#13;
+Tim Pedoman Skripsi Prodi Ekonomi Syariah STAIS Bangkalan 2024&#13;
+Wijaya, Hendra, manajemen kelayakan produk (Jakarta,2020)&#13;
+Wiley, manajemen proyek, (New York 2017)&#13;
+Wiley, Manajemen Proyek, (New York 2017)&#13;
+Yanti, Riska, produk dan akad baitul wat tamwil (makassar 2021)&#13;
+zaki, Ahmad, Konsep, Implementasi, dan Tantangan (Yogyakarta 2019)</referencetext>
+</eprint>

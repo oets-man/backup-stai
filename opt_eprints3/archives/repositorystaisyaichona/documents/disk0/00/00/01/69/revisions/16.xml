@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/169">
+  <eprintid>169</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3703">
+      <docid>3703</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5291">
+          <fileid>5291</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3703</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4fae422ff6761e7b1cd02e950f71263d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1935482</filesize>
+          <mtime>2025-06-11 07:50:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3704">
+      <docid>3704</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5293">
+          <fileid>5293</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3704</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2ba888731d6b162b64c85375d83696fe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>406024</filesize>
+          <mtime>2025-06-11 07:50:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3705">
+      <docid>3705</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5295">
+          <fileid>5295</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3705</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5031f3e6cd84c33d7b10e24cec0e8611</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>433795</filesize>
+          <mtime>2025-06-11 07:50:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3706">
+      <docid>3706</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5297">
+          <fileid>5297</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3706</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>86eb97665403f123a71a8d7b3e557229</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>475874</filesize>
+          <mtime>2025-06-11 07:50:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3707">
+      <docid>3707</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5299">
+          <fileid>5299</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3707</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6e37abae8854f368259770339e6c1c70</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>567575</filesize>
+          <mtime>2025-06-11 07:51:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3712">
+      <docid>3712</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5305">
+          <fileid>5305</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3712</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bebd5d73b6f32bbdcf7be426af4ffc0f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>184289</filesize>
+          <mtime>2025-06-11 07:51:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3713">
+      <docid>3713</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5307">
+          <fileid>5307</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3713</objectid>
+          <filename>LAMPIRAN SKRIPSI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0cdacc9eeaae844fed494843eb711ce5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>393269</filesize>
+          <mtime>2025-06-11 07:51:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/169/7/LAMPIRAN%20SKRIPSI.pdf</url>
+        </file>
+      </files>
+      <eprintid>169</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN SKRIPSI.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>36</userid>
+  <dir>disk0/00/00/01/69</dir>
+  <lastmod>2025-06-11 07:57:20</lastmod>
+  <status_changed>2025-06-11 07:57:20</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/169/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/169/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/169/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/169/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/169/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/169/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/169/7/LAMPIRAN%20SKRIPSI.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Faizah</family>
+        <given>Hasanatul</given>
+      </name>
+      <id>faizaamir2709@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Buhari</family>
+        <given>A. Taufiq</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Ihsan</family>
+        <given>Ihsan</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Kuswadi</family>
+        <given>Mohammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Kuswadi (887760109)</item>
+  </corp_creators>
+  <title>PENGARUH PROMOSI TERHADAP KEPUTUSAN NASABAH DALAM MEILIH TABUNGAN TARBIYAH DI BANK PEMBIYAAN RAKYAT SYARI'AH (BPRS) SPM BANGKALAN TAHUN 2024</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+    <item>HB</item>
+    <item>HC</item>
+    <item>HJ</item>
+    <item>HN</item>
+  </subjects>
+  <keywords>promosi, keputusan nasabah</keywords>
+  <abstract>Manusia sebagai makhluk hidup tentunya memiliki berbagai kebutuhan, mulai dari kebutuhan sandang, pangan, papan dan masih banyak lainnya. Agar semua kebutuhan dapat terpenuhi, inilah alasan mengapa kegiatan ekonomi terjadi. Menurut Keputusan Menteri Keuangan Republik Indonesia No. 792 tahun 1990 mengenai lembaga keuangan, lembaga keuangan itu sendiri diberi batasan sebagai badan atau lembaga yang kegiatannya di bidang keuangan, menghimpun dan menyalurkan dana kepada masyarakat tertentu untuk membiayai investasi perusahaan. Meskipun pendanaan investasi bisnis diprioritaskan di bawah aturan ini, operasi pembiayaan lembaga keuangan dapat juga digunakan untuk konsumsi, distribusi produk dan jasa, dan tujuan lainnya. Salah satu lembaga keuangan berbasis syari’ah yang akan dibahas dalam penelitian ini adalah Bank Pembiayaan Rakyat Syari’ah (BPRS).&#13;
+&#13;
+		    Desain penelitian pada penelitian ini menggunakan pendekatan kuantitatif, yakni pendekatan yang memungkinkan pencatatan berupa angka dalam hasil penelitian, dengan meneliti populasi atau sampel tertentu. Pola penelitian yang digunakan pada penelitian ini adalah korelasi kausalitas, dimana di dalamnya berisi analisis pengaruh antara 2 variabel atau lebih. Pendekatan kuantitatif pada penelitian ini menggunakan metode survei. Responden pada penelitian ini adalah nasabah tabungan tarbiyah pada Bank Pembiayaan Rakyat Syari’ah SPM Bangkalan, dengan jumlah 33 orang.&#13;
+ &#13;
+		     Hasil penelitian mengenai pengaruh promosi terhadap keputusan nasabah yang dianalisis menggunakan program IBM SPSS statistic versi 25 diperoleh nilai t-hitung nya (9,874) lebih dari t-tabel (2,040) , maka secara otomatis Ha diterima dan Ho ditolak, yang berarti bahwa variabel bebas berpengaruh terhadap variabel terikat . Sedangkan berdasar hasil uji koefisien determinasi atau R square sebesar 0,759. Maknanya, variabel bebas yang diteliti (promosi) berpengaruh terhadap variabel terikat (keputusan nasabah) pada nasabah tabungan tarbiyah BPRS SPM Bangkalan sebesar 75,9%.</abstract>
+  <date>2025</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

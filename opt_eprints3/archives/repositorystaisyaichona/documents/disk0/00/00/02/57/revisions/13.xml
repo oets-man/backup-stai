@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/257">
+  <eprintid>257</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6006">
+      <docid>6006</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8696">
+          <fileid>8696</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6006</objectid>
+          <filename>pendahuluan hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>21c57541bbdfbecae9b2eb3ea3592166</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2456592</filesize>
+          <mtime>2025-07-03 14:05:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/1/pendahuluan%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6007">
+      <docid>6007</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8698">
+          <fileid>8698</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6007</objectid>
+          <filename>bab I hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7038e0e863104ab92161641cbf3eb17f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>592647</filesize>
+          <mtime>2025-07-03 14:06:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/2/bab%20I%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab I hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6008">
+      <docid>6008</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8700">
+          <fileid>8700</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6008</objectid>
+          <filename>bab II hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6f6854755c60f7998f490c8de715f19c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>498544</filesize>
+          <mtime>2025-07-03 14:06:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/3/bab%20II%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab II hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6009">
+      <docid>6009</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8702">
+          <fileid>8702</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6009</objectid>
+          <filename>bab III hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e034114604f4cdf6096b053a981499fe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>399365</filesize>
+          <mtime>2025-07-03 14:06:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/4/bab%20III%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab III hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6010">
+      <docid>6010</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8704">
+          <fileid>8704</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6010</objectid>
+          <filename>bab IV hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>667235c621af1c88c2310b14263c1a6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455429</filesize>
+          <mtime>2025-07-03 14:07:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/5/bab%20IV%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab IV hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6011">
+      <docid>6011</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8706">
+          <fileid>8706</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6011</objectid>
+          <filename>bab V hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6df57d4d1b116e9f1e60ec93a4b14220</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>306956</filesize>
+          <mtime>2025-07-03 14:07:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/6/bab%20V%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab V hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6012">
+      <docid>6012</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8708">
+          <fileid>8708</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6012</objectid>
+          <filename>lampiran hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f887a3d2602ab5adf3cc8f2015f7a855</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1903278</filesize>
+          <mtime>2025-07-03 14:07:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/7/lampiran%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran hamizah.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>101</userid>
+  <dir>disk0/00/00/02/57</dir>
+  <datestamp>2025-07-04 04:11:23</datestamp>
+  <lastmod>2025-07-04 04:11:23</lastmod>
+  <status_changed>2025-07-04 04:11:23</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/257/1/pendahuluan%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/2/bab%20I%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/3/bab%20II%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/4/bab%20III%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/5/bab%20IV%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/6/bab%20V%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/7/lampiran%20hamizah.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Qomariyah</family>
+        <given>Hamizetul</given>
+      </name>
+      <id>Hamizahqomariyah@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Andriani Djakfar</family>
+        <given>Fera</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Humaidi</family>
+        <given>Humaidi</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fauzi</family>
+        <given>Nur</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Humaidi ( 2104099004 )</item>
+  </corp_creators>
+  <title>استخدام كتاب مدارِج الدروس العربية في تعليم مهارة القراءة &#13;
+لدى طلاب الصف الخامس في مدرسة مفتاح العلوم الدينية، كاتول بارات&#13;
+ سنة الدراسة ٢٠٢٤-٢٠٢٥</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>LB1501</item>
+  </subjects>
+  <abstract>تُعد مهارة القراءة من المهارات الأساسية المهمة في تعلم اللغة العربية، إلا أن كثيرًا من طلاب الصف الخامس في مدرسة مفْتاح العلوم كاتول بارات ما زالوا يواجهون صعوبة في فهم النصوص العربية. يهدف هذا البحث إلى وصف استخدام كتاب مدارج الدروس في تنمية مهارة القراءة، وتحديد الصعوبات التي يواجهها الطلاب أثناء عملية التعلم. استخدم الباحث المنهج النوعي بنوع دراسة الحالة. وتكونت عينة البحث من معلم اللغة العربية وطلاب الصف الخامس. تم جمع البيانات من خلال الملاحظة المباشرة لحصص التعلم، والمقابلات المنظمة مع المعلم والطلاب، والتوثيق كجداول الحصص، وأوراق التقييم، والصور أثناء الأنشطة. كما قام الباحث بعملية التثليث (الترييون) لضمان مصداقية البيانات. وتم تحليل البيانات من خلال تقنيات تقليص البيانات، وعرضها، ثم استخلاص النتائج. أظهرت نتائج البحث أن استخدام كتاب مدارج الدروس يتم بشكل تدريجي، بدءًا من التعرف على المفردات، وقراءة النصوص، إلى تدريبات الفهم. وقد ساعد الكتاب الطلاب على تحسين طلاقتهم وفهمهم للقراءة. أما الصعوبات التي واجهها الطلاب فتمثلت في ضعف حصيلة المفردات، وصعوبة قراءة النصوص غير المشكولة، وقلة دافعية بعض الطلاب نحو التعلم.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>public</full_text_status>
+  <pages>93</pages>
+  <institution>Institut Agama Islam Syaichona Moh Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

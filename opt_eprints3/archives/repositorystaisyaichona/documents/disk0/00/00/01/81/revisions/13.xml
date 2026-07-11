@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/181">
+  <eprintid>181</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4336">
+      <docid>4336</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6163">
+          <fileid>6163</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4336</objectid>
+          <filename>Pendahuluan...pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1a16fade87e4e2a7b0eebdd53c326cb6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>743268</filesize>
+          <mtime>2025-06-11 16:23:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/1/Pendahuluan...pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan...pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4337">
+      <docid>4337</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6165">
+          <fileid>6165</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4337</objectid>
+          <filename>BAB I..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8e0c2cac1d3ac7b62d0b8cb9a88416a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>372961</filesize>
+          <mtime>2025-06-11 16:23:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/2/BAB%20I..pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4338">
+      <docid>4338</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6167">
+          <fileid>6167</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4338</objectid>
+          <filename>BAB II..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d57624d014633046f31fcc327d8859a4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>411341</filesize>
+          <mtime>2025-06-11 16:23:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/3/BAB%20II..pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4339">
+      <docid>4339</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6169">
+          <fileid>6169</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4339</objectid>
+          <filename>BAB III...pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>416b0347a824d7d14e65915a3463d11e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>402058</filesize>
+          <mtime>2025-06-11 16:23:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/4/BAB%20III...pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III...pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4340">
+      <docid>4340</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6171">
+          <fileid>6171</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4340</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e5ef24bed607dc9371a0f475e6b06d92</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>516567</filesize>
+          <mtime>2025-06-11 16:24:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4341">
+      <docid>4341</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6173">
+          <fileid>6173</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4341</objectid>
+          <filename>BAB V..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1f1b04dd3ec28f8f6a4b79e33ff7d700</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>231493</filesize>
+          <mtime>2025-06-11 16:24:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/6/BAB%20V..pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4342">
+      <docid>4342</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6175">
+          <fileid>6175</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4342</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8eeebad9119438d8bd7ba8b767afcd72</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1417499</filesize>
+          <mtime>2025-06-11 16:24:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/181/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>181</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>54</userid>
+  <dir>disk0/00/00/01/81</dir>
+  <datestamp>2025-06-12 01:08:48</datestamp>
+  <lastmod>2025-06-12 01:08:48</lastmod>
+  <status_changed>2025-06-12 01:08:48</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/181/1/Pendahuluan...pdf|/style/images/fileicons/text.png;/id/eprint/181/2/BAB%20I..pdf|/style/images/fileicons/text.png;/id/eprint/181/3/BAB%20II..pdf|/style/images/fileicons/text.png;/id/eprint/181/4/BAB%20III...pdf|/style/images/fileicons/text.png;/id/eprint/181/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/181/6/BAB%20V..pdf|/style/images/fileicons/text.png;/id/eprint/181/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Inayah</family>
+        <given>Nurul</given>
+      </name>
+      <id>inayahnurul1799@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Humaidi (2104099004)</item>
+  </corp_creators>
+  <title>PENGARUH PEMBELAJARAN BAHASA ARAB MELALUI PODCAST TERHADAP KEMAMPUAN SISWA KELAS 7 MADRASAH TSANAWIYAH NEGERI BANGKALAN TAHUN AJARAN 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>podcast, keterampilan mendengarkan, pembelajaran bahasa arab</keywords>
+  <abstract>Kemajuan teknologi digital telah membawa perubahan besar dalam dunia pendidikan, termasuk dalam pembelajaran bahasa Arab. Salah satu inovasi yang potensial untuk meningkatkan efektivitas pembelajaran adalah penggunaan media podcast. Penelitian ini bertujuan untuk mengetahui pengaruh pembelajaran bahasa Arab melalui podcast terhadap keterampilan mendengarkan siswa kelas VII di Madrasah Tsanawiyah Negeri Bangkalan pada tahun ajaran 2024–2025. Latar belakang penelitian ini didasari oleh kenyataan bahwa banyak siswa mengalami kesulitan dalam memahami materi mendengarkan karena metode pembelajaran tradisional yang kurang menarik. Penelitian ini menggunakan pendekatan kuantitatif dengan metode eksperimen dan desain pre-test dan post-test satu kelompok. Sampel dalam penelitian ini berjumlah 32 siswa kelas VII-G yang dipilih secara purposive sampling. Instrumen yang digunakan meliputi tes keterampilan menyimak, lembar observasi, dan angket. Hasil analisis data menggunakan uji-t sampel berpasangan menunjukkan adanya perbedaan signifikan antara hasil pre-test dan post-test setelah penggunaan media podcast. Nilai rata-rata meningkat dari 18,91 menjadi 70,63. Nilai t-hitung sebesar 24,612 lebih besar dari t-tabel (2,040) dengan nilai signifikansi 0,001 &lt; 0,05, maka demikian hipotesis nol (Ho) di tolak, dan hipotesis alternative (Ha) di terima. Hal ini  menunjukkan adanya pengaruh positif dan signifikan. Dengan demikian, penggunaan podcast terbukti efektif dalam meningkatkan keterampilan mendengarkan siswa. Penelitian ini merekomendasikan penggunaan media digital interaktif seperti podcast dalam pembelajaran bahasa Arab untuk meningkatkan minat dan hasil belajar siswa.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

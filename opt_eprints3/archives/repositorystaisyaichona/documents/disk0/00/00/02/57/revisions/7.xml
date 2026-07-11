@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/257">
+  <eprintid>257</eprintid>
+  <rev_number>7</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6006">
+      <docid>6006</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8696">
+          <fileid>8696</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6006</objectid>
+          <filename>pendahuluan hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>21c57541bbdfbecae9b2eb3ea3592166</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2456592</filesize>
+          <mtime>2025-07-03 14:05:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/1/pendahuluan%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6007">
+      <docid>6007</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8698">
+          <fileid>8698</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6007</objectid>
+          <filename>bab I hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7038e0e863104ab92161641cbf3eb17f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>592647</filesize>
+          <mtime>2025-07-03 14:06:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/2/bab%20I%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab I hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6008">
+      <docid>6008</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8700">
+          <fileid>8700</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6008</objectid>
+          <filename>bab II hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6f6854755c60f7998f490c8de715f19c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>498544</filesize>
+          <mtime>2025-07-03 14:06:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/3/bab%20II%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab II hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6009">
+      <docid>6009</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8702">
+          <fileid>8702</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6009</objectid>
+          <filename>bab III hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e034114604f4cdf6096b053a981499fe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>399365</filesize>
+          <mtime>2025-07-03 14:06:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/4/bab%20III%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab III hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6010">
+      <docid>6010</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8704">
+          <fileid>8704</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6010</objectid>
+          <filename>bab IV hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>667235c621af1c88c2310b14263c1a6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455429</filesize>
+          <mtime>2025-07-03 14:07:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/5/bab%20IV%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab IV hamizah.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>101</userid>
+  <dir>disk0/00/00/02/57</dir>
+  <lastmod>2025-07-03 14:07:02</lastmod>
+  <status_changed>2025-07-03 13:58:13</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/257/1/pendahuluan%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/2/bab%20I%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/3/bab%20II%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/4/bab%20III%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/5/bab%20IV%20hamizah.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

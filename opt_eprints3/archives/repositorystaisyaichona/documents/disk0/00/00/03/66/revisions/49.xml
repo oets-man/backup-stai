@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/366">
+  <eprintid>366</eprintid>
+  <rev_number>49</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8963">
+      <docid>8963</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13170">
+          <fileid>13170</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8963</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c6f365c0447d3d5decc439a7c6dd0dad</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>885308</filesize>
+          <mtime>2025-07-11 10:23:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/366/43/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>366</eprintid>
+      <pos>43</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8965">
+      <docid>8965</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13181">
+          <fileid>13181</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8965</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>14b102fc635b35639768bad536a4f0ec</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>479038</filesize>
+          <mtime>2025-07-11 10:24:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/366/44/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>366</eprintid>
+      <pos>44</pos>
+      <placement>44</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8966">
+      <docid>8966</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13183">
+          <fileid>13183</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8966</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>28ce7edd49d990d05730aec2403bb242</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>769891</filesize>
+          <mtime>2025-07-11 10:25:08</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/366/45/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>366</eprintid>
+      <pos>45</pos>
+      <placement>45</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8967">
+      <docid>8967</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13185">
+          <fileid>13185</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8967</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bd839c97c89783aadc7a8898c2ff51be</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>362214</filesize>
+          <mtime>2025-07-11 10:25:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/366/46/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>366</eprintid>
+      <pos>46</pos>
+      <placement>46</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>82</userid>
+  <dir>disk0/00/00/03/66</dir>
+  <lastmod>2025-07-11 10:25:16</lastmod>
+  <status_changed>2025-07-11 09:44:53</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/366/43/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/366/44/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/366/45/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/366/46/BAB%20III.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Nisa'</family>
+        <given>Choirun</given>
+      </name>
+      <id>cnisa6255@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mubti</given>
+      </name>
+      <id>shohibmufti@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+      <id>ahjelly@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Ahmad (2103058502)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PENJUAL KOSMETIK ILEGAL PERSPEKTIF PASAL 197 NOMOR 36 TAHUN 2009 TENTANG KESEHATAN DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>kosmetik ilegal, Pasal 197, Hukum Pidana Islam.</keywords>
+  <abstract>Tingginya peredaran kosmetik ilegal di Indonesia menjadi persoalan serius yang berdampak pada kesehatan masyarakat dan aspek hukum. Kosmetik ilegal umumnya tidak memiliki izin edar dari Badan Pengawas Obat dan Makanan (BPOM) dan tidak melalui uji keamanan, sehingga berisiko mengandung bahan berbahaya. Masalah ini mencerminkan lemahnya pengawasan, rendahnya kepatuhan terhadap regulasi, serta kurangnya kesadaran masyarakat terhadap pentingnya legalitas produk. Penelitian ini bertujuan mengkaji bagaimana hukum positif dan hukum Islam merespons pelanggaran ini. Metode yang digunakan adalah pendekatan yuridis normatif dengan studi pustaka terhadap peraturan perundang-undangan, literatur hukum, serta kitab fikih dan referensi hukum pidana Islam. Hasil penelitian menunjukkan bahwa berdasarkan Pasal 197 Undang-Undang No. 36 Tahun 2009, pelaku yang mengedarkan kosmetik tanpa izin edar dapat dijatuhi pidana penjara paling lama 15 tahun dan denda maksimal Rp1,5 miliar. Ketentuan ini bertujuan untuk melindungi masyarakat dari produk yang tidak terjamin keamanannya. Dalam perspektif Hukum Pidana Islam, penjualan kosmetik ilegal dikategorikan sebagai perbuatan membahayakan (dharar), mengandung penipuan (gharar), dan melanggar prinsip kejujuran serta perlindungan jiwa. Sanksinya berupa ta‘zīr, yakni hukuman yang ditetapkan oleh hakim berdasarkan tingkat bahaya dan kemaslahatan.&#13;
+Kata kunci: kosmetik ilegal, Pasal 197, Hukum Pidana Islam.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>72</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <projects>
+    <item>Penelitian Hukum Normatif</item>
+  </projects>
+</eprint>

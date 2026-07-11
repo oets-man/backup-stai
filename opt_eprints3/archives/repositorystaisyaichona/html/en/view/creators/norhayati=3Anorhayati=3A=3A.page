@@ -1,0 +1,30 @@
+<div class="no_link_decor"><a href="./" alt="[up]"><img src="/style/images/multi_up.png" alt="[up]"> Up a level</img></a></div><form method="get" accept-charset="utf-8" action="/cgi/exportview">
+<div>
+  <div class="ep_export_bar">
+    <div><label for="export-format">Export as</label> <select name="format" id="export-format"><option value="Text">ASCII Citation</option><option value="BibTeX">BibTeX</option><option value="DC">Dublin Core</option><option value="EndNote">EndNote</option><option value="HTML">HTML Citation</option><option value="METS">METS</option><option value="Ids">Object IDs</option><option value="ContextObject">OpenURL ContextObject</option><option value="Refer">Refer</option><option value="RIS">Reference Manager</option></select><input name="_action_export_redir" value="Export" role="button" type="submit" class="ep_form_action_button" /><input name="view" value="creators" type="hidden" id="view" /><input name="values" value="norhayati=3Anorhayati=3A=3A" type="hidden" id="values" /></div>
+    <div> <span class="ep_search_feed"><a href="/cgi/exportview/creators/norhayati=3Anorhayati=3A=3A/Atom/norhayati=3Anorhayati=3A=3A.xml"><img src="/style/images/feed-icon-14x14.png" border="0" alt="[Atom feed]" /> Atom</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/creators/norhayati=3Anorhayati=3A=3A/RSS/norhayati=3Anorhayati=3A=3A.rss"><img src="/style/images/feed-icon-14x14.png" border="0" alt="[RSS feed]" /> RSS 1.0</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/creators/norhayati=3Anorhayati=3A=3A/RSS2/norhayati=3Anorhayati=3A=3A.xml"><img src="/style/images/feed-icon-14x14.png" border="0" alt="[RSS2 feed]" /> RSS 2.0</a></span></div>
+  </div>
+  <div>
+    <span>
+      
+    </span>
+  </div>
+</div>
+
+</form><div class="ep_view_page ep_view_page_view_creators"><div class="ep_view_group_by">Group by: <span class="ep_view_group_by_current">Item Type</span> | <a href="norhayati=3Anorhayati=3A=3A.default.html">No Grouping</a></div><div class="ep_view_jump ep_view_creators_type_jump"><div class="ep_view_jump_to">Jump to: <a href="#group_thesis">Thesis</a></div></div><div class="ep_view_blurb">Number of items: <strong>1</strong>.</div><a name="group_thesis"></a><h2>Thesis</h2><p>
+
+
+    <span class="person_name">norhayati, norhayati</span>
+  
+
+(2025)
+
+<a href="http://repository.iaisyaichona.ac.id/id/eprint/231/"><em>implementasi penjualan dengan sistem faktur dalam meningkatkan kapasitas konsumen perspektif ekonomi islam di toko buah habibie banjarmasin kalimantan selatan.</em></a>
+
+
+    Other thesis, Institut Agama Islam Syaichona Mohammad Cholil.
+  
+
+
+
+</p><div class="ep_view_timestamp">This list was generated on <strong>Wed Jul  2 18:46:44 2025 WIB</strong>.</div></div>

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/281">
+  <eprintid>281</eprintid>
+  <rev_number>4</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6517">
+      <docid>6517</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9412">
+          <fileid>9412</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6517</objectid>
+          <filename>PENDAHULUAN SKRIPSI UMMI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>19543f667cd9fe701bafce6ae8561420</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1166403</filesize>
+          <mtime>2025-07-04 12:20:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/1/PENDAHULUAN%20SKRIPSI%20UMMI.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN SKRIPSI UMMI.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6518">
+      <docid>6518</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9414">
+          <fileid>9414</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6518</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5e531dfa394302b754e3cd1fa9bc22d2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>267093</filesize>
+          <mtime>2025-07-04 12:20:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>90</userid>
+  <dir>disk0/00/00/02/81</dir>
+  <lastmod>2025-07-04 12:20:57</lastmod>
+  <status_changed>2025-07-04 12:17:06</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/281/1/PENDAHULUAN%20SKRIPSI%20UMMI.pdf|/style/images/fileicons/text.png;/id/eprint/281/2/BAB%20I.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/57">
+  <eprintid>57</eprintid>
+  <rev_number>4</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/532">
+      <docid>532</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/860">
+          <fileid>860</fileid>
+          <datasetid>document</datasetid>
+          <objectid>532</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8e85b22b3cf240d83cff11c821730380</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1342064</filesize>
+          <mtime>2025-06-03 07:42:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/533">
+      <docid>533</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/862">
+          <fileid>862</fileid>
+          <datasetid>document</datasetid>
+          <objectid>533</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>819ccd505831c1fe6cf483dbf367ea81</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>461463</filesize>
+          <mtime>2025-06-03 07:43:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/57/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>57</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>17</userid>
+  <dir>disk0/00/00/00/57</dir>
+  <lastmod>2025-06-03 07:43:28</lastmod>
+  <status_changed>2025-06-03 07:39:45</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/57/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/57/2/BAB%20I.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

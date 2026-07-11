@@ -1,0 +1,300 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/167">
+  <eprintid>167</eprintid>
+  <rev_number>26</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3805">
+      <docid>3805</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5429">
+          <fileid>5429</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3805</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a60dddc43cdddbb93b5a5f7a42259090</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1019527</filesize>
+          <mtime>2025-06-11 08:00:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3807">
+      <docid>3807</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5433">
+          <fileid>5433</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3807</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>af15cfa066c380e7d97ebcfb7768c47a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>378853</filesize>
+          <mtime>2025-06-11 08:01:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3830">
+      <docid>3830</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5459">
+          <fileid>5459</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3830</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a196acee337e86a051ffb7afd8e5a769</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>316338</filesize>
+          <mtime>2025-06-11 08:01:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3831">
+      <docid>3831</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5462">
+          <fileid>5462</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3831</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fb321ff3a7c1201059609f3830cae975</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>198130</filesize>
+          <mtime>2025-06-11 08:02:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3832">
+      <docid>3832</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5465">
+          <fileid>5465</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3832</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a8f60f55468516012047df9f6c2fe56b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>203753</filesize>
+          <mtime>2025-06-11 08:02:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3833">
+      <docid>3833</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5468">
+          <fileid>5468</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3833</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cfaa26a76d63dc4ff4dd170c761b01cb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>156821</filesize>
+          <mtime>2025-06-11 08:05:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3834">
+      <docid>3834</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5470">
+          <fileid>5470</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3834</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>35ca984662f2e001fd03acecc05e2a65</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1011613</filesize>
+          <mtime>2025-06-11 08:07:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/167/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>167</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>61</userid>
+  <dir>disk0/00/00/01/67</dir>
+  <datestamp>2025-06-11 13:27:42</datestamp>
+  <lastmod>2025-06-11 13:27:42</lastmod>
+  <status_changed>2025-06-11 13:27:42</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/167/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/167/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/167/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/167/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/167/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/167/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/167/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Rohmah</family>
+        <given>Sofiatul</given>
+      </name>
+      <id>sofiaturrohmah85@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahmat</family>
+        <given>Rahmat</given>
+      </name>
+      <id>rahmatullah.albaweany@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mardi</family>
+        <given>Moh</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mustika Argarini</family>
+        <given>Galuh</given>
+      </name>
+      <id>mustik4rin@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Galuh Mustika (2108098402)</item>
+  </corp_creators>
+  <title>PERAN QRIS DALAM  MENINGKATKAN PARTISIPASI MASYARAKAT PADA PROGRAM  ZAKAT DAN  INFAQ: NU CARE- LAZISNU MWCNU  KAMAL</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HF</item>
+  </subjects>
+  <keywords>QRIS, digitalization, community participation, NU CARE-LAZISNU</keywords>
+  <abstract>meningkatkan partisipasi masyarakat pada program zakat dan infaq yang diselenggarakan oleh NU CARE-LAZISNU MWCNU Kamal. Latar belakang penelitian ini didasarkan pada kebutuhan akan inovasi digital dalam sistem penghimpunan dana sosial keagamaan, guna menjawab tantangan era digital dan meningkatkan efisiensi serta aksesibilitas donasi.&#13;
+ Sistem pembayaran digital seperti Quick Response Code Indonesian Standard (QRIS) mulai diadopsi oleh berbagai lembaga zakat untuk meningkatkan efisiensi dan efektivitas penghimpunan dana. NU Care-LAZISNU MWCNU Kamal sebagai salah satu lembaga zakat di tingkat kecamatan, turut menerapkan QRIS dalam program-programnya. Penggunaan QRIS diharapkan dapat memberikan kemudahan bagi masyarakat dalam menyalurkan zakat dan infaq secara praktis, aman, dan real-time. Oleh karena itu, penting untuk meneliti sejauh mana implementasi QRIS dapat berperan dalam meningkatkan partisipasi masyarakat terhadap program zakat dan infaq, khususnya di lingkungan NU Care-LAZISNU MWCNU Kamal. Metode yang digunakan dalam penelitian ini adalah pendekatan kualitatif deskriptif dengan teknik pengumpulan data melalui observasi, wawancara mendalam dengan pengurus LAZISNU, serta dokumentasi aktivitas penghimpunan dana. &#13;
+&#13;
+Hasil penelitian menunjukkan bahwa penggunaan QRIS sebagai metode pembayaran digital mampu memberikan kemudahan, kecepatan, dan keamanan dalam proses transaksi zakat dan infaq. Selain itu, QRIS juga berkontribusi dalam menjangkau kalangan muda dan masyarakat yang lebih melek teknologi, sehingga terjadi peningkatan signifikan dalam jumlah donatur dan total penghimpunan dana. Penelitian ini menyimpulkan bahwa integrasi teknologi digital melalui QRIS dapat menjadi strategi efektif dalam memperluas jangkauan dan meningkatkan partisipasi masyarakat dalam program zakat dan infaq.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <pages>69</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Arli Gudion Sinaga, “Partisipasi Masyarakat Dalam Pembangunan Desa Tanjung Morawa Kecamatan Tanjung Morawa” (Skripsi, Universitas Medan Area, Medan, 2023).&#13;
+&#13;
+Arli Gudion Sinaga, “Partisipasi Masyarakat Dalam Pembangunan Desa Tanjung Morawa Kecamatan Tanjung Morawa” (Skripsi, Universitas Medan Area, Medan, 2023).&#13;
+&#13;
+Arli Gudion Sinaga, “Partisipasi Masyarakat Dalam Pembangunan Desa Tanjung Morawa Kecamatan Tanjung Morawa” (Skripsi, Universitas Medan Area, Medan, 2023).&#13;
+&#13;
+Denzin, N. K., &amp; Lincoln, Y. S. The SAGE Handbook of Qualitative Research. (Thousand Oaks, CA: Sage Publications. 2018).&#13;
+&#13;
+Fani Al Vioniata Rangkuti, “Pengaruh Persepsi Kemanfaatan QRIS dan Kemudahan QRIS Terhadap Efisiensi Pem,bayaran Digital Pada Mahasiswa Uinsu” (Skripsi, Universitas Islam Negeri Sumatera Utara, Medan,2021).&#13;
+&#13;
+HR. al-Bukhari no. 1395 dan Muslim no. 19. Redaksi di atas adalah redaksi al- Bukhari.&#13;
+&#13;
+https://quran.nu.or.id/al-baqarah/273 diakses pada 29 desember 2024, jam 21.38 wib.&#13;
+&#13;
+Isma Syahidatus Salamah “ Analisis Penggunaan QRIS Pada Peningkatan Penjualan Produk UMKM di Keluran Iringmulyo Kecamatan Metro Timur Kota Metro”(Institut Agama Islam Negeri Metro,2024).&#13;
+&#13;
+Jefry Tarantang, Annisa Awwaliyah, dkk. “Perkembangan Sistem Pembayaran Digital Pada Era Revolusi Industri 4.0 Di Indonesia”. Jurnal Al Qardh, Vol. 4, 2019.&#13;
+&#13;
+John Doe, Partisipasi dalam Pembangunan (Jakarta: Pustaka Rakyat, 2018).&#13;
+&#13;
+John Smith, Empirical Research Methods (London: Research Publications, 2015). John Smith, Understanding Participation (New York: Academic Press, 2020).&#13;
+ &#13;
+&#13;
+Kiki Saputra, “ Efektifitas Penggunaan QRIS Untuk Pembayaran Digital Pada Dosen ASN IAIN Curup” (Institut Agama Islam Negeri Curup, Curup, 2023).&#13;
+&#13;
+Nur Zikraaini, “Mekanisme Penyaluran Dana Zakat, Infaq dan Sedekah Pada Bank Syariah Mandiri KCP Kota Palopo”(Skripsi, Institut Agama Islam Negeri, Palopo, 2029),&#13;
+&#13;
+Paramitha dan Kusumaningtyas, "Kelebihan dan Kekurangan QRIS dalam Pembayaran Non Tunai", Jurnal Teknologi dan Ekonomi Digital, 5, no. 2 (Agustus 2020): &#13;
+&#13;
+Paramitha dan Kusumaningtyas, "Penyalahgunaan QRIS dalam Pembayaran Digital", Jurnal Teknologi Keamanan Digital, 8, no. 1 (Januari 2025): 45-47&#13;
+&#13;
+Sugiyono, Meteode Peneelitian Kuantitatif, Kualitatif dan R&amp;D Bandung: Alfabeta, 2019. &#13;
+&#13;
+Suhendar, “Partisipasi Masyarakat Dalam Program PNPM Mandiri” (Skripsi, Universitas Sultan Agung Tirtayasa, Serang,2012)&#13;
+&#13;
+Supriana Anggreiny, “Strategi Penghimpunan Zis (Zakat, Infaq dan Sedekah) Melalui Digital QRIS di Lazisnu Provinsi Kalimantan Tengah” (Skirpsi, IAIN Palangkaraya, Kalimantan Tengah, 2021).&#13;
+&#13;
+Syamsudin, “Tingkat Partisipasi Masyarakat Dalam Penyusunan Dokumen RPJM Desa Berdasarkan Wilayah Dusun Di Desa Kertosono Kecamatan Banyuurip Kabupaten Purworejo,” Jurnal Enersia Publika Vol. 6, No.2 (Desember,2022):&#13;
+&#13;
+file:///C:/Users/Lenovo/Downloads/syamsuddin,+Tingkat+Partisipasi+Masy arakat+Dalam+Penyusunan+Dokumen+Rpjm+Desa+Berdasarkan+Wilayah&#13;
++Dusun+Di+Desa+Kertosono+Kecamatan+Ban.pdf&#13;
+&#13;
+Tika Widiya Astuti dkk, Handbook Wakaf Amerta (Surabaya: Airlangga University Press, 2019)&#13;
+&#13;
+Zukihri abdussomad, “metode penelitian kualitatif” Syakir media press, diakses dari https://books.google.co.id/2021/12/metodepenelitiankualitatif.html. Pada tanggal 12 januari 2024.</referencetext>
+</eprint>

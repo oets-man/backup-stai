@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/440">
+  <eprintid>440</eprintid>
+  <rev_number>18</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10525">
+      <docid>10525</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15571">
+          <fileid>15571</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10525</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ee6466d85e114905c6e92e0df065ce07</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>547240</filesize>
+          <mtime>2025-09-11 05:06:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10526">
+      <docid>10526</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15573">
+          <fileid>15573</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10526</objectid>
+          <filename>الباب الأو1[1].pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>05c1314709a899f5807cf96042ea8b1f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>281470</filesize>
+          <mtime>2025-09-11 05:06:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/2/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D9%881%5B1%5D.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>الباب الأو1[1].pdf</main>
+      <content>other</content>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10527">
+      <docid>10527</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15575">
+          <fileid>15575</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10527</objectid>
+          <filename>الباب الثاني[1].pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f0393e485cf1aaf3fda003767726722f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>356321</filesize>
+          <mtime>2025-09-11 05:09:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/3/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%5B1%5D.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>الباب الثاني[1].pdf</main>
+      <content>other</content>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10528">
+      <docid>10528</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15577">
+          <fileid>15577</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10528</objectid>
+          <filename>الباب الثالث[1].pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ff0edc81dd988eb56bbb316932ebcecd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>348115</filesize>
+          <mtime>2025-09-11 05:10:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/4/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%5B1%5D.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>الباب الثالث[1].pdf</main>
+      <content>other</content>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10529">
+      <docid>10529</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15579">
+          <fileid>15579</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10529</objectid>
+          <filename>الباب الرابع.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ab1f5ab948d2c73b3e6e60fc99b3a0d6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>596853</filesize>
+          <mtime>2025-09-11 05:10:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/5/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>الباب الرابع.pdf</main>
+      <content>other</content>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10530">
+      <docid>10530</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15581">
+          <fileid>15581</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10530</objectid>
+          <filename>الباب الخامس[1].pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5b7fd9450647485c49b6613afcd00fa4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>185306</filesize>
+          <mtime>2025-09-11 05:11:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/6/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%5B1%5D.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>الباب الخامس[1].pdf</main>
+      <content>other</content>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10531">
+      <docid>10531</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15583">
+          <fileid>15583</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10531</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c04168ab6dfcd77ea5b986a202f5f68e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1054840</filesize>
+          <mtime>2025-09-11 05:11:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/440/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>440</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>other</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+      <content>other</content>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>141</userid>
+  <dir>disk0/00/00/04/40</dir>
+  <lastmod>2025-09-11 05:15:27</lastmod>
+  <status_changed>2025-09-11 05:04:37</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/other.png;/id/eprint/440/1/pendahuluan.pdf|/style/images/fileicons/other.png;/id/eprint/440/2/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D9%881%5B1%5D.pdf|/style/images/fileicons/other.png;/id/eprint/440/3/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%5B1%5D.pdf|/style/images/fileicons/other.png;/id/eprint/440/4/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%5B1%5D.pdf|/style/images/fileicons/other.png;/id/eprint/440/5/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9.pdf|/style/images/fileicons/other.png;/id/eprint/440/6/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%5B1%5D.pdf|/style/images/fileicons/other.png;/id/eprint/440/7/lampiran.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

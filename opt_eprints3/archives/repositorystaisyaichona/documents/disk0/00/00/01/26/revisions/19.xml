@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/126">
+  <eprintid>126</eprintid>
+  <rev_number>19</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2490">
+      <docid>2490</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3571">
+          <fileid>3571</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2490</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2ba888731d6b162b64c85375d83696fe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>406024</filesize>
+          <mtime>2025-06-10 09:00:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2491">
+      <docid>2491</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3574">
+          <fileid>3574</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2491</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5027fc0dec1bbdba4715eeaa77d20a7a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>434523</filesize>
+          <mtime>2025-06-10 09:00:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2493">
+      <docid>2493</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3578">
+          <fileid>3578</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2493</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c978c8396ea9d685f32f838a908e8be1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>475735</filesize>
+          <mtime>2025-06-10 09:00:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2494">
+      <docid>2494</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3580">
+          <fileid>3580</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2494</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>667b1afbd8ae0f9050683882c89f1af2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>567543</filesize>
+          <mtime>2025-06-10 09:00:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2495">
+      <docid>2495</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3582">
+          <fileid>3582</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2495</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bebd5d73b6f32bbdcf7be426af4ffc0f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>184289</filesize>
+          <mtime>2025-06-10 09:00:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2501">
+      <docid>2501</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3589">
+          <fileid>3589</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2501</objectid>
+          <filename>LAMPIRAN SKRIPSI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0cdacc9eeaae844fed494843eb711ce5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>393269</filesize>
+          <mtime>2025-06-10 09:01:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/7/LAMPIRAN%20SKRIPSI.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN SKRIPSI.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3606">
+      <docid>3606</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5151">
+          <fileid>5151</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3606</objectid>
+          <filename>LAMPIRAN SKRIPSI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0cdacc9eeaae844fed494843eb711ce5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>393269</filesize>
+          <mtime>2025-06-11 07:30:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/126/43/LAMPIRAN%20SKRIPSI.pdf</url>
+        </file>
+      </files>
+      <eprintid>126</eprintid>
+      <pos>43</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN SKRIPSI.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>36</userid>
+  <dir>disk0/00/00/01/26</dir>
+  <lastmod>2025-06-11 07:41:15</lastmod>
+  <status_changed>2025-06-11 07:31:04</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/126/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/126/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/126/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/126/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/126/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/126/7/LAMPIRAN%20SKRIPSI.pdf|/style/images/fileicons/text.png;/id/eprint/126/43/LAMPIRAN%20SKRIPSI.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Faizah</family>
+        <given>Hasanatul Faizah</given>
+      </name>
+      <id>faizaamir2709@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Buhari</family>
+        <given>A. Taufiq</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ihsan</family>
+        <given>Ihsan</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Kuswadi</family>
+        <given>Mohammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Kuswadi (887760109)</item>
+  </corp_creators>
+  <title>Pengaruh keputusan nasabah dalam memilih tabungan tarbiyah di Bank Pembiayaan Rakyat Syari'ah (BPRS) SPM Bangkalan Tahun 2024</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+    <item>HJ</item>
+  </subjects>
+  <keywords>promosi, keputusan nasabah</keywords>
+  <abstract>Manusia sebagai makhluk hidup tentunya memiliki berbagai kebutuhan, mulai dari kebutuhan sandang, pangan, papan dan masih banyak lainnya. Agar semua kebutuhan dapat terpenuhi, inilah alasan mengapa kegiatan ekonomi terjadi. Menurut Keputusan Menteri Keuangan Republik Indonesia No. 792 tahun 1990 mengenai lembaga keuangan, lembaga keuangan itu sendiri diberi batasan sebagai badan atau lembaga yang kegiatannya di bidang keuangan, menghimpun dan menyalurkan dana kepada masyarakat tertentu untuk membiayai investasi perusahaan. Meskipun pendanaan investasi bisnis diprioritaskan di bawah aturan ini, operasi pembiayaan lembaga keuangan dapat juga digunakan untuk konsumsi, distribusi produk dan jasa, dan tujuan lainnya. Salah satu lembaga keuangan berbasis syari’ah yang akan dibahas dalam penelitian ini adalah Bank Pembiayaan Rakyat Syari’ah (BPRS).&#13;
+&#13;
+		    Desain penelitian pada penelitian ini menggunakan pendekatan kuantitatif, yakni pendekatan yang memungkinkan pencatatan berupa angka dalam hasil penelitian, dengan meneliti populasi atau sampel tertentu. Pola penelitian yang digunakan pada penelitian ini adalah korelasi kausalitas, dimana di dalamnya berisi analisis pengaruh antara 2 variabel atau lebih. Pendekatan kuantitatif pada penelitian ini menggunakan metode survei. Responden pada penelitian ini adalah nasabah tabungan tarbiyah pada Bank Pembiayaan Rakyat Syari’ah SPM Bangkalan, dengan jumlah 33 orang.&#13;
+ &#13;
+		     Hasil penelitian mengenai pengaruh promosi terhadap keputusan nasabah yang dianalisis menggunakan program IBM SPSS statistic versi 25 diperoleh nilai t-hitung nya (9,874) lebih dari t-tabel (2,040) , maka secara otomatis Ha diterima dan Ho ditolak, yang berarti bahwa variabel bebas berpengaruh terhadap variabel terikat . Sedangkan berdasar hasil uji koefisien determinasi atau R square sebesar 0,759. Maknanya, variabel bebas yang diteliti (promosi) berpengaruh terhadap variabel terikat (keputusan nasabah) pada nasabah tabungan tarbiyah BPRS SPM Bangkalan sebesar 75,9%.</abstract>
+  <date>2025-06-10</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Agustina, Rizki Nasution. Analisis Pengaruh Faktor-Faktor Keputusan Konsumen Menggunakan Jasa Delivery PT. Pos Indonesia Kayulaut Penyabungan Selatan. Skripsi, Universitas Islam Negeri Sumatera Selatan, Medan, 2017.”&#13;
+&#13;
+“Ali Hasan, Marketing dan Bank Syari’ah. Bogor: Galia Indonesia, 2010.&#13;
+”&#13;
+“Badan Pusat Statistik Mei 2024. Tentang Data Terbaru Jumlah Muslim di Indonesia. Samarinda: Badan Pusat Statistik Kota Samarinda, 2024.&#13;
+”&#13;
+“Bella, Sinta, Moh.Faizal, Fadilla. Pengaruh Promosi Dan Kualitas Pelayanan Terhadap Minat Menabung Di Bank Syari’ah Indonesia (BSI) KC Palembang Demang. Jurnal Ilmiyah Mahasiswa Perbankan Syari’ah, Vol. 3, No.1, 2023.&#13;
+&#13;
+Bukhori, Imam dan Muslim.“hukum muamalah”. diakses dari https://almanhaj.or.id /4319-kaidah-ke-50-hukum-asal-muamalah-adalah-halal-kecuali-ada-dalil-yang-melarangnya-2.html”. 	Pada tanggal 30 April.&#13;
+&#13;
+Departemen Agama, Al-Qur’an dan Terjemahannya. Surabaya: Pesantren Al-Qur’an Nurul Falah,2014.&#13;
+Dwi, Candra. Jumlah Muslim Indonesia Menempati Urutan Keberapa di Dunia. 2024. https://www.cnbcindonesia.com/research/20240310150636-128-521083 /10-negara-dengan-umat-muslim-terbanyak-di-dunia-ri-nomorberapa#:~: text= Melansir%20dari%20data%20World% 20Population,Indonesia%20yang%20 memeluk%20agama%20Islam.diakses tanggal 24 September 2024.&#13;
+Endang Sri Wahyuni, Pengaruh Lokasi dan Kualitas Pelayanan Terhadap Keputusan Nasabah Menabung di Bank Syari’ah. Skripsi, Universitas Islam Negeri Ponorogo, Ponorogo, 2019.&#13;
+&#13;
+Dewi , Gemala. Aspek-aspek Hukum Dalam Perbankan &amp; Perasuransian Syari’ah di Indonesia. Jakarta: Prenada Media, 2004.&#13;
+&#13;
+Hardani, dkk. Metode Penelitian Kualitatif dan Kuantitatif. Yogyakarta : CV. Pustaka Ilmu. 2020.&#13;
+Indrawan, dkk. Metodologi Penelitian : Kualitatif,Kuantitatif dan Campuran Untuk Manajemen, Pembangunan dan Pendidikan. Bandung : PT.Refika Aditama, 2016.&#13;
+Iranita, Peranan Faktor Promosi Dalam Memasarkan Produk Terhadap Perilaku Pembelian Online Di Masa Pandemi Covid-19. Jurnal Bahtera Inovasi,Vol.4 No. 1, 2020, 27. &#13;
+&#13;
+Ismail, Abu Muslim Al-Atsari. Hadits mengenai Sumpah Palsu. https://almanhaj. or.id/6367-sumpah-dusta-sebab-masuk-neraka.html.Pada tanggal 28 September 2024&#13;
+J, Nugroho Setiadi, Perilaku Konsumen . Jakarta : Kencana. 2003.&#13;
+“Kotler, Philip dan Kevin Lane Keller. Manajemen Marketing, edisi 15. Jakarta : Erlangga. 2016.&#13;
+&#13;
+Kotler, Philip dan Kevin Lane Keller. Manajemen Marketing, edisi 13. Jakarta : Erlangga. 2008.&#13;
+Kotler, Philip dan Kevin Lane Keller. Manajemen Marketing, edisi 4. Jakarta : Erlangga. 2019.&#13;
+Kotler, Philip  dan Gary Amstrong, Prinsip-prinsip Pemasaran Edisi 3 Jilid 1. Jakarta: Erlangga, 1997&#13;
+&#13;
+Lisdiana. Tinjauan Hukum Islam Tentang Promosi Dengan Menggunakan Hadiah. Skripsi, Universitas Islam Negeri Raden Intan Lampung, Lampung, 2018.&#13;
+Menabung Di Bank Syari’ah Indonesia (BSI) KC Palembang Demang. Jurnal Ilmiyah Mahasiswa Perbankan Syari’ah, Vol. 3, No.1, 2023. &#13;
+&#13;
+Narbuko, Cholid &amp; H. Abu Achmadi. Metodologi Penelitian. Jakarta : Bumi Aksara. 2018. &#13;
+Siregar dkk. Metode Penelitian Kuantitatif Dilengkapi Perbandingan Perhitungan Manual dan SPSS. Jakarta : PT. Fajar Interpratama Mandiri. 2018.&#13;
+Sugiyono. Metode Penelitian Kualitatif Kuantitatif R&amp;D. Bandung : Alfabeta 2019. &#13;
+&#13;
+Sugiyono. Metode Penelitian Kualitatif Kuantitatif R&amp;D. Bandung : Alfabeta. 2015.&#13;
+Sunardi, Anita Primastiwi. Bisnis Pengantar (Konsep,Strategi dan Kasus). Yogyakarta : CAPS. 2022.&#13;
+Suryani, Hendriyani. Metode Riset Kuatitatif. Teori dan Aplikasi Pada Penelitian Bidang Manajemen dan Ekonomi Islam. Jakarta : Prenadamedia Grup. 2015.&#13;
+&#13;
+Syadam, Muhammad Wiro Aji, Pengaruh Promosi, Kualitas Produk, Harga dan Kualitas Pelayanan terhadap Keputusan Pembelian Konsumen di Deliwafa Store Gresik Ditinjau Menurut Perspektif Islam.Skripsi, Universitas Internasional Semen Indonesia, Gresik, 2023.&#13;
+Syahputra Rizqi, Strategi  Pemasaran Dalam Al-Qur’an Tentang Promosi Penjualan.Jurnal Ecobisma, Vol.6, No. 2, 2019.&#13;
+&#13;
+Tasruddin, Ramsiah. Strategi Periklanan yang Efektif. Jurnal Al-Khitabah, Vol.2, No. 1, 2015.”&#13;
+&#13;
+Tim PPKI LP2M STAIS (2024). Pedoman Penulisan Skripsi Prodi Ekonomi Syari’ah. Bangkalan: STAIS Bangkalan Press, 2024.&#13;
+&#13;
+Tri, Desi Astuti. Pengaruh Pengetahuan Dan Reputasi Terhadap Keputusan Nasabah Menggunakan Bank Syari’ah.Skripsi, Universitas Islam Negeri Ar-Raniry, Banda Aceh, 2020.</referencetext>
+</eprint>

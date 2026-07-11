@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/238">
+  <eprintid>238</eprintid>
+  <rev_number>32</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5567">
+      <docid>5567</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7955">
+          <fileid>7955</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5567</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5dc3f7660ab8474a11b2ddcfd0d3cf83</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1615608</filesize>
+          <mtime>2025-06-30 13:32:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5568">
+      <docid>5568</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7957">
+          <fileid>7957</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5568</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>785f197d063b9a181e3c0826cbdc34f1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>333209</filesize>
+          <mtime>2025-06-30 13:33:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5570">
+      <docid>5570</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7961">
+          <fileid>7961</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5570</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>30eb5638b6a6f84da32f68c17d6158f9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>317730</filesize>
+          <mtime>2025-06-30 13:33:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>4</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5571">
+      <docid>5571</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7963">
+          <fileid>7963</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5571</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>09a0f296c010bd8de1005185aac7e3c2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>546436</filesize>
+          <mtime>2025-06-30 13:33:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>5</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5572">
+      <docid>5572</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7965">
+          <fileid>7965</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5572</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2b01cca38925c0e1b718fb2b91c44f04</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>299790</filesize>
+          <mtime>2025-06-30 13:34:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5573">
+      <docid>5573</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7967">
+          <fileid>7967</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5573</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9fe8372db2fcd1c529a1d4c3ec00ce32</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1468508</filesize>
+          <mtime>2025-06-30 13:34:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>7</pos>
+      <placement>49</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6339">
+      <docid>6339</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9156">
+          <fileid>9156</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6339</objectid>
+          <filename>BAB II..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>eaccbbeb0874438835b218efb5af2522</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>530428</filesize>
+          <mtime>2025-07-04 06:08:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/43/BAB%20II..pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>43</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7651">
+      <docid>7651</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11111">
+          <fileid>11111</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7651</objectid>
+          <filename>2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fadfb8f90f3df36438305bc989e4be5b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>530877</filesize>
+          <mtime>2025-07-10 04:16:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/238/49/2.pdf</url>
+        </file>
+      </files>
+      <eprintid>238</eprintid>
+      <pos>49</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>2.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>71</userid>
+  <dir>disk0/00/00/02/38</dir>
+  <lastmod>2025-07-10 04:16:25</lastmod>
+  <status_changed>2025-07-09 13:53:03</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/238/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/238/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/238/43/BAB%20II..pdf|/style/images/fileicons/text.png;/id/eprint/238/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/238/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/238/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/238/49/2.pdf|/style/images/fileicons/text.png;/id/eprint/238/7/lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Mutmainah</family>
+        <given>mut</given>
+      </name>
+      <id>pyorikoo@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>H.Moh Mardi (2102038302)</item>
+  </corp_creators>
+  <title>IMPLEMENTASI JUAL BELI SISTEM DROPSHIPPING DALAM PERSPEKTIF EKONOMI ISLAM DI TOKO ONLINE DEEJA COLLECTION DESA MASARAN KECAMATAN BANYUATES KABUPATEN SAMPANG</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HG</item>
+  </subjects>
+  <abstract>Mutmainah.2025.NIM:11926210059.Implementasi Jual Beli Sistem Dropshipping Dalam Perspektif  Ekonomi Islam Di Toko Online Deeja Collection Desa Masdaran Kecamatan Banyuates Kabupaten Sampang. Fakultas Hukum dan Syari’ah Program Studi Ekonomi Syari’ah Institut Agama Islam Syaichona Moh Cholil (INSYA) Bangkalan Madura. Pembimbing: H. Moh Mardi, M.H&#13;
+&#13;
+&#13;
+Kata kunci: jual beli online, sistem dropshipping, perspektif ekonomi islam&#13;
+&#13;
+&#13;
+    	Latar belakang penelitian ini didasarkan pada semakin pesatnya perkembangan model bisnis dropshipping di Indonesia. Jual beli merupakan aktivitas pertukaran antara dua pihak yang melibatkan penyerahan barang dengan imbalan tertentu, yang dilaksanakan sesuai dengan ketentuan atau akad yang telah disepakati. Salah satu syarat sah dalam jual beli adalah kejelasan spesifikasi barang yang diperjualbelikan. Adapun jual beli secara online merujuk pada transaksi perdagangan yang dilakukan melalui media elektronik dengan bantuan koneksi internet. Kendati demikian, mekanisme pelaksanaan serta kesesuaiannya dengan prinsip-prinsip ekonomi Islam perlu dikaji secara lebih mendalam. Penelitian ini bertujuan untuk mengetahui bagaimana implementasi jual beli sistem dropshipping di toko online Deeja Collection, dan untuk mengetahui bagaimana implementasi jual beli sistem dropshipping Perspektif Ekonomi Islam di toko online Deeja Collection.&#13;
+Penelitian ini menggunakan metode kualitatif dengan. Adapun subjek dalam penelitian ini meliputi pemilik toko Deeja Collection, supplier dan konsumen. Teknik pengumpulan data dilakukan melalui observasi, wawancara, dan dokumentasi. Analisis data menggunakan deskriptif kualitatif dengan pendekatan fenomenologi.&#13;
+Penelitian ini membahas implementasi jual beli berbasis dropshipping di Toko Deeja Collection, serta analisis hukumnya berdasarkan perspektif fiqh muamalah Islam. Sistem dropshipping yang diterapkan melibatkan kerja sama antara pihak toko sebagai penyedia produk dan dropshipper sebagai perantara penjual yang memasarkan barang tanpa menyimpan stok. Mekanisme kerja meliputi promosi oleh dropshipper, pemesanan dari pelanggan, serta pengemasan dan pengiriman langsung oleh toko kepada konsumen atas nama dropshipper. Model ini dinilai efektif dan efisien, khususnya bagi pelaku usaha pemula, karena tidak membutuhkan modal besar dan memiliki risiko yang relatif rendah. Namun demikian, tantangan tetap ada, terutama terkait keterbatasan kontrol terhadap stok barang, pengiriman, dan tanggung jawab pelayanan kepada pelanggan. Dari sisi hukum Islam, model dropshipping Deeja Collection dianalisis melalui dua jenis akad, yaitu akad salam dan akad wakalah. Akad salam terjadi antara pembeli dan toko, di mana pembayaran dilakukan di muka untuk barang yang akan dikirim kemudian. Sedangkan akad wakalah terjadi antara toko dan supplier, di mana toko memberi kuasa kepada supplier untuk mengirim barang atas nama toko. Praktik dropshipping ini diperbolehkan menurut fatwa DSN-MUI No. 145/DSN-MUI/XII/2021, selama pelaksanaannya memenuhi prinsip-prinsip syariah seperti kejujuran, kejelasan akad, dan keadilan. Dengan demikian, sistem dropshipping yang diterapkan oleh Toko Deeja Collection dapat dianggap sah secara syariah apabila memenuhi ketentuan-ketentuan yang ditetapkan.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

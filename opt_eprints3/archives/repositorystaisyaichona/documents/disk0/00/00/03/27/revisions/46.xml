@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/327">
+  <eprintid>327</eprintid>
+  <rev_number>46</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7715">
+      <docid>7715</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11238">
+          <fileid>11238</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7715</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>caf0ece6288119e514cd3109aae1b81d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>386533</filesize>
+          <mtime>2025-07-10 06:39:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>2</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7723">
+      <docid>7723</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11249">
+          <fileid>11249</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7723</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>54454365d7a0df0eb6779c5373b9404a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>440754</filesize>
+          <mtime>2025-07-10 06:40:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>5</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7724">
+      <docid>7724</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11251">
+          <fileid>11251</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7724</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b6d243e30a73c128b4ca9984a757a197</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>295916</filesize>
+          <mtime>2025-07-10 06:40:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>6</pos>
+      <placement>44</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7725">
+      <docid>7725</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11253">
+          <fileid>11253</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7725</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4805eb4684990f08f623d1fe6c6865f4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1888254</filesize>
+          <mtime>2025-07-10 06:40:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>7</pos>
+      <placement>45</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7773">
+      <docid>7773</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11343">
+          <fileid>11343</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7773</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>511c60defbfe6800d98008ee449f3d83</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>387983</filesize>
+          <mtime>2025-07-10 07:34:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/43/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>43</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7774">
+      <docid>7774</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11345">
+          <fileid>11345</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7774</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6c9547115cc74e8078f6bb6dc0864df1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>335456</filesize>
+          <mtime>2025-07-10 07:34:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/44/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>44</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7775">
+      <docid>7775</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11360">
+          <fileid>11360</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7775</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e7421a786b8a6428a96b59ce5185bef6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1358238</filesize>
+          <mtime>2025-07-10 07:36:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/327/45/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>327</eprintid>
+      <pos>45</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>118</userid>
+  <dir>disk0/00/00/03/27</dir>
+  <lastmod>2025-07-10 07:37:48</lastmod>
+  <status_changed>2025-07-10 07:37:48</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/327/45/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/327/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/327/43/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/327/44/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/327/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/327/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/327/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>HIDAYAH</family>
+        <given>NURUL</given>
+      </name>
+      <id>nuruhdyh@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Mutmainah (2131127802)</item>
+  </corp_creators>
+  <title>IMPLEMENTASI BLUE AND GREEN ECONOMY SYARI'AH DALAM PENGEMBANGAN UMKM PEMUDA BANCARAN DI KELURAHAN BANCARAN KECAMATAN BANGKALAN KABUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HT</item>
+  </subjects>
+  <abstract>Hidayah, Nurul. 2025. NIM: 11629210067.Implementasi blue and green economy syari’ah dalam pengembangan UMKM Pemuda Bancaran di Kelurahan Bancaran Kecamatan Bangkalan Kabupaten Bangkalan. Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad Cholil (INSYA) Bangkalan Madura. Pembimbing: Dr. Mutmainah, M.Si., M.Pd.I&#13;
+&#13;
+Kata kunci: blue and green economy, ekonomi syari’ah&#13;
+ &#13;
+	Penelitian ini mengkaji implementasi konsep blue and green economy berbasis syari’ah dalam pengembangan UMKM Pemuda Bancaran di Kelurahan Bancaran, Kecamatan Bangkalan. Konsep ini menggabungkan pengelolaan sumber daya laut dan darat secara berkelanjutan dengan prinsip ekonomi Islam yang menekankan etika, keadilan, dan keberkahan. Blue economy diwujudkan melalui pemanfaatan kulit kerang untuk kerajinan, sementara green economy diterapkan lewat pembuatan pupuk kompos dari jerami dan daun kering, serta budidaya sayuran seperti terong, kangkung, tomat, dan cabai. Kelurahan Bancaran memiliki potensi besar dalam hal sumber daya alam dan pemuda, namun masih menghadapi tantangan seperti keterbatasan modal, rendahnya pemahaman wirausaha berkelanjutan, dan kurangnya integrasi prinsip syari’ah dalam bisnis. Tujuan penelitian ini adalah untuk mengetahiu implementasi blue and green economy syari’ah dalam pengembangan UMKM Pemuda Bancaran di kelurahan Bancaran Kecamatan Bangkalan Kabupaten Bangkalan dan untuk mengetahui hambatan dan Solusi mengetahiu implementasi blue and green economy syari’ah dalam pengembangan UMKM Pemuda Bancaran di kelurahan Bancaran Kecamatan Bangkalan Kabupaten Bangkalan.&#13;
+		Penelitian ini adalah penelitian kualitatif dengan pendekatan fenomonologi. Subjek penelitian adalah Bapak Lurah Bancaran, pengelolaan UMKM, pendamping pengembangan UMKM. Metode pengumpulan data dilakukan dengan observasi, wawancara, dokumentasi, analisis triangulasi, redaksi data, suplay data dan kesimpulan, terkait keabsahan data denagan Triangulasi, sumber, teknik, dan waktu.&#13;
+	Penelitian ini bertujuan untuk mengkaji implementasi konsep blue and green economy berbasis syari’ah dalam pengembangan UMKM Pemuda di Kelurahan Bancaran, Kecamatan Bangkalan, Kabupaten Bangkalan. Hasil penelitian menunjukkan bahwa penerapan konsep ini memiliki potensi besar dalam mendorong pembangunan ekonomi lokal yang berkelanjutan, inklusif, dan selaras dengan nilai-nilai Islam. Melalui kolaborasi antara lembaga pendidikan, organisasi masyarakat, dan dukungan pemerintah, pemuda yang sebelumnya belum memiliki pekerjaan tetap dapat diberdayakan menjadi pelaku usaha yang kreatif, mandiri, dan peduli lingkungan. Meskipun dihadapkan pada berbagai hambatan seperti keterbatasan bahan baku, lahan sempit, gangguan hama, dan rendahnya pemahaman tentang keberlanjutan, solusi strategis berhasil diterapkan melalui pendekatan edukatif, pendampingan berkelanjutan, kemitraan lokal, serta pelatihan berbasis nilai spiritual dan teknis. Implementasi ini tidak hanya menguatkan ekosistem UMKM yang ramah lingkungan, tetapi juga mencerminkan integrasi antara prinsip syari’ah, pelestarian alam, dan kemandirian ekonomi. Penelitian ini merekomendasikan pengelola UMKM agar lebih aktif dalam mengelola sumber daya alam lokal secara bijak, sementara para pembimbing diharapkan terus memberikan pendampingan yang berkelanjutan dan berbasis nilai-nilai Islam. Untuk penelitian selanjutnya, disarankan agar memperluas kajian terkait integrasi ekonomi syari’ah dengan ekonomi hijau dan biru, serta mengeksplorasi peran kebijakan pemerintah dan inovasi teknologi dalam menciptakan ekosistem UMKM yang berkelanjutan.</abstract>
+  <date>2025-06-12</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil Bangkalan</institution>
+  <department>(S-1)</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

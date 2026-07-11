@@ -1,0 +1,2 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-06-06T10:48:26Z","moh muzammil","","182.1.106.92","Mozilla/5.0 (Linux; Android 12; V2120) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/87.0.4280.141 Mobile Safari/537.36 VivoBrowser/12.5.2.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","48","aad9ca85bc96ed775c6d56720e04e980"

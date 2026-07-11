@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/410">
+  <eprintid>410</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10270">
+      <docid>10270</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15125">
+          <fileid>15125</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10270</objectid>
+          <filename>BAB  I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>994363a8095b8359ab0f2f05659daeab</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>331844</filesize>
+          <mtime>2025-07-30 12:21:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/1/BAB%20%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB  I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10272">
+      <docid>10272</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15128">
+          <fileid>15128</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10272</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c851809ea9e8d87c4d37789558359621</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>499564</filesize>
+          <mtime>2025-07-30 12:21:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/2/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10273">
+      <docid>10273</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15130">
+          <fileid>15130</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10273</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>120770b989bf5f828888132353649fe3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>466375</filesize>
+          <mtime>2025-07-30 12:21:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/3/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10274">
+      <docid>10274</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15132">
+          <fileid>15132</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10274</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b8f58193b2ba188b420bb9faca79f390</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>283865</filesize>
+          <mtime>2025-07-30 12:21:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/4/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10275">
+      <docid>10275</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15134">
+          <fileid>15134</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10275</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c1e181de364d5c115305bf2aad2b6fa3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>542802</filesize>
+          <mtime>2025-07-30 12:21:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10276">
+      <docid>10276</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15136">
+          <fileid>15136</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10276</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>576dadcca37ecb5507449edb2f25059e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1697189</filesize>
+          <mtime>2025-07-30 12:22:08</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/6/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>6</pos>
+      <placement>42</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10354">
+      <docid>10354</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15248">
+          <fileid>15248</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10354</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b2863b33d2b8fbe2f7628971ee3ab57e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1220790</filesize>
+          <mtime>2025-08-08 11:39:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/410/42/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>410</eprintid>
+      <pos>42</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>139</userid>
+  <dir>disk0/00/00/04/10</dir>
+  <lastmod>2025-08-08 11:46:31</lastmod>
+  <status_changed>2025-08-08 02:55:15</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/410/1/BAB%20%20I.pdf|/style/images/fileicons/text.png;/id/eprint/410/2/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/410/3/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/410/4/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/410/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/410/42/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/410/6/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>KHOIRUN</family>
+        <given>NASIHIN</given>
+      </name>
+      <id>masihin835@gamail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>HUMAIDI,M.Pd</item>
+  </corp_creators>
+  <title>تأثير نموذج التعلم التعاوني Think Pair Share على تحسين مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة نور الكرامة الثانوية سنة الدراسة 2024/2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>Keywords: Think Pair Share, cooperative learning, speaking skills, Arabic language, pre-test, post-test.</keywords>
+  <abstract>خير الناصحين (2025) : تأثير نموذج التعلم التعاوني Think Pair Share على تحسين مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة نور الكرامة الثانوية سنة الدراسة 2024/2025&#13;
+الكلمات الأساسية: Think Pair Share ، التعلم التعاوني، مهارات التحدث، اللغة العربية، الاختبار القبلي، الاختبار البعدي.&#13;
+تُعد مهارة الكلام (مهارة الكلام) من المهارات الأساسية في تعلم اللغة العربية والتي يجب تنميتها لدى الطلاب. إلا أن الواقع يُظهر أن العديد من الطلاب يعانون من صعوبات في التعبير الشفهي نتيجة لقلة الثقة بالنفس وقلة فرص التدريب. ومن ثم، فإن الحاجة ملحّة إلى نموذج تعليمي يُعزز المشاركة النشطة للطلاب في دروس المحادثة.يهدف هذا البحث إلى معرفة كيف يُسهم نموذج التعلم التعاوني Think Pair Share في تنمية مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة نور الكرامة، وكذلك لمعرفة ما إذا كان لهذا النموذج تأثير ذو دلالة إحصائية في تحسين تلك المهارة.&#13;
+استخدم هذا البحث المنهج الكمي من خلال التصميم شبه التجريبي (quasi experiment). وجُمعت البيانات من خلال الاختبار القبلي والبعدي، والملاحظة، والتوثيق. وتم تحليل البيانات باستخدام اختبار T للعينة المزدوجة، واختبار التوزيع الطبيعي، واختبار الخطية.أظهرت نتائج البحث وجود تحسّن ملحوظ في درجات الطلاب بعد تطبيق نموذج Think Pair Share. حيث بلغت قيمة T المحسوبة 18.898 بمستوى دلالة 0.000 وهو أقل من 0.05، مما يدل على وجود تأثير إيجابي دال إحصائيًا بين استخدام هذا النموذج وتنمية مهارة الكلام. كما بينت النتائج أن البيانات مستوفية لافتراضات التوزيع الطبيعي والخطية.وبناءً على ذلك، يُستنتج أن نموذج Think Pair Share فعّال في تنمية مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة نور الكرامة، ويُعد خيارًا مناسبًا كاستراتيجية تعليمية بديلة في تعليم مهارات التعبير الشفهي في اللغة العربي.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>102</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Fathi Hidayah dan Ridha Faisal, "Efektivitas Model Pembelajaran Kooperatif 'Think Pair Share ' untuk Meningkatkan Hasil Belajar Bahasa Arab pada Siswa Sekolah Dasar," Jurnal Vol. 10, No. 1, Juni 2019.&#13;
+Manshur, U., dan Daniyullah, A. F., "Penerapan Metode Think Pair Share untuk Meningkatkan Hasil Belajar Bahasa Arab di Program Studi Ilmu Humaniora dan Sosial," 2021.&#13;
+Abdillah, S. R., Lestari, A. P., dan Suparmanto, S., "Strategi Pembelajaran Bahasa Arab Menggunakan Model Pembelajaran Kooperatif Berbasis Think Pair Share (TPS) dalam Meningkatkan Kemampuan Membaca dan Menulis Bahasa Arab," 2021.&#13;
+Tanzimah, “Keterkaitan Model Pembelajaran Think Pair Share (TPS) dengan Pendekatan Contextual Teaching and Learning (CTL) dalam Pembelajaran Matematika,”&#13;
+Hidayah, F., dan Faisal, R., "Efektivitas Model Pembelajaran Kooperatif 'Think Pair Share' untuk Meningkatkan Hasil Belajar Bahasa Arab di Program Studi Ilmu Humaniora dan Sosial," 2020. &#13;
+Andi Sulistio, S.S., M.Pd.I., dan Dr. Nik Haryanti, M.Pd.I., Model Pembelajaran Kooperatif (Cooperative Learning Model), Eureka Media Aksara, April 2022.&#13;
+Zuriatun Hasanah dan Ahmad Shofiyul Himami, "Model Pembelajaran Kooperatif dalam Menumbuhkan Keaktifan Belajar Siswa," Vol. 1, No. 1, April 2021.&#13;
+Lola Amalia Dwi Aprilia, Astuti Nur Hayati, Istiqomah, Bintang Hapsari, dan Aulia Syachnez Daniar, Model Pembelajaran Kooperatif, Cetakan Pertama, Juli 2023.&#13;
+Trianto. Mendesain Model Pembelajaran Inovatif Progresif, (Jakarta: Kencana, 2009), h.22 &#13;
+Rusman , Model-Model Pembelajaran: Mengembangkan Profesionalisme Guru, (Depok:PT.Raja Grafindo  Persada, 2012), h.133 &#13;
+&#13;
+Angga Pranata, “Pengaruh Model Pembelajaran Kooperatif Tipe Jigsaw Terhadap Hasil Belajar IPA &#13;
+Dedy Norsandi dan Alfrid Sentosa, Model Pembelajaran Efektif di Era New Normal, 2022.&#13;
+Aan Yuliyanto, M.Pd., Ling Farikhin, M.Pd., Irma Sofiasyari, M.Pd., dan Rogibah, M.Pd., Model-Model Pembelajaran untuk Sekolah Dasar, No. 225/JTE/2021.&#13;
+Tabrani, Ahmad Afendi, Maspan, Zamzami, dan Baitullah, "Model-Model Pembelajaran," Vol. 7, No. 4, 2024&#13;
+Afandi, M., Chamalah, E., dan Wardani, O. P., Model dan Metode Pembelajaran di Sekolah, Semarang: Unissula, 2013&#13;
+Ibrahim, Muslimin, Pembelajaran Kooperatif, Surabaya: Unesa University Press, 2000.&#13;
+Sianturi, Aprilita, dkk, "Pengaruh Model Problem Based Learning (PBL) Terhadap Kemampuan Berpikir Kritis Matematis Siswa SMPN 5 Sumbul," Union: Jurnal Pendidikan Matematika, Vol. 6, No. 1, 2018&#13;
+Bani Amin, "Konsep Pengajaran Maharah Al Kalam Pada Tingkat Pemula," Jurnal Seumubeuet: Jurnal Pendidikan Islam&#13;
+Aan Yuliyanto, M.Pd., Ling Farikhin, M.Pd., Irma Sofiasyari, M.Pd., dan Rogibah, M.Pd., Model-Model Pembelajaran untuk Sekolah Dasar, No. 225/JTE/2021.&#13;
+Afandi, M., Chamalah, E., dan Wardani, O. P., Model dan Metode Pembelajaran di Sekolah, Semarang: Unissula, 2013&#13;
+Ibrahim, Muslimin, Pembelajaran Kooperatif, Surabaya: Unesa University Press, 2000.&#13;
+Harahap, Suryani, Upaya Peningkatan Hasil Belajar Bangun Ruang Sisi Datar Melalui Model Pembelajaran Kooperatif Tipe Jigsaw Pada Siswa Kelas VIII-G SMP Negeri 13 Tangerang, Indonesian Digital, 2018&#13;
+Harahap, Suryani, Upaya Peningkatan Hasil Belajar Bangun Ruang Sisi Datar Melalui Model Pembelajaran Kooperatif Tipe Jigsaw Pada Siswa Kelas VIII-G SMP Negeri 13 Tangerang, Indonesian Digital, 2018&#13;
+Febrian Widya Kusuma dan Mimin Nir Aisyah, "Implementasi Model Pembelajaran Kooperatif Tipe Think-Pair-Share untuk Meningkatkan Aktivitas Belajar Akuntansi Siswa Kelas XI IPS 1 SMA Negeri 2 Wonosari Tahun Ajaran 2011/2012," Jurnal Pendidikan Akuntansi Indonesia, Vol. X, No. 2, Tahun 2012.&#13;
+Rita Novita, "Efektivitas Model Pembelajaran Kooperatif Tipe Think Pair Share (TPS)," Volume V, Nomor 1, 2014.&#13;
+Lola Amalia, "Pembentukan Motivasi Belajar Mahasiswa dengan Metode Think Pair Share," Vol. 1, No. 1, Mei 2023.&#13;
+Muktiyani dan Sulistiawan, Arif, Pembelajaran Kooperatif Tipe TPS (Think-Pair-Share) untuk Materi Pokok Statistik dan Peluang di Kelas IX SMP, Program Studi Pendidikan Matematika PPP-UNESA, Surabaya, 2004.&#13;
+Ibrahim, N. (2023). Maharah Al Istima'u Wa Kalam. Ameena Journal, 1(1), 28-43. Retrieved&#13;
+Iskandar Wassid, dan Dadang Sunendar, Strategi Pembelajaran Bahasa, Bandung: Remaja Rosda Karya, 2008.&#13;
+Suandi Munthe, dkk, "Pembelajaran Mufradat dalam Meningkatkan Maharah al kalam Santri di Pondok Pesantren", Naskhi Jurnal Kajian Pendidikan dan Bahasa Arab, vol. 4 (2), 2022.&#13;
+Rahmaini, "Strategi Pembelajaran Maharah Kalam Bagi Non-Arab", Ihyaul Arabiyah: Jurnal Pendidikan Bahasa dan Sastra Arab, 11 (1), Juni 2016.&#13;
+Tela Tela, Vara Nina Yulian, dan Yanry Budianingsih, "Pengaruh Model Pembelajaran Kooperatif Tipe Think Pair Share (TPS) Terhadap Peningkatan Kemampuan Pemecahan Masalah Matematis Siswa," Jurnal Ilmiah Fakultas Keguruan dan Ilmu Pendidikan, 5 (01), 114-123, 2019.&#13;
+Muhammad Abdi dan H. Hasanuddin, "Pengaruh Model Pembelajaran Think Pair Share dan Motivasi Belajar Terhadap Kemampuan Komunikasi Matematis Siswa Sekolah Menengah Pertama," Juring (Journal for Research in Mathematics Learning), 1 (2), 99-110, 2018&#13;
+Muhamad Afandi, Evi Chamalah, dan Oktarina Puspita Wardani, Model dan Metode Pembelajaran di Sekolah (Semarang: UNISSULA Press, 2013), hlm. 58–77&#13;
+Sintiana Siregar, Pengaruh Model Pembelajaran Think Pair Share (TPS) Terhadap Kemampuan Membaca Teks Bahasa Arab Siswa Kelas VIII Madrasah Tsanawiyah Negeri 3 Kampar, 2023&#13;
+Sugiono, Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan R&amp;D (Bandung: Alpabeta 2010)&#13;
+Suharsimi Arikunto, prosedur penelitian suatu pendekatan praktis (Rineka cipta: Jakarta, 2010)&#13;
+Bambang Prasetyo, metode penelitian Kuantatif, (Jakarta Rajawali 2013 )&#13;
+Sugiyono..Metode Penelitian Kuantitaif Kualitatif dan R&amp;D. Cet. 5 (Bandung : Alfabeta. 2014)&#13;
+Hamid Darmadi, Dimensi-Dimensi Metode Penelitian Pendidikan dan Sosial (Cet.1Alfabeta 2013)&#13;
+Arikunto. Prosedur Penelitian: Suatu Pendekatan Praktik. Edisi Revisi. (Jakarta: Rineka Cipta, 2010)</referencetext>
+</eprint>

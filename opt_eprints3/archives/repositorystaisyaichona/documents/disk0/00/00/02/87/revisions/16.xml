@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/287">
+  <eprintid>287</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6722">
+      <docid>6722</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9678">
+          <fileid>9678</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6722</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f28e874a1b88859eca84f2b0a3d3a96a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>782914</filesize>
+          <mtime>2025-07-04 14:06:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6723">
+      <docid>6723</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9680">
+          <fileid>9680</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6723</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>099bfc8117c720485c0d43189df33060</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>323288</filesize>
+          <mtime>2025-07-04 14:06:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6724">
+      <docid>6724</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9682">
+          <fileid>9682</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6724</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>09476421f0f19782ea599021c3fae936</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>394173</filesize>
+          <mtime>2025-07-04 14:06:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6725">
+      <docid>6725</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9684">
+          <fileid>9684</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6725</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8de1fcb8dca986d59277ebadc0901630</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>316558</filesize>
+          <mtime>2025-07-04 14:06:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6726">
+      <docid>6726</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9686">
+          <fileid>9686</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6726</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>da528f672129e8549d29f1fddd5ab8e1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>483968</filesize>
+          <mtime>2025-07-04 14:06:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6727">
+      <docid>6727</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9688">
+          <fileid>9688</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6727</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cbdccb40c68f370f0bec04105cd46306</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>219432</filesize>
+          <mtime>2025-07-04 14:06:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6728">
+      <docid>6728</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9690">
+          <fileid>9690</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6728</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5d765fa4f3779edfeb037b61c4698b44</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1987445</filesize>
+          <mtime>2025-07-04 14:06:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/287/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>287</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>103</userid>
+  <dir>disk0/00/00/02/87</dir>
+  <datestamp>2025-07-06 08:44:45</datestamp>
+  <lastmod>2025-07-06 08:45:25</lastmod>
+  <status_changed>2025-07-06 08:44:45</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/287/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/287/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/287/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/287/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/287/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/287/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/287/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Nadipah</family>
+        <given>Nadipah</given>
+      </name>
+      <id>nadifahhartono@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hartono</family>
+        <given>tono</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Moliyeh</family>
+        <given>iyeh</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Moh.Hisoni</family>
+        <given>oni</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hafidz al farizi</family>
+        <given>rizi</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Rahmat S.Sy.,M.H</item>
+  </corp_creators>
+  <title>ANALISIS PENERAPAN KEPATUHAN SYARI’AH &#13;
+(SYARI’AH COMPLIACE) DALAM PRODUK &#13;
+LEMBAGA KEUANGAN SYARI’AH DI BAZNAS &#13;
+KEBUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HJ</item>
+  </subjects>
+  <abstract>Nadipah. 2025. NIM: 11629210061. Analisis Penerapan Kepatuhan Syariah (Syariah &#13;
+Compliace) dalam Produk Lembaga Keuangan Syari’ah di BAZNAS Bangkalan. Program Studi &#13;
+Ekonomi Syariah Fakultas Hukum dan Syari’ah Institut Agama Islam Syaichona Mohammad &#13;
+Cholil Bangkalan Madura. Dosen  Pembimbing: RAHMAT, S.sy., M.H. &#13;
+Kata Kunci: Kepatuhan Syariah, Zakat Produktif, BAZNAS,  &#13;
+Penelitian ini bertujuan untuk menganalisis penerapan kepatuhan syariah dalam produk &#13;
+lembaga keuangan syariah di BAZNAS Kabupaten Bangkalan. Fokus kajian terletak pada &#13;
+bagaimana prinsip-prinsip syariah diterapkan dalam penghimpunan, pengelolaan, dan &#13;
+pendistribusian zakat, serta bagaimana kesesuaian produk zakat dengan fatwa DSN-MUI dan &#13;
+regulasi nasional.  &#13;
+Penelitian ini menggunakan pendekatan kualitatif dengan metode deskriptif, di mana data &#13;
+diperoleh melalui wawancara, observasi, dan dokumentasi terhadap pelaksanaan program zakat &#13;
+produktif oleh BAZNAS Bangkalan. &#13;
+Hasil penelitian menunjukkan bahwa BAZNAS Bangkalan telah menerapkan prinsip syariah &#13;
+secara menyeluruh dalam pengelolaan produk zakat, khususnya melalui akad tabarru’ yang bebas &#13;
+dari unsur riba, gharar, dan maysir. Program-program zakat produktif seperti ZISMIE, ZISMARK, &#13;
+ZISKAMBING, dan ZISAUTO dirancang dengan mengedepankan prinsip maqashid syariah guna &#13;
+memberdayakan mustahik secara ekonomi. Penyaluran zakat dilakukan sesuai dengan ketentuan &#13;
+Al-Qur’an surat At-Taubah ayat 60, dengan verifikasi lapangan yang ketat untuk memastikan &#13;
+keabsahan mustahik. Produk-produk tersebut juga sejalan dengan Fatwa DSN-MUI No. 8 Tahun &#13;
+2011 tentang zakat produktif dan UU No. 23 Tahun 2011 tentang Pengelolaan Zakat. Pengawasan &#13;
+syariah dilaksanakan secara internal melalui rapat pleno dan monitoring meskipun belum dibentuk &#13;
+Dewan Pengawas Syariah (DPS) secara struktural. Secara keseluruhan, BAZNAS Kabupaten &#13;
+Bangkalan dinilai telah memenuhi prinsip-prinsip kepatuhan syariah dalam pelaksanaan program &#13;
+zakatnya.</abstract>
+  <date>2025</date>
+  <date_type>completed</date_type>
+  <full_text_status>public</full_text_status>
+  <pages>75</pages>
+  <institution>Ekonomi Syari'ah</institution>
+  <department>S1-Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <funders>
+    <item>UPT.Perpustakaan INSYA</item>
+  </funders>
+</eprint>

@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/88">
+  <eprintid>88</eprintid>
+  <rev_number>10</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1509">
+      <docid>1509</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2226">
+          <fileid>2226</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1509</objectid>
+          <filename>pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>adc206e6b289f206ef0c4fcdb57b6d54</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1755331</filesize>
+          <mtime>2025-06-04 08:50:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/1/pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1510">
+      <docid>1510</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2228">
+          <fileid>2228</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1510</objectid>
+          <filename>BAB I1 ali.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cbfd76961e3a60eb13d94e8b0e1813e5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>274120</filesize>
+          <mtime>2025-06-04 08:51:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/2/BAB%20I1%20ali.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I1 ali.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1511">
+      <docid>1511</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2230">
+          <fileid>2230</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1511</objectid>
+          <filename>BAB II ali.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b41c6464ea6ed82f328656d24e81b525</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>335910</filesize>
+          <mtime>2025-06-04 08:52:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/3/BAB%20II%20ali.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II ali.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1512">
+      <docid>1512</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2232">
+          <fileid>2232</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1512</objectid>
+          <filename>BAB III ali.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e98c48e6f88beb56adc13ea5d97657bb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>122435</filesize>
+          <mtime>2025-06-04 08:52:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/4/BAB%20III%20ali.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III ali.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1517">
+      <docid>1517</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2238">
+          <fileid>2238</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1517</objectid>
+          <filename>BAB IV ali.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>65ed3ad51d6af1cd042d3b48e75e8abf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>410889</filesize>
+          <mtime>2025-06-04 08:52:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/5/BAB%20IV%20ali.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV ali.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/1519">
+      <docid>1519</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/2241">
+          <fileid>2241</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1519</objectid>
+          <filename>BAB V ALI FIKS.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b844c0ddc6e2169865263be41b53ee5d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>109397</filesize>
+          <mtime>2025-06-04 08:52:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/88/6/BAB%20V%20ALI%20FIKS.pdf</url>
+        </file>
+      </files>
+      <eprintid>88</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V ALI FIKS.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>30</userid>
+  <dir>disk0/00/00/00/88</dir>
+  <lastmod>2025-06-04 09:22:51</lastmod>
+  <status_changed>2025-06-04 08:50:18</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/88/1/pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/88/2/BAB%20I1%20ali.pdf|/style/images/fileicons/text.png;/id/eprint/88/3/BAB%20II%20ali.pdf|/style/images/fileicons/text.png;/id/eprint/88/4/BAB%20III%20ali.pdf|/style/images/fileicons/text.png;/id/eprint/88/5/BAB%20IV%20ali.pdf|/style/images/fileicons/text.png;/id/eprint/88/6/BAB%20V%20ALI%20FIKS.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>rohim</family>
+        <given>Ali</given>
+      </name>
+      <id>algazalisantri@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah,</family>
+        <given>Nurhidayah,</given>
+      </name>
+      <id>Nurhidayah,@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ACHMAD</family>
+        <given>ACHMAD</given>
+      </name>
+      <id>ACHMAD@gmai.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>MUHAMMAD YAKUP</family>
+        <given>MUHAMMAD YAKUP</given>
+      </name>
+      <id>MUHAMMAD YAKUP@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Nurhidayah, (29387696023072)</item>
+  </corp_creators>
+  <title>ANALISIS TINDAK PIDANA PEMBUNUHAN MUTILASI PERSPEKTIF  HUKUM PIDANA DAN HUKUM PIDANA ISLAM DALAM PENEGAKAN KEADILAN</title>
+  <ispublished>unpub</ispublished>
+  <keywords>Pembunuhan, Mutilasi, Hukum Pidana, Hukum Pidana Islam, Keadilan</keywords>
+  <abstract>Ali Rohim, NIM: 11636210007. Kajian mengenai tindak pidana pembunuhan dengan cara mutilasi ditinjau dari perspektif hukum pidana umum dan hukum pidana Islam dalam rangka penegakan keadilan. Program Studi Hukum Pidana Islam, Institut Syaichona Moh. Cholil Bangkalan, Madura. Dosen Pembimbing: Nurhidaya, S.Sos., M.H.&#13;
+Tindak pembunuhan dengan mutilasi merupakan kejahatan berat yang menjadi tantangan bagi sistem hukum dalam menjatuhkan sanksi yang adil. Kajian ini menelusuri persoalan tersebut melalui sudut pandang hukum pidana Indonesia dan hukum Islam dengan metode pendekatan yuridis normatif. Temuan penelitian menunjukkan bahwa kedua sistem hukum mengakui keseriusan tindak pidana ini, meskipun terdapat perbedaan dalam pemberian sanksinya: hukum positif cenderung bersifat pembalasan (retributif), sedangkan hukum Islam lebih menekankan pada pemulihan (restoratif). Untuk mencapai keadilan, diperlukan keseimbangan antara aturan hukum, nilai-nilai kemanusiaan, dan hak asasi manusia.&#13;
+Penelitian ini termasuk dalam jenis penelitian hukum normatif (yuridis normatif), yang dilakukan melalui kajian terhadap bahan-bahan hukum primer dan sekunder, seperti peraturan perundang-undangan, literatur hukum, fatwa ulama, serta. Metode yang digunakan bersifat kualitatif dengan pendekatan kompratif. Tujuan dari penelitian ini adalah untuk menggali bagaimana masing-masing sistem hukum mengatur dan menjatuhkan sanksi terhadap tindak pidana pembunuhan disertai mutilasi, serta mengevaluasi sejauh mana kedua sistem tersebut mampu mencerminkan prinsip keadilan secara substantif.&#13;
+Penelitian menunjukkan bahwa dalam hukum pidana Indonesia, pembunuhan yang disertai dengan mutilasi diklasifikasikan sebagai tindak pidana berat yang dapat dikenai hukuman mati atau penjara seumur hidup, mengingat unsur kekejaman dan akibat yang ditimbulkan. Sementara itu, dalam hukum pidana Islam, tindakan tersebut termasuk dalam kategori pembunuhan dengan sengaja (qatl ‘amd) yang dapat dikenai hukuman qisas atau diyat, serta pelaku dilarang keras melakukan mutilasi. Kedua sistem hukum ini sama-sama mengedepankan prinsip keadilan, meskipun pendekatannya berbeda—hukum pidana nasional cenderung bersifat pembalasan (retributif), sedangkan hukum pidana Islam lebih menitikberatkan pada pemulihan (restoratif).&#13;
+&#13;
+Kata kunci: Pembunuhan, Mutilasi, Hukum Pidana, Hukum Pidana Islam, Keadilan</abstract>
+  <date>2025-05-20</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>89</pages>
+  <institution>Institut Agama Islam SyaichonaMohammad Cholil Bangkalan</institution>
+  <department>S1 -Hukum pidana islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+&#13;
+DAFTAR BACAAN&#13;
+A.	Buku&#13;
+&#13;
+Abdurrahman. (2017). Penegakan hukum pidana di Indonesia: Perspektif hukum positif dan Islam. RajaGrafindo.&#13;
+&#13;
+Arief, B. N. (2011). Masalah penegakan hukum dan kebijakan penanggulangan kejahatan. Citra Aditya Bakti.&#13;
+&#13;
+Chazawi, A. (2001). Kejahatan terhadap tubuh dan nyawa. Rajagrafindo.&#13;
+&#13;
+CST Kansil. (2015). Pengantar ilmu hukum dan tata hukum Indonesia. Balai Pustaka.&#13;
+&#13;
+Departemen Pendidikan dan Kebudayaan. (2005). Kamus besar bahasa Indonesia. Balai Pustaka.&#13;
+&#13;
+Hadikusuma, H. (2005). Bahasa hukum Indonesia. Alumni.&#13;
+&#13;
+Gunadi, I., &amp; Efendi, J. (2014). Cepat dan mudah memahami hukum pidana. Kencana.&#13;
+&#13;
+Lamintang, P. A. F. (1997). Dasar-dasar hukum pidana Indonesia. Citra Aditya Bakti.&#13;
+&#13;
+Marpaung, L. (2012). Kejahatan terhadap nyawa dan tubuh. Sinar Grafika.&#13;
+&#13;
+Muslich, A. W. (2011). Hukum pidana Islam. Amzah.&#13;
+&#13;
+Prasetyo, T. (2014). Hukum pidana. Raja Grafindo Persada.&#13;
+&#13;
+Prodjodikoro, W. (2003). Asas-asas hukum pidana di Indonesia. Refika Aditama.&#13;
+&#13;
+Ramlan, S. (1998). Patofisiologi umum. Rineka Cipta.&#13;
+&#13;
+Zainuddin, A. (2012). Hukum pidana Islam. Sinar Grafika.&#13;
+&#13;
+B.	Jurnal&#13;
+&#13;
+Amsori. (2016). Mutilasi dalam perspektif hukum pidana (Islam). Jurnal Ilmiah Hukum Dirgantara, 6(2), 60–64.&#13;
+&#13;
+Ardawiyanto, R. B. (2018). Fungsi forensik dalam penyidikan tindak pidana pembunuhan disertai mutilasi. Jurnal Juridis, 1(2), 48–49.&#13;
+&#13;
+C.	Skripsi dan Tesis&#13;
+&#13;
+Nugroho, P. A. (2013). Sanksi delik pembunuhan menurut hukum Islam dan hukum positif (Studi Putusan PN Wonosari No. 05/PID.B/2013/PN.WNS) (Skripsi, Universitas Islam Indonesia).&#13;
+&#13;
+Putra, G. O. (2014). Analisis hukum pidana Islam terhadap pembunuhan dan penganiayaan luka berat berencana (Skripsi, Universitas Islam Negeri Sunan Ampel).&#13;
+&#13;
+Rahmat, R. R. (2014). Tinjauan yuridis terhadap pembunuhan berencana dalam Putusan No. 78/Pid.B/2014/PN.Mks (Skripsi, Universitas Hasanuddin).&#13;
+&#13;
+D.	Internet dan Artikel Online&#13;
+&#13;
+Davis, R. C., &amp; Johnson, R. (2007). Dampak kejahatan dengan kekerasan terhadap komunitas. Urban Institute. https://www.urban.org&#13;
+&#13;
+Finkelhor, D. (2008). Dampak korban kejahatan terhadap keluarga korban. Dalam Korban anak-anak dan remaja: Tinjauan komprehensif. SAGE Publications.&#13;
+&#13;
+E.	Kitab &amp; Referensi Keislaman&#13;
+&#13;
+Departemen Agama Republik Indonesia. (2005). Al-Qur’an dan terjemahannya. CV Karya Insan Indonesia.&#13;
+&#13;
+Unais, I. (n.d.). Al-Mu’jam Al-Wasith (Vol. II). Dar Ihya’ At-Turats Al&#13;
+</referencetext>
+</eprint>

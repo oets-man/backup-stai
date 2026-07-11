@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/376">
+  <eprintid>376</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9142">
+      <docid>9142</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13435">
+          <fileid>13435</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9142</objectid>
+          <filename>bab 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4fe229bba9ebf3c27bc005837c62e384</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>865920</filesize>
+          <mtime>2025-07-11 14:39:34</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/376/6/bab%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>376</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9143">
+      <docid>9143</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13437">
+          <fileid>13437</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9143</objectid>
+          <filename>Lampiran  .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4b3ade22c3803f84ec67a77eb8121cd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3425958</filesize>
+          <mtime>2025-07-11 14:40:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/376/7/Lampiran%20%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>376</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran  .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>131</userid>
+  <dir>disk0/00/00/03/76</dir>
+  <lastmod>2025-07-11 15:02:22</lastmod>
+  <status_changed>2025-07-11 14:34:17</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/376/6/bab%205.pdf|/style/images/fileicons/text.png;/id/eprint/376/7/Lampiran%20%20.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

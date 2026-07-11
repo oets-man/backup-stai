@@ -1,0 +1,14 @@
+<form action="/cgi/exportview" accept-charset="utf-8" method="get">
+<div>
+  <div class="ep_export_bar">
+    <div><label for="export-format">Export as</label> <select id="export-format" name="format"><option value="Text">ASCII Citation</option><option value="BibTeX">BibTeX</option><option value="DC">Dublin Core</option><option value="EndNote">EndNote</option><option value="HTML">HTML Citation</option><option value="METS">METS</option><option value="Ids">Object IDs</option><option value="ContextObject">OpenURL ContextObject</option><option value="Refer">Refer</option><option value="RIS">Reference Manager</option></select><input role="button" value="Export" type="submit" name="_action_export_redir" class="ep_form_action_button" /><input id="view" value="creators" type="hidden" name="view" /><input id="values" value="Saepullah=3ASaepullah=3A=3A" type="hidden" name="values" /></div>
+    <div> <span class="ep_search_feed"><a href="/cgi/exportview/creators/Saepullah=3ASaepullah=3A=3A/Atom/Saepullah=3ASaepullah=3A=3A.xml"><img alt="[Atom feed]" border="0" src="/style/images/feed-icon-14x14.png" /> Atom</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/creators/Saepullah=3ASaepullah=3A=3A/RSS/Saepullah=3ASaepullah=3A=3A.rss"><img alt="[RSS feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 1.0</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/creators/Saepullah=3ASaepullah=3A=3A/RSS2/Saepullah=3ASaepullah=3A=3A.xml"><img alt="[RSS2 feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 2.0</a></span></div>
+  </div>
+  <div>
+    <span>
+      
+    </span>
+  </div>
+</div>
+
+</form>

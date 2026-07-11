@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/406">
+  <eprintid>406</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10228">
+      <docid>10228</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15063">
+          <fileid>15063</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10228</objectid>
+          <filename>PENDAHULUAN HASANUDDIN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a14e88c2a606176d53863b8199daef83</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1266600</filesize>
+          <mtime>2025-07-18 16:05:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/1/PENDAHULUAN%20HASANUDDIN.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN HASANUDDIN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10229">
+      <docid>10229</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15065">
+          <fileid>15065</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10229</objectid>
+          <filename>HASANUDDIN BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>72ba9206ecbc0fa74d164fc0ac1bc3d9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>359912</filesize>
+          <mtime>2025-07-18 16:05:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/2/HASANUDDIN%20BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>HASANUDDIN BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10230">
+      <docid>10230</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15067">
+          <fileid>15067</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10230</objectid>
+          <filename>HASANUDDIN BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b21fd60a1fa3cb620a52b399c18eb579</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>470253</filesize>
+          <mtime>2025-07-18 16:05:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/3/HASANUDDIN%20BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>HASANUDDIN BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10231">
+      <docid>10231</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15069">
+          <fileid>15069</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10231</objectid>
+          <filename>hasanuddin BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ab566027b18fde6bad47feda0414a752</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>347783</filesize>
+          <mtime>2025-07-18 16:06:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/4/hasanuddin%20BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>hasanuddin BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10232">
+      <docid>10232</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15071">
+          <fileid>15071</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10232</objectid>
+          <filename>HASANUDDIN BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2968c74dae150788fb6d1161101da438</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>474728</filesize>
+          <mtime>2025-07-18 16:06:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/5/HASANUDDIN%20BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>HASANUDDIN BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10233">
+      <docid>10233</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15073">
+          <fileid>15073</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10233</objectid>
+          <filename>HASANUDDIN BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d4fbb383156de205a280206b038f70af</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>271737</filesize>
+          <mtime>2025-07-18 16:06:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/6/HASANUDDIN%20BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>HASANUDDIN BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10234">
+      <docid>10234</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15075">
+          <fileid>15075</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10234</objectid>
+          <filename>LAMPIRAN HASANUDDIN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d2d6b7eff26154156cfa2bb42a1af53e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>673562</filesize>
+          <mtime>2025-07-18 16:06:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/406/7/LAMPIRAN%20HASANUDDIN.pdf</url>
+        </file>
+      </files>
+      <eprintid>406</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN HASANUDDIN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>120</userid>
+  <dir>disk0/00/00/04/06</dir>
+  <lastmod>2025-07-18 16:06:20</lastmod>
+  <status_changed>2025-07-18 16:05:04</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/406/1/PENDAHULUAN%20HASANUDDIN.pdf|/style/images/fileicons/text.png;/id/eprint/406/2/HASANUDDIN%20BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/406/3/HASANUDDIN%20BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/406/4/hasanuddin%20BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/406/5/HASANUDDIN%20BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/406/6/HASANUDDIN%20BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/406/7/LAMPIRAN%20HASANUDDIN.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

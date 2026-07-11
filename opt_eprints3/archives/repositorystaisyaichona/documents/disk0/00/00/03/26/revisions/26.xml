@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/326">
+  <eprintid>326</eprintid>
+  <rev_number>26</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7647">
+      <docid>7647</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11102">
+          <fileid>11102</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7647</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a987964a6ed2c052eff5d7e71fa3ea67</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1949822</filesize>
+          <mtime>2025-07-10 03:45:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>1</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7648">
+      <docid>7648</docid>
+      <rev_number>4</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11104">
+          <fileid>11104</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7648</objectid>
+          <filename>BAB 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2d0fcbdf4a9a5f7e7f847f53460b1d58</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>342262</filesize>
+          <mtime>2025-07-10 03:48:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/2/BAB%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>2</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7649">
+      <docid>7649</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11107">
+          <fileid>11107</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7649</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>af918fd93fee27753d671ec6a26cff2f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>326762</filesize>
+          <mtime>2025-07-10 03:49:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7650">
+      <docid>7650</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11109">
+          <fileid>11109</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7650</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a8bf090c5b20323e3dae7eb394e435e3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>282015</filesize>
+          <mtime>2025-07-10 04:13:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7652">
+      <docid>7652</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11129">
+          <fileid>11129</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7652</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8a8a0da8030b01d334afa89521d476a6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>506687</filesize>
+          <mtime>2025-07-10 04:18:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7653">
+      <docid>7653</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11131">
+          <fileid>11131</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7653</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d4c8771b36dca20798752d7fb598d2b1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>203764</filesize>
+          <mtime>2025-07-10 04:19:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/326/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>326</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>125</userid>
+  <dir>disk0/00/00/03/26</dir>
+  <lastmod>2025-07-10 06:43:15</lastmod>
+  <status_changed>2025-07-10 06:23:59</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/326/2/BAB%201.pdf|/style/images/fileicons/text.png;/id/eprint/326/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/326/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/326/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/326/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/326/6/BAB%205.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ahmad Muhidin</family>
+        <given>R Dindin</given>
+      </name>
+      <id>rdindinahmad66@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Moh.rofi'i</family>
+        <given>Moh.rofi'i</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mutmainnah</family>
+        <given>Mutmainnah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Gofir</family>
+        <given>Moh. Ali</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Moh.rofi'i (2121049006)</item>
+  </corp_creators>
+  <title>استراتيجية المعلم في تعليم الكتابة باللغة العربية لطلاب الصف الصفري&#13;
+في معهد شيخنا محمد خليل بنكلان&#13;
+ سنة الدراسية ٢٠٢٤-٢٠٢٥</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+    <item>LC</item>
+    <item>Z665</item>
+  </subjects>
+  <abstract>ملخص البحث&#13;
+&#13;
+تهدف هذه الدراسة إلى تحليل استراتيجيات المعلم في تعليم مهارة الكتابة باللغة العربية لطلاب الصف الصفري في معهد شيخنا محمد خليل بنكلان خلال السنة الدراسية ٢٠٢٤-٢٠٢٥.&#13;
+المشريف: محمد رافعي الماجستير&#13;
+الكلمات المفتاحية: استراتيجيات التعليم، مهارات الكتابة، اللغة العربية، الصف الصفري، معهد شيخنا محمد خليل بنكلان&#13;
+&#13;
+ تستخدم هذه الدراسة منهجًا وصفيًا نوعيًا معتمدًا على أساليب الملاحظة والتوثيق لجمع البيانات. يركز البحث على مدى تأثير استراتيجيات المعلم في تنمية مهارات الكتابة لدى الطلاب بشكل تدريجي ومستدام.&#13;
+أظهرت نتائج البحث أن المعلمين يتبعون ثلاث استراتيجيات رئيسية في عملية التعلم، وهي: (١) استراتيجية التقليد (التقليد)، حيث يطلب من الطلاب نسخ الكتابة المقدمة من المعلم كأمثلة؛ (٢) استراتيجية التكرار (التكرير)، التي تهدف إلى تعزيز حفظ وفهم الطلاب للأنماط اللغوية من خلال التمارين المتكررة؛ و(٣) استراتيجية التطوير (التطوير)، حيث يشجع المعلم الطلاب على تطوير الجمل وفقًا للنماذج التي تم تعلمها. تساعد هذه الاستراتيجيات في تطوير التفكير النقدي والإبداعي لدى الطلاب.كما أظهرت الدراسة أن التفاعل النشط بين المعلم والطلاب، إضافة إلى البيئة التعليمية المناسبة، يشكلان عوامل رئيسية لنجاح هذه الاستراتيجيات. ومع ذلك، تم الإشارة إلى بعض التحديات مثل ضعف المهارات الأساسية في الكتابة لدى الطلاب وقلة الموارد التعليمية.وفي الختام، تؤكد الدراسة على أن استخدام استراتيجيات تعليمية تكيفية ومبنية على السياق يسهم في تحسين فعالية تعلم الكتابة باللغة العربية لدى الطلاب في المرحلة الأساسية.</abstract>
+  <date>2024-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholill</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

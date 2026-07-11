@@ -1,0 +1,271 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/56">
+  <eprintid>56</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/525">
+      <docid>525</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/843">
+          <fileid>843</fileid>
+          <datasetid>document</datasetid>
+          <objectid>525</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a614de7a31e54ffef54b096de5e7047e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1114316</filesize>
+          <mtime>2025-06-03 07:36:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/526">
+      <docid>526</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/845">
+          <fileid>845</fileid>
+          <datasetid>document</datasetid>
+          <objectid>526</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5c6643d70ee81c9bba8937339a140d1f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>376530</filesize>
+          <mtime>2025-06-03 07:37:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/527">
+      <docid>527</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/847">
+          <fileid>847</fileid>
+          <datasetid>document</datasetid>
+          <objectid>527</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e7ef126eb84efb4e52b61870f910a351</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>494961</filesize>
+          <mtime>2025-06-03 07:37:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/528">
+      <docid>528</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/849">
+          <fileid>849</fileid>
+          <datasetid>document</datasetid>
+          <objectid>528</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>08f02675da5753aa203462fee8df90e3</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>305104</filesize>
+          <mtime>2025-06-03 07:37:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/529">
+      <docid>529</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/851">
+          <fileid>851</fileid>
+          <datasetid>document</datasetid>
+          <objectid>529</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>08ef70d4dd06be104d4ec4ff7cf95f9e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>765188</filesize>
+          <mtime>2025-06-03 07:37:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/530">
+      <docid>530</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/853">
+          <fileid>853</fileid>
+          <datasetid>document</datasetid>
+          <objectid>530</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f0e187d4e36e86e27cd3229437e54ddf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>178891</filesize>
+          <mtime>2025-06-03 07:37:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/531">
+      <docid>531</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/855">
+          <fileid>855</fileid>
+          <datasetid>document</datasetid>
+          <objectid>531</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>67ca0405a34c1766ae39b7c433c79160</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1228458</filesize>
+          <mtime>2025-06-03 07:37:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/56/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>56</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>19</userid>
+  <dir>disk0/00/00/00/56</dir>
+  <lastmod>2025-06-03 08:13:40</lastmod>
+  <status_changed>2025-06-03 07:36:35</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/56/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/56/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/56/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/56/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/56/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/56/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/56/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Bushiri</family>
+        <given>Bushiri</given>
+      </name>
+      <id>akhmadbushiri2@mail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Hindun (2107078907)</item>
+  </corp_creators>
+  <title>ANALISIS KONTEN INSTAGRAM @ASHAB.LUGHAH DALAM PEMBELAJARAN BAHASA ARAB ONLINE</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+    <item>P1</item>
+    <item>PA</item>
+  </subjects>
+  <keywords>Instagram, @ashab.lughah, pembelajaran bahasa Arab online, Analisis Konten</keywords>
+  <abstract>بوصيري (2025): تحليل المحتوى على إنستجرام @ashab.lughah في تعليم اللغة العربية عبر الإنترنت &#13;
+الكلمات الأساسية: إنستجرام، @ashab.lughah، تعليم اللغة العربية عبر الانترنت، تحليل المحتوى&#13;
+يهدف هذا البحث إلى تحليل محتوى حساب الإنستجرام @ashab.lughah  بوصفه وسيلةً لتعليم اللغة العربية عن بُعد. وتنبع خلفية البحث من تزايد استخدام وسائل التواصل الاجتماعي في المجال التعليمي، وخصوصًا في تعليم اللغات الأجنبية. ويُعَدّ إنستجرام منصةً بصريةً تعاملية ذات قدرة عالية على تقديم محتوى تعليمي جذّاب وسهل الوصول.&#13;
+استخدم هذا البحث منهجًا وصفيًا نوعيًا بتصميم دراسة الحالة، باستخدام تقنيات الملاحظة، والتوثيق، والمقابلة. وقد جُمعت البيانات من منشورات الحساب خلال الفترة من ديسمبر ٢٠٢٤ إلى مايو ٢٠٢٥، مع الاستناد إلى مصادر أدبية داعمة.&#13;
+أظهرت النتائج أنّ الحساب يقدّم خمسة أنواع رئيسية من محتوى اللغة العربية، يركّز أكثرها على المفردات بنسبة ٣٨٪. ويُعرض المحتوى بأسلوب إبداعي يتناسب مع خصائص وسائل التواصل لتيسير الفهم.تعتمد استراتيجية العرض على ميزات إنستجرام مثل الريلز، ولغة ودّية، وتفاعل نشط مع المتابعين. وقد ثبتت فعالية الحساب في تحفيز المتعلّمين وتعزيز اكتساب المفردات في سياق التعلم الرقمي.</abstract>
+  <date>2025-06-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>95</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>المراجع العربية&#13;
+ألفان سوجيفري. 2022. تحليل تعليم اللغة العربية في المدون المصفر لإنستجرام  @arabiyahtalk  على ضوء المدخل الاتصالي. مالانج: جامعة مولانا مالك إبراهيم الاسلامية الحكومية.&#13;
+حسناتيكا أديتيا. 2022.  تحليل محتوى إنستجرام @kosasibahasa في تعليم اللغة العربية. فونوروغو.  &#13;
+مولاز. 2020. تطوير وسيلة تعليم اللغة العربية اعتمادًا على سبايركل محرر الفيديو. عربيًا: مجلة قسم اللغة العربية.&#13;
+مصطفى الغيلاني. 1993. جامع الدروس العربي. بيروت: المكتبة العصرية. &#13;
+&#13;
+المراجع الإندونسية&#13;
+Andriani, Asna, ‘Urgensi Pembelajaran Bahasa Arab Dalam Pendidikan Islam’, Ta’allum: Jurnal Pendidikan Islam, 3.1 (2015), pp. 39–56, doi:10.21274/taalum.2015.3.1.39-56&#13;
+Evi Nurus Suroiyah, ‘Manfaat Pembelajaran Bahasa Arab Untuk Meningkatkan Kemahiran Istima’’, Muhadasah: Jurnal Pendidikan Bahasa Arab, 2 (2020), pp. 16–26&#13;
+Fa’uzobihi, Fa’uzobihi, Awaluddin Tjalla, and Richardus Eko Indrajit, ‘Potret Kesenjangan Pembelajaran Jarak Jauh’, JISIP (Jurnal Ilmu Sosial Dan Pendidikan), 5.3 (2021), pp. 412–18, doi:10.58258/jisip.v5i3.2210&#13;
+Farhan Fauzan, Muhamad, Ihsan Abdul Aziz, Haunan Nisa, Salwa Shofiyyah, and Ahmad Fu’adin, ‘Tafsir Konten Bahasa Arab: Pandangan Mahasiswa Terhadap Penggunaan Bahasa Arab Di Era Digital’, Perspektif: Jurnal Pendidikan Dan Ilmu Bahasa, 1, 2024&#13;
+Fronika, Winda, ‘Pengaruh Media Sosial Terhadap Sikap Remaja’, Fak. Ilmu Pendidik. Univ. Negeri Padang., 2019, pp. 1–15 &lt;https://osf.io/g8cv2/download&gt;&#13;
+Fuadah, Salimatul, ‘Penggunaan Media Instagram @Nahwu_Pedia Dalam Mahārah Al Qira’ah Dan Mahārah Al Kitabah Mahasiswa Bahasa Arab’, Studi Arab, 11.2 (2020), pp. 137–51, doi:10.35891/sa.v11i2.2513&#13;
+Husin, Hisana Zahran Dhia, and Luthfia Khoiriyatunnisa, ‘Pemanfataan Platfrom Instagram Sebagai Media Pembelajaran Bahasa Arab Untuk Pemula’, Konferensi Nasional Bahasa Arab (KONASBARA) VII, 2021, pp. 543–54 &lt;https://jurnal.umj.ac.id/index.php/SAMASTA/article/view/7146&gt;&#13;
+Istarani, ‘Model Pembelajaran Inovatif, Medan’, 2014, pp. 121–24&#13;
+Kaplan, Andreas M., and Michael Haenlein, ‘Users of the World, Unite! The Challenges and Opportunities of Social Media’, Business Horizons, 53.1 (2010), pp. 59–68, doi:10.1016/j.bushor.2009.09.003&#13;
+Kurniati, Depi, ‘Penggunaan Media Sosial Dalam Pembelajaran Bahasa Arab Dengan Model Blended Learning’, Ta’limi | Journal of Arabic Education and Arabic Studies, 1.2 (2022), pp. 119–38, doi:10.53038/tlmi.v1i2.32&#13;
+Laily, Irene Mardiatul, Anita Puji Astutik, and Budi Haryanto, ‘Instagram Sebagai Media Pembelajaran Digital Agama Islam Di Era 4.0’, Munaddhomah: Jurnal Manajemen Pendidikan Islam, 3.2 (2022), pp. 160–74, doi:10.31538/munaddhomah.v3i2.250&#13;
+Leli, Isnaini, Siti Aisyah, and Esa Saputro, ‘KONTEN MEDIA SOSIAL SEBAGAI ALTERNATIF DALAM PEMBELAJARAN BAHASA ARAB’, 2025, pp. 49–66&#13;
+Mulawarman, Mulawarman, and Aldila Dyas Nurfitri, ‘Perilaku Pengguna Media Sosial Beserta Implikasinya Ditinjau Dari Perspektif Psikologi Sosial Terapan’, Buletin Psikologi, 25.1 (2017), pp. 36–44, doi:10.22146/buletinpsikologi.22759&#13;
+Muradi, Ahmad, ‘Tujuan Pembelajaran Bahasa Asing (Arab) Di Indonesia’, Al-Maqoyis, 1.1 (2013), pp. 128–37 &lt;http://jurnal.uin-antasari.ac.id/index.php/maqoyis/article/viewFile/182/123&gt;&#13;
+Prananingrum, Afiffah Vinda, Ikhwan Nur Rois, and Anna Sholikhah, ‘KAJIAN TEORITIS MEDIA PEMBELAJARAN BAHASA ARAB’, 2020, pp. 303–19&#13;
+Pujiono, Andrias, ‘Media Sosial Sebagai Media Pembelajaran Bagi Generasi Z’, Didache: Journal of Christian Education, 2.1 (2021), p. 1, doi:10.46445/djce.v2i1.396&#13;
+Rini, Damayanti, ‘Diksi Dan Gaya Bahasa Dalam Media Sosial Instagram’, Jurnal Widyaloka Ikip Widya Darma, 5.3 (2018), pp. 261–78&#13;
+Saputra, Hadi, Marsiah Marsiah, and Cecep Zakarias El Bilad, ‘Analisis Kualitas Instagram @kursus_arab_alazhar Dalam Pembelajaran Bahasa Arab Online’, El-Tsaqafah : Jurnal Jurusan PBA, 20.1 (2021), pp. 31–51, doi:10.20414/tsaqafah.v20i1.3107&#13;
+Sari, Puspita Meutia, ‘Fenomena Penggunan Media Sosial Instagram Sebagai Komunikasi Pembelajaran Agama Islam’, Jurnal Ilmu Komunikasi - Konsentrasi Hubungan Masyarakat, 4.2 (2017), pp. 1–13&#13;
+Strategi, D A N, Menuju Pembelajaran, and Yang Efektif, ‘El-Fusha : Jurnal Bahasa Arab Dan Pendidikan PEMBELAJARAN BAHASA ARAB DI ERA DIGITAL : TANTANGAN , Abdul Ghofur , 2 Restu Budiansyah Riski Universitas Hasyim Asy ’ Ari , Indonesia Email : Abdulghofurpba@gmail.Com El-Fusha : Jurnal Bahasa Arab Dan Pendidik’, 5.1 (2024), pp. 15–28&#13;
+Syahril, Mardhatillah, Puput Nurshafnita, and Fauziah Nasution, ‘Metode Dalam Pembelajaran Bahasa Arab’, EduInovasi: Journal of Basic Educational Studies, 3.1 (2023), pp. 91–96, doi:10.47467/edui.v3i1.2869&#13;
+Taubah, Miftachul, ‘Maharah Dan Kafa’ah Dalam Pembelajaran Bahasa Arab’, Studi Arab, 10.1 (2019), pp. 31–38, doi:10.35891/sa.v10i1.1765</referencetext>
+</eprint>

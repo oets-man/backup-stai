@@ -1,0 +1,4 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-06-16T11:53:25Z","admin","","157.15.216.82","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","0ba30db3b6bea2fb1d20320def8ca183"
+"2025-06-16T16:06:39Z","annas alfian","","125.164.0.222","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","60","12e6daef243ade01780b6315ec41f74b"
+"2025-06-16T16:17:45Z","annas alfian","","125.164.0.222","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","60","e9c94ee3f6a67eb7717ab603ba20552d"

@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/322">
+  <eprintid>322</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7471">
+      <docid>7471</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10850">
+          <fileid>10850</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7471</objectid>
+          <filename>pendahuluan el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2b0a5873aa1c5d3df236ad294a2d027a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2016459</filesize>
+          <mtime>2025-07-09 08:15:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/1/pendahuluan%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7472">
+      <docid>7472</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10852">
+          <fileid>10852</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7472</objectid>
+          <filename>bab1 el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8b106500d786f49a3414ba45df757b39</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>265828</filesize>
+          <mtime>2025-07-09 08:16:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/2/bab1%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab1 el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7473">
+      <docid>7473</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10854">
+          <fileid>10854</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7473</objectid>
+          <filename>bab2 el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2a41597d91a84f016d8f25720ab57144</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>583079</filesize>
+          <mtime>2025-07-09 08:16:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/3/bab2%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab2 el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7474">
+      <docid>7474</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10856">
+          <fileid>10856</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7474</objectid>
+          <filename>bab3 el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>392206c67d09629b548d2f1e81e9e5fd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>350077</filesize>
+          <mtime>2025-07-09 08:16:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/4/bab3%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab3 el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7475">
+      <docid>7475</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10858">
+          <fileid>10858</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7475</objectid>
+          <filename>bab 4 el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>965b2a1f7d4208ba3d136ccf0645bbef</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455317</filesize>
+          <mtime>2025-07-09 08:16:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/5/bab%204%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4 el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7476">
+      <docid>7476</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10860">
+          <fileid>10860</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7476</objectid>
+          <filename>bab 5 el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>1e9de7971ab6c76840b3363ed034b09d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>248813</filesize>
+          <mtime>2025-07-09 08:17:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/6/bab%205%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5 el.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7477">
+      <docid>7477</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10862">
+          <fileid>10862</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7477</objectid>
+          <filename>lampiran el.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>91b65af1fece562435ee5455daf11b31</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1511998</filesize>
+          <mtime>2025-07-09 08:17:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/322/7/lampiran%20el.pdf</url>
+        </file>
+      </files>
+      <eprintid>322</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran el.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>97</userid>
+  <dir>disk0/00/00/03/22</dir>
+  <lastmod>2025-07-09 08:17:18</lastmod>
+  <status_changed>2025-07-09 08:14:24</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/322/1/pendahuluan%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/2/bab1%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/3/bab2%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/4/bab3%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/5/bab%204%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/6/bab%205%20el.pdf|/style/images/fileicons/text.png;/id/eprint/322/7/lampiran%20el.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

@@ -1,0 +1,5 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2026-06-17T02:25:54Z","admin","","114.5.111.159","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","e5edab3840a5f76fe44f8d8e7e891f55"
+"2026-06-17T02:29:16Z","admin","","202.65.229.219","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","40693dcb65e66611cbe810b5ac839911"
+"2026-06-17T07:01:40Z","nur hafifah","","182.8.67.225","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1","http://repository.iaisyaichona.ac.id/cgi/users/home","success","146","fcfcf9e22cacd3d569583da354e830a7"
+"2026-06-17T07:19:03Z","admin","","202.65.229.219","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0","http://repository.iaisyaichona.ac.id/cgi/users/home","success","1","54d1f0ece2366e1e15cf8c27b283f5bf"

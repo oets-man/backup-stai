@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/214">
+  <eprintid>214</eprintid>
+  <rev_number>7</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4956">
+      <docid>4956</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7095">
+          <fileid>7095</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4956</objectid>
+          <filename>pendahuluan aini 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9f030929d44e20bd832607996472e097</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1129609</filesize>
+          <mtime>2025-06-17 13:08:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/214/1/pendahuluan%20aini%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>214</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan aini 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4957">
+      <docid>4957</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7097">
+          <fileid>7097</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4957</objectid>
+          <filename>bab 1 aini.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>13991d98cf127e23f6deeb952d60e282</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>311397</filesize>
+          <mtime>2025-06-17 13:08:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/214/2/bab%201%20aini.pdf</url>
+        </file>
+      </files>
+      <eprintid>214</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 1 aini.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4958">
+      <docid>4958</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7099">
+          <fileid>7099</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4958</objectid>
+          <filename>bab 2 aini.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>51b596b2555271dca519a2bd3ff1f6c9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>541303</filesize>
+          <mtime>2025-06-17 13:08:32</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/214/3/bab%202%20aini.pdf</url>
+        </file>
+      </files>
+      <eprintid>214</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2 aini.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4959">
+      <docid>4959</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7101">
+          <fileid>7101</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4959</objectid>
+          <filename>bab 3 aini.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>96a70465d7167e874db7951e5956633e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>430319</filesize>
+          <mtime>2025-06-17 13:08:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/214/4/bab%203%20aini.pdf</url>
+        </file>
+      </files>
+      <eprintid>214</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3 aini.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4960">
+      <docid>4960</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7103">
+          <fileid>7103</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4960</objectid>
+          <filename>bab 4 aini.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>da190cc347ee3a7fa86af65c7e936957</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>515653</filesize>
+          <mtime>2025-06-17 13:08:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/214/5/bab%204%20aini.pdf</url>
+        </file>
+      </files>
+      <eprintid>214</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4 aini.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>57</userid>
+  <dir>disk0/00/00/02/14</dir>
+  <lastmod>2025-06-17 13:08:43</lastmod>
+  <status_changed>2025-06-17 13:06:46</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/214/1/pendahuluan%20aini%201.pdf|/style/images/fileicons/text.png;/id/eprint/214/2/bab%201%20aini.pdf|/style/images/fileicons/text.png;/id/eprint/214/3/bab%202%20aini.pdf|/style/images/fileicons/text.png;/id/eprint/214/4/bab%203%20aini.pdf|/style/images/fileicons/text.png;/id/eprint/214/5/bab%204%20aini.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

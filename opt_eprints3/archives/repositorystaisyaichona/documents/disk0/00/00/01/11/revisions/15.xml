@@ -1,0 +1,259 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/111">
+  <eprintid>111</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2112">
+      <docid>2112</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3053">
+          <fileid>3053</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2112</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5565e6739d39f32cc8913bdd62a22aac</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1772387</filesize>
+          <mtime>2025-06-09 23:24:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/2/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2113">
+      <docid>2113</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3056">
+          <fileid>3056</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2113</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f974813594cc7816a26e6e071cdfe439</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>777577</filesize>
+          <mtime>2025-06-09 23:28:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/3/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2114">
+      <docid>2114</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3058">
+          <fileid>3058</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2114</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>48fb0b1bbc6f2488a121f5bcf6234dda</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>759053</filesize>
+          <mtime>2025-06-09 23:29:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/4/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2115">
+      <docid>2115</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3060">
+          <fileid>3060</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2115</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>24dfb4b5a69d9a198d9b58ebde5e7d65</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>494533</filesize>
+          <mtime>2025-06-09 23:30:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/5/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2116">
+      <docid>2116</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3062">
+          <fileid>3062</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2116</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>81e63306109b1fd5f02cd703aaa14642</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1548061</filesize>
+          <mtime>2025-06-09 23:30:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/6/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2117">
+      <docid>2117</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3064">
+          <fileid>3064</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2117</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bb471927d35bfbca74da14884bbe33d6</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>364631</filesize>
+          <mtime>2025-06-09 23:30:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/7/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2118">
+      <docid>2118</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3066">
+          <fileid>3066</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2118</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4273d4cf73c87c16cadaa1dbdd6b4060</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375449</filesize>
+          <mtime>2025-06-09 23:31:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/111/8/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>111</eprintid>
+      <pos>8</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>26</userid>
+  <dir>disk0/00/00/01/11</dir>
+  <lastmod>2025-06-10 00:08:56</lastmod>
+  <status_changed>2025-06-10 00:08:56</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/111/2/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/111/3/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/111/4/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/111/5/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/111/6/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/111/7/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/111/8/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Amalia</family>
+        <given>Ardina</given>
+      </name>
+      <id>Ardynaamelia@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mulyohadi</family>
+        <given>R. Arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>R. Arif Mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS TINDAK PIDANA PERDAGANGAN MARGA SATWA LIAR YANG DILINDUNGI DI JAWA TIMUR DALAM PERSPEKTIF UNDANG-UNDANG NOMOR 5 TAHUN 1990 DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HD</item>
+    <item>HF</item>
+  </subjects>
+  <keywords>Perdagangan illegal,satwa liar,sanksi.</keywords>
+  <abstract>Ardina Amalia, 2025. 11636210031. Analisis Yuridis Tindak Pidana Perdagangan Marga Satwa Liar Yang Dilindungi Di Jawa Timur Dalam Perspektif Undang-Undang Nomor 5 Tahun 1990 Dan Hukum Pidana Islam. &#13;
+Program Studi Hukum Pidana Islam Fakultas Hukum dan Syari’ah Institut Agama Islam (IAI) Syaichona Mohammad Cholil Bangkalan. Pembimbing: Dr. R. Arif Mulyohadi S.H., M.hum.&#13;
+&#13;
+Masalah pokok dalam penelitian ini adalah mengenai maraknya praktik perdagangan satwa liar yang dilindungi oleh oknum-oknum yang tidak bertanggung jawab merupakan perbuatan illegal seperti yang tercantum dalam Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya khususnya Pasal 21 ayat (2) dan pelaku atau pembeli sama-sama tergolong sebagai perbuatan yang melanggar hukum karena merusak kelestarian satwa beserta ekosistemnya. Bahkan dalam catatan kejahatan hukum Transnasional di dunia, perdagangan satwa liar masuk dalam perdagangan ke lima setelah kasus narkoba, pemalsuan-pemalsuan, perdagangan manusia, dan minyak.&#13;
+&#13;
+Teknik pengumpulan data yang digunakan dalam penelitian ini adalah teknik kepustakaan (library research), yaitu teknik dengan cara melakukan inventarisasi terhadap peraturan perundang-undangan, dokumen, serta artikel, dan jurnal. Tipe penelitian yang digunakan penulis dalam menganalisis data adalah penelitian kualitatif yang bersifat deskriptif karena penganalisisan data untuk menggambarkan suatu masalah berikut jawaban dan pemecahannya menggunakan uraian-uraian kalimat yang diperoleh dari data-data yang sudah disimpulkan.&#13;
+&#13;
+Sanksi pelaku tindak pidana sebagaimana diatur dalam Undang-Undang KSDAHE Pasal 40 ayat (2) Undang-Undang Nomor 5 Tahun 1990 bagi orang yang sengaja melakukan pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 1 ayat (2) tersebut adalah dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp 100.000.000,00 (seratus juta rupiah). Adapun hukuman yang diberikan untuk pelaku perdagangan satwa yang dilindungi secara ilegal menurut Hukum Islam termasuk jarimah ta’zir.&#13;
+&#13;
+Kata kunci: Perdagangan illegal, satwa liar, sanksi.</abstract>
+  <date>2025-05-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>90</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

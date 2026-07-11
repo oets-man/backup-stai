@@ -1,0 +1,351 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/231">
+  <eprintid>231</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5338">
+      <docid>5338</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7650">
+          <fileid>7650</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5338</objectid>
+          <filename>PENDAHULUAN (2).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>17f409c8681d7deeea4983327075472a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1701359</filesize>
+          <mtime>2025-06-23 16:15:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/1/PENDAHULUAN%20%282%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN (2).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5339">
+      <docid>5339</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7652">
+          <fileid>7652</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5339</objectid>
+          <filename>BABI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bc232f17bb833f3ff677a4fc2882cba0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>375261</filesize>
+          <mtime>2025-06-23 16:15:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/2/BABI.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BABI.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5340">
+      <docid>5340</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7654">
+          <fileid>7654</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5340</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a10b30b89b72e1ee4bd6e33a435b9121</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>501567</filesize>
+          <mtime>2025-06-23 16:15:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5341">
+      <docid>5341</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7656">
+          <fileid>7656</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5341</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cccf47173fa927cad9bd2bf205ea3e25</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>323883</filesize>
+          <mtime>2025-06-23 16:15:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5342">
+      <docid>5342</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7658">
+          <fileid>7658</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5342</objectid>
+          <filename>BAB IIII.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>24fb681cead608b4dd6b8810df4f0b2c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>539595</filesize>
+          <mtime>2025-06-23 16:15:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/5/BAB%20IIII.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IIII.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5343">
+      <docid>5343</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7660">
+          <fileid>7660</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5343</objectid>
+          <filename>BAB IIIII.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7804164c6a70b3187cc9d2f58407d4bb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>303773</filesize>
+          <mtime>2025-06-23 16:16:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/6/BAB%20IIIII.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IIIII.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5344">
+      <docid>5344</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/7662">
+          <fileid>7662</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5344</objectid>
+          <filename>LAMPIRAN Norhayati (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>76a629fc470bc50a036e9472a2471c13</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1476893</filesize>
+          <mtime>2025-06-23 16:16:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/231/7/LAMPIRAN%20Norhayati%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>231</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN Norhayati (1).pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>73</userid>
+  <dir>disk0/00/00/02/31</dir>
+  <lastmod>2025-06-23 16:48:36</lastmod>
+  <status_changed>2025-06-23 16:14:11</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/231/1/PENDAHULUAN%20%282%29.pdf|/style/images/fileicons/text.png;/id/eprint/231/2/BABI.pdf|/style/images/fileicons/text.png;/id/eprint/231/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/231/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/231/5/BAB%20IIII.pdf|/style/images/fileicons/text.png;/id/eprint/231/6/BAB%20IIIII.pdf|/style/images/fileicons/text.png;/id/eprint/231/7/LAMPIRAN%20Norhayati%20%281%29.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>norhayati</family>
+        <given>norhayati</given>
+      </name>
+      <id>ihay91634.@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>mardi</family>
+        <given>moh</given>
+      </name>
+      <id>mohmardi17@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ihsan</family>
+        <given>ihsan</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>hidayati</family>
+        <given>dewi</given>
+      </name>
+      <id>dewihidayati@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>dewi hidayati (2110128001)</item>
+  </corp_creators>
+  <title>implementasi penjualan dengan sistem faktur dalam meningkatkan kapasitas konsumen perspektif ekonomi islam di toko buah habibie banjarmasin kalimantan selatan</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+  </subjects>
+  <keywords>Kata Kunci: Jual Beli, Faktur, Ekonomi Islam.</keywords>
+  <abstract>Transaksi merupakan bagian penting dari aktivitas ekonomi yang terjadi dalam kehidupan &#13;
+sehari-hari. Dalam dunia modern, transaksi menjadi dasar dari berbagai kegiatan perdagangan, &#13;
+baik dalam skala kecil maupun besar. Penjualan dengan berbagai sistem tersebut bisa berupa &#13;
+penjualan secara kredit, sistem penjualan konvensional, sistem penjualan online dan masih banyak &#13;
+lagi sistem penjualan lainnya yang terdapat dalam transaksi jual beli. Penelitian ini menggunakan &#13;
+sistem penjualan yang berupa faktur. Berdasarkan latar belakang tersebut, peneliti tertarik dan &#13;
+ingin mengkaji lebih dalam tentang implementasi penjualan dengan sistem faktur. Tujuan &#13;
+penelitian ini adalah untuk mengetahui bagaimana implementasi penjualan dengan sistem faktur &#13;
+dalam meningkatkan kapasitas konsumen dan bagaimana implementasi penjualan dengan sistem &#13;
+faktur dalam meningkatkan kapasitas konsumen perspektif ekonomi Islam di toko buah Habibie &#13;
+Banjarmasin Kalimantan Selatan. Penelitian ini menjelaskan tentang jual beli, sistem faktur, &#13;
+kapasitas konsumen dan menjelaskan tentang ekonomi Islam.&#13;
+ Desain penelitian ini adalah penelitian pendekatan kualitatif dengan rancangan penelitian &#13;
+fenomenologi. Subjek penelitiannya adalah kepada pemilik toko buah Habibie Banjarmasin &#13;
+Kalimantan Selatan, karyawan dan konsumen yang terlibat dalam penerapan penjualan sistem &#13;
+faktur. Metode pengumpulan datanya dilakukan dengan observasi, wawancara mendalam dengan &#13;
+sumber primer dan dokumentasi. Analisis datanya menggunakan deskriptif kualitatif. &#13;
+ Hasil penelitian menunjukkan Sistem faktur yang diterapkan di toko buah Habibie ini &#13;
+adalah bentuk faktur biasa atau sederhana dan masih dilakukan secara manual. Pembayarannya &#13;
+diberi waktu jangka panjang maksimal 7 hari setelah barang laku terjual, dengan opsi pembayaran &#13;
+bertahap, untuk membantu meringankan beban keuangan pelanggan. Semua rincian pesanan &#13;
+tertulis difaktur yang terdiri dari tiga rangkap atau salinan, yang kemudian konsumen dapat &#13;
+membawa buahnya tanpa harus membayarnya terlebih dahulu. Toko buah Habibie menerapkan &#13;
+sistem pengingat yang hanya berupa pengiriman foto catatan faktur lewat WhatsApp untuk &#13;
+pengingat tanggal jatuh tempo. Penerapan sistem faktur di toko Buah Habibie mempunyai fungsi &#13;
+transaksional semata, sistem ini berperan sebagai instrumen yang selaras dengan prinsip-prinsip &#13;
+ekonomi Islam, dengan menekankan transparansi dan kemudahan akses informasi. Sistem faktur &#13;
+ini secara efektif meningkatkan kapasitas konsumen. Sistem faktur menurut perspektif ekonomi &#13;
+Islam menyimpan konsep kejujuran, keadilan, menghindari riba, kewajiban zakat maal jika sudah &#13;
+memenuhi dan prinsip Tadbir dalam ekonomi Islam. Sistem faktur yang diterapkan di toko buah &#13;
+Habibie ini beroperasi berdasarkan akad Bai' Al-Muajjal dan telah sesuai berdasarkan dengan &#13;
+prinsip akad Bai’ Al-Muajjal, yang merupakan sebuah instrumen keuangan syariah yang relevan &#13;
+dalam konteks ekonomi Islam.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Al- Qur’an dan Terjemahannya, Bandung: PT. Cordoba Internasional Indonesia, &#13;
+2012.&#13;
+Ali Hasan, M. Berbagai Macam Transaksi dalam Islam, Jakarta: Raja Grafindo &#13;
+Persada, 2016.&#13;
+Abd al Rahman, Al-jaziri. Kitab Fiqh Ala al-Mazahib al-Arba’ah. Turki: Ikhla &#13;
+Wakif,2013.&#13;
+Al- Zuhaili, Wahhab. Al-Fiqh al-Islam wal Adillatuh, Bairut: Dar al-Fikr, 2018.&#13;
+Amin Suma, M. Hukum Keluarga Islam di Dunia Islam, Jakarta: Raja &#13;
+Grafindo,2014.&#13;
+Adinugraha, Hendri Hermawan dan Mila Sartika. Konsep dan implementasi &#13;
+sistem ekonomi Islam: Analisis terhadap praktik aktivitas ekonomi berbasis &#13;
+prinsip Syariah, Semarang: Syiar media publishing,2018.&#13;
+Ariyanto, Aris. Manajemen Pemasaran, Bandung: Widina Bakti Persada,2023.&#13;
+Annabila, Alkis. Tadbir, Letakkan Dunia Pada Tanganmu, dan Akhirat Pada &#13;
+Hatimu https://mutiarazuhud.wordpress.com diakses tanggal 6 Mei 2025.&#13;
+Basri, K. Penilaian Risiko Pekerjaan Manual Handling” https://eprints.unm.ac.id &#13;
+diakses tanggal 4 Mei 2025.&#13;
+Daves, Susanto. Pengaruh Tata Kelola Perusahaan dan Karakteristik Perusahaan &#13;
+Terhadap Pengungkapan Tanggung Jawab Sosial Perusahaan, Jurnal &#13;
+Ekonomi dan Keuangan, 2(4),2018.&#13;
+Gunawan, Imam. Metode Penelitian Kualitatif. Jakarta: Bumi Aksara, 2015.&#13;
+Hasibuan, Indra Mualim &amp; Marliyah. Kendala Aksesibilitas Pembiayaan Usaha &#13;
+Mikro Kecil dan Menengah (UMKM) Dari Lembaga Keuangan&#13;
+https://journal.unwira.ac.id Diakses tanggal 4 Mei 2025.&#13;
+Hawari, Fi. Integritas Nilai agama Islam Dalam Praktik Manajemen &#13;
+Perusahaan” htttps://maryamsejahtera.com, Diakses tangal 6 Mei 2025.&#13;
+Helsen, Kristiaan. Global Marketing Manajemen.Wiley,2022.&#13;
+78&#13;
+Indarwati. Bai’ Al-Muajjal Dalam Perspektif Ekonomi Islam&#13;
+http://repository.iainbengkulu.ac.id diakses tanggal 08 Mei 2025&#13;
+Kimmel, Kieso dan Weygandt. Akuntansi Keuangan, Erlangga:2018.&#13;
+Mahendra, MM. Pengaruh Umur, Pendidikan, dan Pendapatan terhadap minat &#13;
+beli konsumen https://media.neliti.com. Diakses tanggal 4 Mei 2025&#13;
+Michael Huberman, Matthew dan Miles. Analisis Data Kualitatif. Jakarta: UI�Press,1992.&#13;
+Mitchell,O.S. &amp; Lusardi, A. Literasi Keuangan,2019.&#13;
+Muhammad, Prinsip-prinsip Ekonomi Islam. Jakarta: Rajawali, 2019.&#13;
+Mustofa, Imam. Fiqh Muamalah Kontemporer. Jakarta: Raja Grafindo Persada, &#13;
+2016.&#13;
+Nurul, Ainun Sya’diah. Keseimbangan dan Keadilan Ekonomi Islam Era Society &#13;
+https://stitbima.ac.id. Diakses tanggal 6 Mei 2025 &#13;
+P. Kotler, &amp; Armstrong, G. Prinsip-prinsip Pemasaran. 2018&#13;
+P. Kotler, &amp; Armstrong, G. Principles of Marketing. Jakarta: Pearson Education, &#13;
+2018.&#13;
+Schroeder, Richard G. Financial Accounting Theory and Analysis:Text and &#13;
+Cases,2022.&#13;
+Rosyda, Pengertian Faktur, Fungsi, Komponen, Jenis, dan E-Faktur &#13;
+https://www.gramedia.com/literasi/pengertianfaktur/?srsltid=AfmBOop/201&#13;
+4/11. Diakses tanggal 6 Januari 2025.&#13;
+Rukmania, Siti. Skripsi “Analisis Penerapan E-Faktur dalam Prosedur &#13;
+Pembuatan Faktur Pajak dan Pelaporan SPT Masa PPN Pada CV. Agung &#13;
+Advertising.” Makassar: Universitas Bosowa, 2019.&#13;
+Syauqi, Faiz. Perencanaan Kapasitas. https://id.scribd.com. Diakses tanggal 7 &#13;
+Januari 2025.&#13;
+Setiawan, Arsy Dwi. Skripsi.”Akuntansi Penerapan Perhitungan Pajak &#13;
+Pertambahan Nilai dan Pelaporannya (berbasis E-Faktur) Pada CV. Pasti &#13;
+Jaya Ban” Surabaya : Universitas Bhayangkara, 2021.&#13;
+79&#13;
+Sudirman, Abdullah. Pengembangan Sistem Informasi Pengelolaan Data Faktur &#13;
+Penjualan dan Piutang Menggunakan Metode Prototype Pada PT. &#13;
+Siporennu, Makassar: The Lavenia Thesman,2017.&#13;
+Sugiyono, Metodologi Penelitian Kuantitatif, Kualitatif dan R&amp;D. Bandung: &#13;
+Alfabeta, 2016.&#13;
+Sudirman, M.,&amp;Supriyanto, Sistem Akuntansi, Yogyakarta: 2018.&#13;
+Tim Penyusun PPKI LP2M STAIS, Pedoman Penulisan Skripsi Program Studi &#13;
+Ekonomi Syariah STAI Syaichona Moh. Cholil Bangkalan. Bangkalan: Tim &#13;
+Penyusun&#13;
+Usman, Husaini., M.PD.,M.T,dkk. Metodologi Penelitian Sosial. Jakarta: PT. &#13;
+Bumi Aksara, 2017.&#13;
+Zainal, Veithzal Rival, SE, M/M/,.MBA.,CRGP. Ekonomi Mikro Islam. Jakarta: &#13;
+Bumi Aksara, 2018.</referencetext>
+</eprint>

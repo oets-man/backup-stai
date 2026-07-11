@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/125">
+  <eprintid>125</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2329">
+      <docid>2329</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3378">
+          <fileid>3378</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2329</objectid>
+          <filename>PENDAHULUAN..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bd580d94bc6c8cdd58e15f79f3392f48</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1413350</filesize>
+          <mtime>2025-06-10 07:43:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/1/PENDAHULUAN..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2330">
+      <docid>2330</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3380">
+          <fileid>3380</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2330</objectid>
+          <filename>BAB I..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e70031a97babcf8bdde392759950e559</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>361536</filesize>
+          <mtime>2025-06-10 07:43:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/2/BAB%20I..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2331">
+      <docid>2331</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3383">
+          <fileid>3383</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2331</objectid>
+          <filename>BAB II..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>14661d4d53afc02aca906270b1ad2c93</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>417690</filesize>
+          <mtime>2025-06-10 07:43:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/3/BAB%20II..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2332">
+      <docid>2332</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3385">
+          <fileid>3385</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2332</objectid>
+          <filename>BAB III..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f54033215c3c72cb3a8175297f8e3d01</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>258109</filesize>
+          <mtime>2025-06-10 07:44:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/4/BAB%20III..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2333">
+      <docid>2333</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3387">
+          <fileid>3387</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2333</objectid>
+          <filename>BAB IV..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>afb9b702f3a4480567e816ed61783a5c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>382791</filesize>
+          <mtime>2025-06-10 07:44:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/5/BAB%20IV..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2334">
+      <docid>2334</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3389">
+          <fileid>3389</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2334</objectid>
+          <filename>BAB V..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8357691fab97dfa89a8e30a549d257cd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>236590</filesize>
+          <mtime>2025-06-10 07:44:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/6/BAB%20V..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V..pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2335">
+      <docid>2335</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3391">
+          <fileid>3391</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2335</objectid>
+          <filename>LAMPIRAN..pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>008e51e73d1c56bea23de2ae30898126</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>202416</filesize>
+          <mtime>2025-06-10 07:45:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/125/7/LAMPIRAN..pdf</url>
+        </file>
+      </files>
+      <eprintid>125</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN..pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>44</userid>
+  <dir>disk0/00/00/01/25</dir>
+  <datestamp>2025-06-10 08:34:09</datestamp>
+  <lastmod>2025-06-10 08:34:09</lastmod>
+  <status_changed>2025-06-10 08:34:09</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/125/1/PENDAHULUAN..pdf|/style/images/fileicons/text.png;/id/eprint/125/2/BAB%20I..pdf|/style/images/fileicons/text.png;/id/eprint/125/3/BAB%20II..pdf|/style/images/fileicons/text.png;/id/eprint/125/4/BAB%20III..pdf|/style/images/fileicons/text.png;/id/eprint/125/5/BAB%20IV..pdf|/style/images/fileicons/text.png;/id/eprint/125/6/BAB%20V..pdf|/style/images/fileicons/text.png;/id/eprint/125/7/LAMPIRAN..pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>hosnah</family>
+        <given>hosnah</given>
+      </name>
+      <id>hosnah111003@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>el rahma</family>
+        <given>vicky</given>
+      </name>
+      <id>rahma89husen@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>munali</family>
+        <given>munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>mulyohadi</family>
+        <given>arif</given>
+      </name>
+      <id>arifdyfaz31@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>arif mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>analisis yuridis terhadap pembajakan film bioskop perspektif undang-undang nomor 28 tahun 2014 tentang hak cipta dan hukum pidana islam</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>K1</item>
+  </subjects>
+  <keywords>pembajakan film bioskop, hak cipta, Undang-Undang Nomor 28 Tahun 2014, hukum pidana Islam, perlindungan hak cipta.</keywords>
+  <abstract>Penelitian ini bertujuan untuk menganalisis pembajakan film bioskop dari perspektif hukum positif Indonesia, khususnya Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta, serta perspektif hukum pidana Islam. Pembajakan film bioskop merupakan salah satu bentuk pelanggaran hak cipta yang marak terjadi di era digital, yang berpotensi merugikan industri perfilman serta menciptakan ketidakadilan bagi pemilik hak cipta. Dalam perspektif hukum positif Indonesia, pembajakan film termasuk dalam kategori pelanggaran hak cipta yang dapat dikenakan sanksi pidana maupun perdata. Penelitian ini juga melihat dari sudut pandang hukum pidana Islam, yang menilai pembajakan sebagai tindakan yang merugikan pihak lain dan bertentangan dengan prinsip keadilan dan hak milik dalam Islam. Metode yang digunakan dalam penelitian ini adalah pendekatan normatif dengan menganalisis peraturan perundang-undangan yang relevan, serta literatur yang mendalami aspek hukum pidana Islam. Hasil penelitian menunjukkan bahwa meskipun Undang-Undang Nomor 28 Tahun 2014 memberikan perlindungan yang cukup terhadap hak cipta, implementasinya masih menghadapi berbagai tantangan. Di sisi lain, hukum pidana Islam memberikan pendekatan yang lebih menekankan pada sanksi yang bersifat preventif dan rehabilitatif, serta mendorong perbaikan moral pelaku.</abstract>
+  <date>2025-05-19</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+&#13;
+Buku&#13;
+Ahmad Hanafi. 1990. Asas-Asas Hukum Pidana Islam. Jakarta: Bulan Bintang.&#13;
+&#13;
+Alamsyah, H. A. R. S. 1984. Hukum Islam: Pengantar dan Tinjauannya. Jakarta: Penerbit Karya Toha.&#13;
+&#13;
+Fathi al-Duraini. 1984. Haqq al-Ibtikar fi al-Fiqh al-Islami al-Muqaran. Bairut: Mu’assasah al-Risalah.&#13;
+&#13;
+Ghoffar Ismail. 2006. Konsep Sariqah (Pencurian) dalam Perspektif Ulama Klasik dan Kontemporer.&#13;
+&#13;
+Hennig-Thurau, T., &amp; Sattler, H. 2004. The Impact of the Internet on the Distribution of Movies. European Journal of Marketing.&#13;
+&#13;
+Litman, J. 2001. Digital Copyright: Protecting Intellectual Property on the Internet. Prometheus Books.&#13;
+&#13;
+Maria Farida Indrati Soeprapto. 2006. Ilmu Perundang-Undangan, Dasar-Dasar dan Pembentukannya. Yogyakarta: Kanisius.&#13;
+&#13;
+Moh. Ali Aziz. 2004. Ilmu Dakwah Edisi Revisi. Jakarta: Kencana.&#13;
+&#13;
+Nawiroh Vera. 2016. Komunikasi Massa. Bogor: Ghalia Indonesia.&#13;
+&#13;
+P.A.F. Lamintang. 1994. Dasar-Dasar Hukum Pidana Indonesia. Bandung: Sinar Baru.&#13;
+&#13;
+Sudarsono. 2001. Pokok-Pokok Hukum Islam, Cet. 2. Jakarta: Rineka Cipta.&#13;
+&#13;
+Leden Marpaung. 1991. Hukum Pidana Bagian Khusus. Jakarta: Sinar Grafika.&#13;
+&#13;
+Shopar Maru Hutagalung. 2012. Hak Cipta Kedudukan dan Perannya dalam Pembangunan. Jakarta: Sinar Grafika.&#13;
+&#13;
+Towse, R. 2010. A Handbook of Cultural Economics (2nd ed.). Edward Elgar Publishing.&#13;
+&#13;
+Afrilliyanna Purba, et al. 2005. TRIPs-WTO dan Hukum HKI Indonesia, Kajian Perlindungan Hak Cipta Seni Batik Tradisional Indonesia. Jakarta: PT Rineka Cipta.&#13;
+&#13;
+ &#13;
+Endang Purwaningsih. 2005. Perkembangan Hukum Intelektual Property Rights. Bogor: Ghalia Indonesia.&#13;
+&#13;
+Lexy Moleong. 2000. Metodologi Penelitian Kualitatif. Bandung: PT. Remaja Rosdakarya.&#13;
+&#13;
+Ahmad Wardi Muslich. 2004. Pengantar Dan Asas Hukum Pidana Islam (Fiqih Jinayah), Cet. 1. Jakarta: Sinar Grafika.&#13;
+&#13;
+Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta.&#13;
+&#13;
+Jurnal/Artikel Ilmiah &amp; Website&#13;
+Teguh Imanto. “Film Sebagai Proses Kreatif dalam Bahasa Gambar”, Jurnal Komunikologi 4, no. 1 (2007): 26–28.&#13;
+Diakses pada 23 Agustus 2020. https://ejurnal.esaunggul.ac.id/index.php/Kom/article/view/193&#13;
+&#13;
+Yoyon Mudjiono. “Kajian Semiotika dalam Film”, Jurnal Ilmu Komunikasi 1, no. 1 (April): 136.&#13;
+Diakses 14 Februari 2020. http://jurnalilkom.uinsby.ac.id/index.php.jurnalilkom/article/view/10/6&#13;
+&#13;
+Rayhan Satrio Wibisono dan Rani Apriani. Penegakan Hukum Hak Cipta Terhadap Praktik Pembajakan Film Beserta Sanksi dan Dampak yang Terjadi. Jurnal Supremasi Hukum, Vol. 20, No. 1, h. 26.&#13;
+&#13;
+Artikel Website:&#13;
+&#13;
+https://artikelpendidikan.id/apa-yang-dimaksud-dengan-hukum-pidana/&#13;
+&#13;
+https://www.hukumonline.com/berita/a/pengertian-hukum-pidana-menurut-para-ahli-hukum-lt6524ee8b44187?page=1&#13;
+&#13;
+https://kumparan.com/raiyanandikaputra91/undang-undang-hak-cipta-vs-pembajakan-film-apakah-hukum-cukup-kuat-23XDf7k3WJx&#13;
+&#13;
+https://www.bing.com/search?q=pengertian%20regulasi%20menurut%20hukum&#13;
+&#13;
+&#13;
+Skripsi / Tesis / Karya Ilmiah Mahasiswa&#13;
+Erix Maulana. 2023. Ketentuan Tindak Pidana Bagi Pelaku Pembajakan Film Dalam Perspektif Hukum Pidana Islam. Skripsi, Universitas Islam Negeri Ar-Raniry, Banda Aceh.&#13;
+&#13;
+Retno Sofiati. Perlindungan Hukum Hak Cipta Lagu atas Pembajakan Lagu. Skripsi.&#13;
+&#13;
+Riandhani Septian Chandrika &amp; Raymond Edo Dewanta. Kajian Kritis Konsep Pembajakan di Bidang Hak Cipta Dalam Perspektif Hukum Positif dan Hukum Islam. Skripsi.&#13;
+&#13;
+Syarifatul Djannah. 2024. Analisis Pengampunan Hukum Balas Bunuh (Hak Qawaid) Terhadap Pelaku Begal Pembunuhan Berdasarkan Perspektif Hukum Pidana Islam. Tesis, Sekolah Tinggi Agama Islam Syaichona Moh. Cholil, Madura.&#13;
+&#13;
+Ramadhio Adi Prasetyo. Hak Kekayaan Intelektual (Hak Cipta) Sebagai Objek Waris dalam Hukum Perdata, 30 Juni.&#13;
+&#13;
+Anak Agung Gede Agung Indra Prathama, Gede Mahatma Yogiswara Winatha. Pencegahan dan Penindakan Pembajakan Film Berdasarkan Peraturan Undang – Undang Nomor 28 Tahun 2014 tentang Hak Cipta. Kecamatan Denpasar, Vol. 06, No. 02, h. 23.</referencetext>
+</eprint>

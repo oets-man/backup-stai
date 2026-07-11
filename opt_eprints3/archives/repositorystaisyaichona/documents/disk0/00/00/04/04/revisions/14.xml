@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/404">
+  <eprintid>404</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10153">
+      <docid>10153</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14974">
+          <fileid>14974</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10153</objectid>
+          <filename>bab 1 hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c2a259f7fe9eb93071991e1092cd0ea5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1491535</filesize>
+          <mtime>2025-07-17 13:38:08</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/2/bab%201%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 1 hikmah .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10154">
+      <docid>10154</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14976">
+          <fileid>14976</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10154</objectid>
+          <filename>bab 2 hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>47f11150206b41245dbcd74c0d438769</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1766020</filesize>
+          <mtime>2025-07-17 13:38:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/3/bab%202%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2 hikmah .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10155">
+      <docid>10155</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14978">
+          <fileid>14978</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10155</objectid>
+          <filename>bab 3 hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f16c8a1939bd47e94db2293ad1903d73</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1533585</filesize>
+          <mtime>2025-07-17 13:38:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/4/bab%203%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3 hikmah .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10156">
+      <docid>10156</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14980">
+          <fileid>14980</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10156</objectid>
+          <filename>bab 4 hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fc1c627c072b0e37965ee71536ebec42</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1501825</filesize>
+          <mtime>2025-07-17 13:38:39</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/5/bab%204%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4 hikmah .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10157">
+      <docid>10157</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14982">
+          <fileid>14982</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10157</objectid>
+          <filename>bab 5 hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f3ef1cb896ab8c9ab424e0dc93cf8629</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1257952</filesize>
+          <mtime>2025-07-17 13:38:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/6/bab%205%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5 hikmah .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10158">
+      <docid>10158</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14984">
+          <fileid>14984</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10158</objectid>
+          <filename>lampiran hikmah .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>32c90c972f8da7e3cc69eceb07a3faf9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2759198</filesize>
+          <mtime>2025-07-17 13:39:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/404/7/lampiran%20hikmah%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>404</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran hikmah .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>138</userid>
+  <dir>disk0/00/00/04/04</dir>
+  <lastmod>2025-08-08 07:42:45</lastmod>
+  <status_changed>2025-07-18 05:30:01</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/404/2/bab%201%20hikmah%20.pdf|/style/images/fileicons/text.png;/id/eprint/404/3/bab%202%20hikmah%20.pdf|/style/images/fileicons/text.png;/id/eprint/404/4/bab%203%20hikmah%20.pdf|/style/images/fileicons/text.png;/id/eprint/404/5/bab%204%20hikmah%20.pdf|/style/images/fileicons/text.png;/id/eprint/404/6/bab%205%20hikmah%20.pdf|/style/images/fileicons/text.png;/id/eprint/404/7/lampiran%20hikmah%20.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Hikmah</family>
+        <given>Nurul</given>
+      </name>
+      <id>hikmah7987@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hindun</family>
+        <given>Hindun</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Zaman</family>
+        <given>Qomaruz</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shomad</family>
+        <given>Ahmad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Hindun(2107078903)</item>
+  </corp_creators>
+  <title>دور الناطق الأصلي لترقية المحادثة لدى الطلاب لقسم تعليم اللغة العربية بجامعة شيخنا محمد خليل الإسلامية بنكلان&#13;
+ سنة الدراسية ۲۰۲٤ - ۲۰۲٥</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>الكلمات المفتاحية: مهارة الكلام، دور الناطق الأصلي.</keywords>
+  <abstract>أما منهج البحث الذي استخدمه الباحث فهو المنهج الكيفي، وأدوات جمع البيانات هي الملاحظة والمقابلة والوثائق. وتحليل البيانات في هذا البحث هو تخفيض البيانات وعرض البيانات واستخلاص النتائج.&#13;
+أما نتائج هذا البحث فتشير إلى أنه في التعلم مع الناطق الأصلي، يجب على الطلاب أولا أن يكونوا قادرين على الترجمة بشكل جيد والقدرة على الإجابة على أسئلة الناطق الأصلي. يتم تنفيذ هذا النشاط التعليمي مرة واحدة كل أسبوع لمدة ساعة واحدة من الساعة الثانية بعد الظهر حتى الساعة الثالثة بعد الظهر. وأما نقاط الضعف في التعلم مع الناطق الأصلي فهي أن الطلاب أحيانا يجدون صعوبة في فهم الدروس المقدمة بسبب سرعة التحدث وأن جميع الدروس تقدم باللغة العربية.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>Repository.iaisysichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Amirudin, N. (1947). Problematika Pembelajaran Bahasa Arab A. Plant Physiology, 1(1), &#13;
+11–19. &#13;
+Maya Melani, 2019 bahasa cerminan budaya, FKIP  universitas muria kudus. &#13;
+Moleong, Lexy j. 2001 Metode Penelitian Kualitatif. Bandung: Remaja Rosdakarya. &#13;
+Mustofa, Bisri dan Abdul Hamid. 2012, Metode Dan Strategi Pembelajaran Bahasa Arab.  &#13;
+Malang: UIN Maliki Press &#13;
+Abdul Aziz bin Ibrahim al-Ashili, Asasiyat ta’lim al-Lughat al-Arabiyat li- Annathiqin bi &#13;
+al-Lughatil ukhra, Jami’ah ummul Qura, Riyadh, 1423 H &#13;
+Ainul Yakin Institut Dirosat Islamiyah Al-Amien Prenduan Email: &#13;
+ayakin123456789@gmail.com &#13;
+Jurnal Yudistira : Setneg RI. 2019. UU No. 18 Tahun, Pasal 1 Ayat 3. &#13;
+DAVIES, Alan. The native speaker: Myth and reality. Multilingual Matters, 2003. &#13;
+Cook, Vivian. "Where is the native speaker now?." TESOL quarterly 50.1 (2016): 186&#13;
+189. &#13;
+Cook, V. (2016). Where is the native speaker now?. TESOL quarterly, 50(1), 186-189.  &#13;
+Ita Suryani1, Horidatul Bakiyah2, marifatul isnaeni3, strategi public relations pt honda megatama &#13;
+kapuk dalam customer relations &#13;
+Kharomain Anwar, Syarif. 2013, Pembelajaran Maharah Qira’ah Di Pondok Pesantren Aswaja &#13;
+Nusantara Mlangi Studi Penerapan Metode Bandongan. Skripsi, Yogyakarta: UIN &#13;
+Sunan Kalijaga. &#13;
+Maya melani, 2019 bahasa cerminan budaya, FKIP  universitas muria kudus. &#13;
+Moleong, Lexy j. 2001 Metode Penelitian Kualitatif. Bandung: Remaja Rosdakarya. &#13;
+Mustofa, Bisri dan Abdul Hamid. 2012, Metode Dan Strategi Pembelajaran Bahasa Arab.  Malang: &#13;
+UIN Maliki Press.  &#13;
+Naimah Nurun Ilfa’u, 1 Juni 2023, implementasi penggunaan kitab durusullughah pada &#13;
+pembelajaran maharah qiro’ah di pptq al-ma’ruf, institut agama islam sunan &#13;
+kalijogo malang,  &#13;
+Nathiq Nauri, Dicky. 2018, Skripsi metode pembelajaran nahwu pada pondok pesantren. Lampung: &#13;
+UIN Raden Intan Lampung. &#13;
+Qoni’ah, Eva bidayatul. 2023, Metode Pembelajaran Bahasa Arab Dalam Meningkatkan Membaca &#13;
+Kitab Kuning,  &#13;
+Raditya Ranabumi, Muhammad Rohmadi, Slamet Subiyantoro,‌penerapan metode &#13;
+diskusi dalam pembelajaran keterampilan berbicara pada siswa kelas viii mtsn 4 &#13;
+palu &#13;
+Rozaq Ainur Muhammad, 2015/2016, penggunaan kitab ibtidai dalam pembelajaran maharah       &#13;
+qira’ah di pondok pesantren nurul ikhlash langon jepara  &#13;
+Sanjaya, W. 2016, Strategi Pembelajaran Berorientasi Standar Proses Pendidikan. Jakarta: Kencana &#13;
+Prenada Media Group. &#13;
+Sugiyono. 2010,‌Metode Penelitian Pendidikan, Bandung: Alfabeta. &#13;
+Syaifullah, Syarifuddin, Ahmad Arif Romadoni. 2023,Implementasi metode  qawaid dan &#13;
+tarjamah dalam pembelajaran maharoh qiraah santri pptq Darussalam, Universitas &#13;
+Yudharta Pasuruan.  &#13;
+Windarti, Sri. 2017, Pengaruh Model Pembelajaran Reading Aloud Berbantuan Media Audio &#13;
+Visual Terhadap Kemampuan Membaca Pemahaman Siswa  &#13;
+Zuchdi, Darmiyanti &amp; Budiasih. 2014, Membaca Pemahaman. Bandung: Remaja Rosdakarya. &#13;
+Zulhannan, 2014,‌Teknik Pembelajaran Bahasa Arab Interaktif  Jakarta: PT Raja Grafindo Persada. &#13;
+Amirudin, N. (1947). Problematika Pembelajaran Bahasa Arab A. Plant Physiology, 1(1), &#13;
+11–19. &#13;
+Maya Melani, 2019 bahasa cerminan budaya, FKIP  universitas muria kudus. &#13;
+Moleong, Lexy j. 2001 Metode Penelitian Kualitatif. Bandung: Remaja Rosdakarya. &#13;
+Mustofa, Bisri dan Abdul Hamid. 2012, Metode Dan Strategi Pembelajaran Bahasa Arab.  &#13;
+Malang: UIN Maliki Press &#13;
+Abdul Aziz bin Ibrahim al-Ashili, Asasiyat ta’lim al-Lughat al-Arabiyat li- Annathiqin bi &#13;
+al-Lughatil ukhra, Jami’ah ummul Qura, Riyadh, 1423 H &#13;
+DAVIES, Alan. The native speaker: Myth and reality. Multilingual Matters, 2003.</referencetext>
+</eprint>

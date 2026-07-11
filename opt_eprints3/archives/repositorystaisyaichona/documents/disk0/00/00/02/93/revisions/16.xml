@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/293">
+  <eprintid>293</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6823">
+      <docid>6823</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9845">
+          <fileid>9845</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6823</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>dc925f5843e7e817f600c6ef9ad3d980</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1651886</filesize>
+          <mtime>2025-07-05 04:11:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6824">
+      <docid>6824</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9847">
+          <fileid>9847</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6824</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>814c2bc7323e3d515fb20195c8cb29fb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>460258</filesize>
+          <mtime>2025-07-05 04:12:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6825">
+      <docid>6825</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9849">
+          <fileid>9849</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6825</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>613525f5886a9ff6717bcf7e61c75994</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>599989</filesize>
+          <mtime>2025-07-05 04:12:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6826">
+      <docid>6826</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9851">
+          <fileid>9851</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6826</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a4ee69878e65dbff868e258797bc9bde</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>479965</filesize>
+          <mtime>2025-07-05 04:12:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6830">
+      <docid>6830</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9860">
+          <fileid>9860</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6830</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3899277a4c1961ebabc76f26ebfbda9b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>671811</filesize>
+          <mtime>2025-07-05 04:19:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/8/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>8</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6831">
+      <docid>6831</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9864">
+          <fileid>9864</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6831</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8bebc50caf40d1f65e1a19e42a0f003</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>243291</filesize>
+          <mtime>2025-07-05 04:19:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/9/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>9</pos>
+      <placement>9</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6832">
+      <docid>6832</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9866">
+          <fileid>9866</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6832</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>102411be5dc0de7838a80de2d1f617ea</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2964360</filesize>
+          <mtime>2025-07-05 04:19:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/293/10/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>293</eprintid>
+      <pos>10</pos>
+      <placement>10</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>79</userid>
+  <dir>disk0/00/00/02/93</dir>
+  <lastmod>2025-07-05 04:27:19</lastmod>
+  <status_changed>2025-07-05 04:11:32</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/293/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/293/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/293/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/293/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/293/8/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/293/9/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/293/10/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Hidayah</family>
+        <given>Asriyatul</given>
+      </name>
+      <id>asriyatulhidayah127@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>M. Rofi'i (2121049006)</item>
+  </corp_creators>
+  <title>فعالية تطبيق لعبة الأدوار لترقية مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة الدمنهورى الثانوية الإسلامية سنة الدراسة ٢٠٢٤-٢٠٢٥</title>
+  <ispublished>unpub</ispublished>
+  <divisions>
+    <item>sch_phy</item>
+  </divisions>
+  <keywords>لعبة الأدوار، طريقة التعليم، مهارة الكلام</keywords>
+  <abstract>بناءً على الملاحظة الأولى في مدرسة الدمنهوري الثانوية الإسلامية، لا تزال قدرة الطلاب على الكلام باللغة العربية منخفضة نسبيًا. ويتجلى ذلك في عدم الطلاقة في الكلام، وصعوبة فهم الدروس الشفهية، وقلة فرص الممارسة، وانخفاض الثقة بالنفس عند الكلام أمام الفصل. يشعر العديد من الطلاب بالخوف من ارتكاب الأخطاء أو التعرض للسخرية من زملائهم، مما يجعلهم يحجمون عن الكلام. يهدف هذا البحث إلى معرفة فعالية تطبيق لعبة الأدوار لترقية مهارة الكلام لدى طلاب الصف الثاني عشر في مدرسة الدمنهوري الثانوية الإسلامية سنة الدراسة 2024-2025. ونظرًا لأهمية مهارة الكلام في تعليم اللغة العربية، ، تم استخدام المنهج التجريبي بتصميم المجموعة الواحدة. وقد بلغ عدد أفراد العينة 24 طالبًا. جُمعت البيانات من خلال اختبار شفهي أُجري قبل التجربة وبعدها، ثم تم تحليلها باستخدام اختبار "t" على عينتين صغيرتين وإرتباط بينهما لأن عينة في هذا البحث تعتبر عينة صغيرة أو أقل من ثلاثين. أظهرت نتائج التحليل وجود فرق دال إحصائيًا بين متوسط درجات الطلاب قبل استخدام لعبة الأدوار وبعدها، حيث بلغ متوسط الدرجات قبل التجربة 61،4167، وبعدها 95،8333، بقيمة ت بلغتt = 26,433) ) ومستوى دلالة (Sig. = 0.000) وهو أقل من 0.05. وهذا يدل على أن تطبيق لعبة الأدوار له تأثير إيجابي وفعال في ترقية مهارة الكلام لدى الطلاب. إستناداً إلى البيانات التي أفرزتها هذه الدراسة، توصي الباحثة باعتماد تطبيق لعبة الأدوار بوصفه أداة تعليمية تفاعلية فعّالة، تسهم في تطوير مهارات التعبير الشفهي لدى متعلمي اللغة العربية بطريقة مبتكرة</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>Repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>المراجع العربية&#13;
+ابن خلدون.2004.  مقدمة ابن خلدون. بيروت: دار الفكر.&#13;
+الزبيدي مرتضى. 2011.  تاج العروس من جواهر القاموس. الكويت: وزارة الأوقاف والشؤون الإسلامية.&#13;
+الطنطاوي علي. 1999. تعليم اللغة العربية للناطقين بغيرها. الرياض: جامعة الإمام محمد بن سعود الإسلامية.&#13;
+محمد إيفان ألفيان. 2016. مهارة الكلام وتعليمها. ، ج 5.ص 2.&#13;
+&#13;
+محمد عبد الفتاح شوقي.2003. طرق تدريس اللغة العربية. القاهرة: دار المعارف.&#13;
+محمد، عبد الباسط.2010 .إستراتيجيات التدريس الحديثة. الرياض: مكتبة الرشد.&#13;
+منى إبراهيم اللبودي. 2003. الحوار فنياته واستراتيجياته وأساليب تعليمه.عابدين: مكتبة وهبة.&#13;
+&#13;
+المراجع الأجنبية&#13;
+Abdul Karim Al-Kubaisi. 2010. Pembelajaran Aktif Dan Metode Modernnya. Kairo: Dar Al-Fikr Al-Arabi.&#13;
+&#13;
+Ahmad Muhammad Abdul Salam. 2018. Dasar-Dasar Pendidikan Modern. Edisi Ketiga Jakarta: Pustaka Cendekia.&#13;
+&#13;
+Al-Ghazali, Muhammad. 2020. Metodologi Dalam Pendidikan Islam. Jakarta: Pustaka Al-Kautsar. &#13;
+&#13;
+Arikunto, Suharsimi. 2010 Prosedur Penelitian Suatu Pendekatan Praktis. Jakarta: Rineka Cipta.&#13;
+&#13;
+A’la, Miftahul. 2011.  Quantum  Teaching. Yogjakarta: Diva  Press.&#13;
+&#13;
+Bambang Prasetyo. 2013. Metode Penelitian Kuantitatif. Jakarta: Rajawali. &#13;
+&#13;
+Bahtiar, Reza Syehma, &amp; Suryani, Diah Yovita. 2019. Metode Role Playing Dalam Peningkatan Keterampilan  Bercerita Pengalaman Jual Beli Pada Siswa Sekolah Dasar. Jurnal Ilmiah Sekolah Dasar. 3 (1). 2019, pp. 71-78.&#13;
+&#13;
+Dapertemen Agama Republik Indonesia. 2010. Al-Qur'an Dan Terjemahnya, Surah Al-Maidah. Bandung: Cv Penerbit Diponegoro.&#13;
+&#13;
+Hamalik Oemar. 2001. Proses Belajar Mengajar. Jakarta: Pt. Bumi Aksara.&#13;
+&#13;
+Hamruni. 2009. Strategi dan Model-model Pembelajaran Aktif Menyenangkan. Yogyakarta: Fakultas Tarbiyah dan Keguruan UIN Sunan Kalijaga.&#13;
+&#13;
+Harun, Siti Rahmah. 2019. Pengajaran Bahasa Arab dan Keterampilan Berbicara. Jurnal Pendidikan Bahasa Arab, vol. 7, no. 2, pp. 45-56.&#13;
+&#13;
+H. Douglas Brown. 2007. Principles Of Language Learning And Teaching. New York: Pearson Education. &#13;
+&#13;
+Inah Janatin. 2021. Peran Bermain Peran Dalam Pembelajaran Bahasa Indonesia Di Sma Ki Hajar Dewantara. &#13;
+&#13;
+Insani. 2020. Efektivitas Bermain Peran Dalam Meningkatkan Keterampilan Berbicara di Sd Negeri Pajjaiang.&#13;
+&#13;
+John W. Creswell. 2014 Research Design: Qualitative, Quantitative, and Mixed Methods Approaches 4th ed. Thousand Oaks, CA: Sage Publications.&#13;
+&#13;
+Johnson, Diane. 2018. Creative Role-Playing: Strategies For Problem Solving In Education. London: Academic Insights.&#13;
+&#13;
+Kamil Ali, Mahmud. 1995. Metode Mengajar Bahasa Arab. Jakarta: Dar Fikr Arabi&#13;
+&#13;
+Lilik Herawati. 2011. Penggunaan Metode Bermain Peran Untuk Meningkatkan Keterampilan Berbicara  Siswa Kelas V Semester Ii SDN I Wonocoyo Trenggalek. Surabaya: Fip Unesa.&#13;
+&#13;
+Marzuqi, Iib. 2019. Keterampilan Berbicara Dalam Pembelajaran Bahasa dan Sastra Indonesia. Surabaya: Istana Grafika. &#13;
+&#13;
+Mulyasa. 2013. Pengembangan dan Implementasi Kurikulum 2013. Bandung: Remaja Rosdakarya. &#13;
+&#13;
+Muri Yusuf. 2010. Metode Penelitian Kuantitatif, Kualitatif, Gabungan. Jakarta.&#13;
+&#13;
+Nurhadi. 2004. Pembelajaran Kontekstual dan Penerapannya dalam KBK. Jakarta: Depdiknas.&#13;
+&#13;
+Putra, Sudarmadi, &amp; Sulistyawati, Eka Budi. 2019. Penggunaan Metode Role Playing Dalam Meningkatkan Kemampuan Berbicara Bahasa Arab Di Sekolah Menengah Pertama Islam Terpadu (Smp It) Al-Falaah Simo. Indonesia: Thulabuna. Vol 1. No.1&#13;
+&#13;
+Rahman, T. 2018. Aplikasi Model-Model Pembelajaran Dalam Penelitian Tindakan Kelas.  Jawa Tengah: Cv. Pilar Nusantara.&#13;
+&#13;
+Richards, J. C., &amp; Rodgers, T. S. 2014.  Approaches and Methods in Language Teaching. Cambridge University Press. &#13;
+&#13;
+Riduwan. 2010. Skala Pengukuran Variabel-variabel Penelitian. Bandung: Alfabeta. &#13;
+&#13;
+Sardiman A.M. 2011. Interaksi Dan Motivasi Belajar Mengajar. Rajawali Press. &#13;
+&#13;
+Smith, John. 2015. Role-Playing In Education: Enhancing Empathy And Understanding. New York: Educational Press.&#13;
+&#13;
+Sugiyono. 2009. Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, Dan R&amp;D. Bandung: Alpabeta. &#13;
+&#13;
+Sugiyono. 2010. Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, Dan R&amp;D. Bandung: Alpabeta. &#13;
+&#13;
+Sugiyono. 2016. Metode Penelitian Kuantitatif, Kualitatif, Dan R&amp;D. Bandung: Alfabeta.&#13;
+&#13;
+Sutianah, Cucu. 2020. Pengembangan Karakter Kebangsaan Dan Karakter. &#13;
+&#13;
+Tarigan, H. G. 2008. Berbicara Sebagai Suatu Keterampilan Berbahasa. Bandung: Angkasa.&#13;
+</referencetext>
+</eprint>

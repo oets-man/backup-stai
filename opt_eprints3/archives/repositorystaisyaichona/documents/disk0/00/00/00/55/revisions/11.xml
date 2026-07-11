@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/55">
+  <eprintid>55</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/628">
+      <docid>628</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/984">
+          <fileid>984</fileid>
+          <datasetid>document</datasetid>
+          <objectid>628</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>96a02d57ec43bb51b1fc9453755626a0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1081598</filesize>
+          <mtime>2025-06-03 08:21:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/629">
+      <docid>629</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/986">
+          <fileid>986</fileid>
+          <datasetid>document</datasetid>
+          <objectid>629</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d7c832d09a7f38a090b70bb94cf52ebf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>257468</filesize>
+          <mtime>2025-06-03 08:21:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/630">
+      <docid>630</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/988">
+          <fileid>988</fileid>
+          <datasetid>document</datasetid>
+          <objectid>630</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>56946ff0195f672fa4fc5c7f77dea2f4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>371696</filesize>
+          <mtime>2025-06-03 08:21:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/631">
+      <docid>631</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/990">
+          <fileid>990</fileid>
+          <datasetid>document</datasetid>
+          <objectid>631</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fe93538e96c9188574270f7d9defdb20</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>286897</filesize>
+          <mtime>2025-06-03 08:21:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/632">
+      <docid>632</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/992">
+          <fileid>992</fileid>
+          <datasetid>document</datasetid>
+          <objectid>632</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8d93acf1438acd10f7b3eb2ece325b83</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>758246</filesize>
+          <mtime>2025-06-03 08:22:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/633">
+      <docid>633</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/994">
+          <fileid>994</fileid>
+          <datasetid>document</datasetid>
+          <objectid>633</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c68a4685ce5b0a332380b37687f7c7d7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>156645</filesize>
+          <mtime>2025-06-03 08:22:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/634">
+      <docid>634</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/996">
+          <fileid>996</fileid>
+          <datasetid>document</datasetid>
+          <objectid>634</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5caf87076cf7920801c512edc7a9d8fb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2904335</filesize>
+          <mtime>2025-06-03 08:22:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/55/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>55</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>23</userid>
+  <dir>disk0/00/00/00/55</dir>
+  <lastmod>2025-06-03 08:34:00</lastmod>
+  <status_changed>2025-06-03 07:35:42</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/55/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/55/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/55/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/55/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/55/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/55/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/55/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ridha</family>
+        <given>Aisyah</given>
+      </name>
+      <id>bushiriviera@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Fera Andriani Djakfar (2123108001)</item>
+  </corp_creators>
+  <title>تحليل المحتوى التعليمي للغة العربية على منصة تيك توك &#13;
+في إتقان مهارة الكلام</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>محتوى التعليم، تيك توك، مهارة الكلام، التحليل الكيفي.</keywords>
+  <abstract>عائشة الرضى (٢٠٢٥) : تحليل المحتوى التعليمي للغة العربية على منصة تيك توك في إتقان مهارة الكلام. &#13;
+     الكلمات الأساسية : محتوى التعليم، تيك توك، مهارة الكلام، التحليل الكيفي.&#13;
+يهدف هذا البحث إلى تحليل محتوى تعليم اللغة العربية على منصة تيك توك في دعم إتقان مهارة الكلام. ركز البحث على ثلاث حسابات نشطة تقوم بإنتاج محتوى تعليمي للغة العربية. وقد تم التحليل وفقًا لأربعة مؤشرات، وهي: القدرة على التواصل الفعال، النطق الصحيح والسليم، إتقان المفردات والقواعد النحوية، ووضوح الإلقاء.&#13;
+استخدم هذا البحث المنهج الوصفي الكيفي، مع جمع البيانات من خلال ملاحظة المحتوى، التوثيق، وتحليل تفاعل المتابعين يعني عدد المشاهدات، والإعجابات، والتعليقات.&#13;
+أظهرت النتائج أن محتوى التعليم في هذه الحسابات يحقق مؤشرات تعليم اللغة العربية بشكل جيد، خاصة في جانب وضوح الإلقاء والنطق. ومع ذلك، تم رصد بعض القصور في تنوع المفردات وتراكيب الجمل في بعض المحتويات. خلص البحث إلى أن تيك توك يمكن أن يكون وسيلة بديلة فعالة في تعليم مهارة الكلام، مع ضرورة تحسين جودة المحتوى بشكل مستمر. ويأمل هذا البحث أن يكون مرجعًا لمبدعي المحتوى التعليمي لتطوير تعليم اللغة العربية عبر وسائل التواصل الاجتماعي بشكل أفضل.</abstract>
+  <date>2025-06-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>128</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Ahmad Hidayatullah Zarkasyi, Zain Irsyad Gandhi, Rahmad Maulana Tazali. (2023). Pembelajaran Bahasa Arab Menggunakan Metode Qawwaid Dan Tarjamah Pada Era Modern. Innovative: journal Of Social Science Research, Vol. 3, No. 4, September 2023. Hal 3451-3465.&#13;
+Ahmad Junaedy Abu Huraerah, Abdurahman Wahid Abdullah, &amp; Alimudin Rivai (2023) Pengaruh teknologi informasi dan komunikasi terhadap pendidikan Indonesia. Journal of Islamic Education Policy Vol. 8 No. 2 Juli – Desember 2023. Hal 133-146.&#13;
+Ahmad Rijali. (2018). Analisis Data Kualitatif.  Jurnal Alhadharah, Vol. 17, No. 33, Januari – Juni 2018. Hal 81-95.&#13;
+Alfira Damayanti, Isniyunisyafna Diah Delima &amp; Ari Suseno. (2023). Pemanfaatan media sosial sebagai media informasi dan publikasi (Studi deskriptif kualitatif pada akun instagram @rumahkimkotatangerang). Jurnal publikasi ilmu komunikasi media dan cinema, volume. 6, nomor. 1, September 2023. Hal 173-190.&#13;
+Anis Budiriyanto, Sudarmadi Putra. (2023). MODEL PEMBELAJARAN BAHASA ARAB DI ERA GLOBALISASI MELALUI PENDEKATAN KOMUNIKATIF DIGITAL. Jurnal Pendidikan, Vol. 1, No.1, Desember 2023. hal 152-158.&#13;
+Anyes Lathifatul Insaniyah, Ni’matul Munawaroh. (2024). Implemnetasi Metode Arabic Game: Tebak Kata Dalam Pembelajaran Maharah Kalam. TADRIS AL-ARABIYAT: Jurnal Kajian Ilmu Pendidikan Bahasa Arab, Vol. 4, No. 1, Januari 2024. Hal 122-141.&#13;
+Armylia Malimbe, Fonny Waani &amp; Evie A.A. Suwu. (2021). Dampak Penggunaan Aplikasi Online Tiktok (Douyin) Terhadap Minat Belajar di Kalangan Mahasiswa Sosiologi Fakultas Ilmu Sosial Dan Politik Universitas Sam Ratulangi Manado. JURNAL ILMIAH SOCIETY, Jurnal Volume. 1, No. 1, Tahun 2021. Hal 1-10.&#13;
+Aunur Shabur Maajid Amadi, Dina Wilda Sholikha. (2023). Perkembangan Pendidikan Bahasa Arab di Era Digital: Sistematic Literature&#13;
+Aunur Shabur Maajid Amadi, Dina Wilda Sholikha. (2023). Perkembangan Pendidikan Bahasa Arab di Era Digital: Sistematic Literature.  Review.  Jurnal Motivasi Pendidikan dan Bahasa, Vol.1, No.3, September 2023. Hal 301-309.&#13;
+Bani Amin. (2023). Konsep Pengajaran Maharah Al Kalam Pada Tingkat Pemula. JURNAL SEUMUBEUET: JURNAL PENDIDIKAN ISLAM, VOLUME. 2, NOMOR. 1, TAHUN 2023. Hal 24-48.&#13;
+Chairun Nisa Zempi, Ana Kuswanti, Siti Maryam. (2023). Analisis peran media sosial dalam pembentukan pengetahuan politik masyarakat. Ekspresi dan Persepsi : Jurnal Ilmu Komunikasi, Vol. 6, No. 1, Januari 2023. Hal 116-123.&#13;
+Dian Islamiyati, Farikh Marzuki Ammar. (2023). Tantangan dan Solusi dalam Pembelajaran Maharah Kalam: Sebuah Studi Kualitatif di sebuah Sekolah Menengah Pertama Islam di Sidoarjo, Indonesia. Indonesian Journal of Islamic Studies, Vol. 11, No. 2, mei 2023. Hal 1-12.&#13;
+Dian Islamiyati, Farikh Marzuki Ammar. (2023). Tantangan dan Solusi dalam Pembelajaran Maharah Kalam: Sebuah Studi Kualitatif di sebuah Sekolah Menengah Pertama Islam di Sidoarjo, Indonesia. Indonesian Journal of Islamic Studies, Vol. 11, No. 2, mei 2023. Hal 1-12.&#13;
+Dr. Rino Febriano Boer. Menyelisik Media sosial: kajian persuasi &amp; konsumsi generasi milenial. Malang: CV. Literasi Nusantara Abadi. 2021, 76.&#13;
+Dr. Zainuddin Iba, S.E., M.M Aditya Wardhana. 2023. METODE PENELITIAN. Purbalingga: PENERBIT CV.EUREKA MEDIA AKSARA.&#13;
+Faidah yusuf.  (2023). Pemanfaatan media sosial sebagai sarana komunikasi, informasi, dan dokumentasi: pendidikan di majelis taklim annur sejahtera. JHP2M: Jurnal Hasil-Hasil Pengabdian dan Pemberdayaan Masyarakat, Volume. 02, No.1, April 2023. Hal 01-08.&#13;
+Febriany, Amalia Inzahroh, Syiddah Naelatul Muna. (2023). Penggunaan Media Sosial Tiktok Dalam Pembentukan Karakter Remaja. Selasar KPI : Referensi Media Komunikasi dan Dakwah, Vol. 3, No. 1, Juni 2023. Page 84-97.&#13;
+Hilda Rahmadani Harahap, Satria Faldhi Nasution, Rahmat Mubarok Siregar, Putri Anggraini Hsb, Alya Afriannisa Siregar, Nur Permai Pertiwi, Rabiah Ulfah Hsb.  (2024). Penggunaan Media Sosial Terhadap Efektivitas Komunikasi Menurut Perspektif Mahasiswa Fakultas Dakwah dan Komunikasi UIN Sumatera Utara. INNOVATIVE: Journal Of Social Science Research, Volume. 4, Nomor. 3, Tahun 2024 Page 18269-18281.&#13;
+Ismatul Maula Hikmah, Rini Rusnawati, Nanda Silvia Br Galingging, Normal Kurnia Fajarwati.  (2024). Pemanfaatan Media Sosial Sebagai Media Komunikasi Massa Di Kalangan Pelajar. JURNAL Filosofi: Publikasi Ilmu Komunikasi, Desain, Seni Budaya, Vol. 1, No. 2, Mei 2024&#13;
+Jumarni, Ikhwan Sawaty, St. Wardah Hanafie Das, Andi Abd. Muis, Salmiati, Andi Fitriani Djollong. 2024. TikTok dan Transformasi Pembelajaran: Menggali Potensi Media Sosial dalam Pendidikan. Kediri: CV Kreator Cerdas Indonesia.&#13;
+Kasmiati. 2020. STRATEGI PEMBELAJARAN BAHASA ARAB. Banyumas: Rizquna.&#13;
+Marin Waruwa. (2023). Pendekatan Penelitian Pendidikan: Metode Penelitian Kualitatif, Metode Penelitian Kuantitatif dan Metode Penelitian Kombinasi (Mixed Method). Jurnal Pendidikan Tambusai, Vol. 7, No. 1, Tahun 2023. Hal 2896-2910.&#13;
+Ria Meri Fajrin, Walfajri, Khotijah. (2020). PENERAPAN METODE LANGSUNG DALAM MENINGKATKAN KETERAMPILAN BERBICARA BAHASA ARAB. LISANUNA, Vol. 10, No. 2, 2020. Hal 342-358.&#13;
+Riduan, Nurul Fauziah, Kiki Amelia, Sumarno. (2023). Pemanfaatan media sosial sebagai media informasi pendidikan bagi remaja milenial. Borneo journal of islamic education, volume. 3, No. 1, Mei 2023. Hal 53-64.&#13;
+Rizal Safarudin, Zulfamanna, Martin Kustati, Nana Sepriyanti. (2023). Penelitian Kualitatif. INNOVATIVE: Journal Of Social Science Research, Vol. 3, No. 2, Tahun 2023. Hal 9680-9694.&#13;
+Rony Zulfirman. (2022). IMPLEMETASI METODE OUTDOOR LEARNING DALAM PENINGKATAN HASIL BELAJAR SISWA PADA MATA PELAJARAN PENDIDIKAN AGAMA ISLAM DI MAN 1 MEDAN. Jurnal Penelitian, Pendidikan dan Pengajaran, Vol. 3, No. 2, 2022. Hal 147-153.&#13;
+Salman Alfarisi, Ari Septiawati. (2022). KESESUAIAN PENCAPAIAN PEMBELAJARAN MAHARAH KALAM PADA KURIKULUM PEMBELAJARAN BAHASA ARAB JSIT DENGAN CEFR. Al-Hikmah: Jurnal Agama dan Ilmu Pengetahuan. Vol. 19, No. 2, Oktober 2022. Hal 231-255.&#13;
+Sunggiale Vina Mahardika, Isnaini Ila Ma’una, Zahrotun Islamiyah, Iqlima Nurjannah. (2021). Faktor-Faktor Penyebab Tingginya Minat Generasi Post- Millenial Indonesia Terhadap Penggunaan Aplikasi Tik-Tok. Social Science Educational Research, Vol. 2, No. 1, Desember 2021. Hal 40-53.&#13;
+Sustiyo Wandi Tri Nurharsono, Agus Raharjo. (2013). PEMBINAAN PRESTASI EKSTRAKURIKULER OLAHRAGA DI SMA KARANGTURI KOTA SEMARANG. Journal of Physical Education, Sport, Health and Recreation, Vol. 2, No. 8, Agustus 2013. Hal 524-535.&#13;
+Syaipuddin Ritonga, Zulpina, Isra Hayati Darman. (2022). PENGEMBANGAN BAHAN AJAR MAHARAH KALAM DI PONDOK PESANTREN DARUT TARBIYAH KABUPATEN MANDAILING NATAL. Al Qalam: Jurnal Ilmiah Keagamaan dan Kemasyarakatan, Vol. 16, No. 4, Juli-Agustus 2022. Hal 1215-1229.&#13;
+Tiara Nurfingkan Priantiwi, &amp; Maman Abdurrahman. (2023). Analisis Konten Pembelajaran Bahasa Arab Pada Media Tiktok. jurnal Ilmiah Profesi Pendidikan, Vol. 8, No. 3, Tahun 2023. Hal 1365-1371.&#13;
+Tiara Nurfingkan Priantiwi, &amp; Maman Abdurrahman. (2023). Analisis Konten Pembelajaran Bahasa Arab Pada Media Tiktok. jurnal Ilmiah Profesi Pendidikan, Vol. 8, No. 3, Tahun 2023. Hal 1365-1371&#13;
+Undari Sulung, Mohamad Muspawi. (2024). MEMAHAMI SUMBER DATA PENELITIAN: PRIMER, SEKUNDER, DAN TERSIER. Jurnal Edu Research Indonesian Institute For Corporate Learning And Studies (IICLS), Vol. 5, No. 3, September 2024. Hal 110-116.&#13;
+Yazid Hady. (2019). Pembelajaran Mahārat al-Kalām Menurut Rusdy Ahmad Thu’aimah, Mahmud Kamil al-Nâqah. Al Mahara Jurnal Pendidikan Bahasa Arab, Vol. 5, No. 1, Juni 2019. Hal 63-84.</referencetext>
+</eprint>

@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/362">
+  <eprintid>362</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8668">
+      <docid>8668</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12609">
+          <fileid>12609</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8668</objectid>
+          <filename>Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ffea33150ee6887619c17bf32f4c6b14</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1725680</filesize>
+          <mtime>2025-07-11 07:42:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/1/Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8669">
+      <docid>8669</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12611">
+          <fileid>12611</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8669</objectid>
+          <filename>BAB 1 ISMEL.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f86fe2e37a46c25d33c866f2adbb350b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>302493</filesize>
+          <mtime>2025-07-11 07:42:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/2/BAB%201%20ISMEL.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1 ISMEL.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8670">
+      <docid>8670</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12613">
+          <fileid>12613</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8670</objectid>
+          <filename>BAB 2 ISMEL.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5c3433e6ce9ebcb2dd74abff3e32339f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>346139</filesize>
+          <mtime>2025-07-11 07:42:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/3/BAB%202%20ISMEL.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2 ISMEL.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8671">
+      <docid>8671</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12615">
+          <fileid>12615</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8671</objectid>
+          <filename>BAB 3 ISMEL.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>12512404e09a0ef4d1b861e9dda75e38</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>291778</filesize>
+          <mtime>2025-07-11 07:43:14</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/4/BAB%203%20ISMEL.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3 ISMEL.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8672">
+      <docid>8672</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12617">
+          <fileid>12617</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8672</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4ef579bea6ba9239801c5930ff8d503d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>236144</filesize>
+          <mtime>2025-07-11 07:43:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/5/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>5</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8673">
+      <docid>8673</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12619">
+          <fileid>12619</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8673</objectid>
+          <filename>Lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>0a4c29e091401bab169620c8276a803b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2188874</filesize>
+          <mtime>2025-07-11 07:44:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/6/Lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8674">
+      <docid>8674</docid>
+      <rev_number>3</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12621">
+          <fileid>12621</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8674</objectid>
+          <filename>BAB 4 ISMEL.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4ae53783d4f9b406b92c0cb0a3712a5e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>315036</filesize>
+          <mtime>2025-07-11 07:44:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/362/7/BAB%204%20ISMEL.pdf</url>
+        </file>
+      </files>
+      <eprintid>362</eprintid>
+      <pos>7</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4 ISMEL.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>117</userid>
+  <dir>disk0/00/00/03/62</dir>
+  <lastmod>2025-07-11 07:53:06</lastmod>
+  <status_changed>2025-07-11 07:41:30</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/362/1/Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/362/2/BAB%201%20ISMEL.pdf|/style/images/fileicons/text.png;/id/eprint/362/3/BAB%202%20ISMEL.pdf|/style/images/fileicons/text.png;/id/eprint/362/4/BAB%203%20ISMEL.pdf|/style/images/fileicons/text.png;/id/eprint/362/7/BAB%204%20ISMEL.pdf|/style/images/fileicons/text.png;/id/eprint/362/5/BAB%205.pdf|/style/images/fileicons/text.png;/id/eprint/362/6/Lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Ismel</family>
+        <given>Ismel</given>
+      </name>
+      <id>Ismelzhafeera@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramithasari</family>
+        <given>Indri</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Buhari</family>
+        <given>Ahmad Taufiq</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Argarini</family>
+        <given>Galuh Mustiks</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Galuh Mustika Argarini (2108098402)</item>
+  </corp_creators>
+  <title>PENGGUNAAN MEDIA SOSIAL DALAM MENINGKATKAN PENJUALAN PERSPEKTIF EKONOMI SYARI'AH DI SATE CAK AMIR KELURAHAN PANGERANAN KECAMATAN BANGKALAN KABUPATEN BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <abstract>Sate Madura merupakan salah satu kuliner khas Indonesia yang dikenal luas karena cita rasanya yang khas dan penggunaan bumbu kacang yang kaya rempah. Sate Madura merupakan salah satu kuliner tradisional yang memiliki nilai ekonomi dan budaya yang kuat di tengah masyarakat, dalam konteks perkembangan digital, pelaku usaha kuliner butuh pada pemanfaatan&#13;
+platform. Tujuan penelitian ini untuk menganalisis penggunaan media sosial berbasis aplikasi layanan pesan antar seperti GrabFood dan GoFood dalam meningkatkan penjualan pada usaha Sate Cak Amir yang berlokasi di Kelurahan Pangeranan, Kecamatan Bangkalan, Kabupaten Bangkalan, serta meninjau penerapannya dalam perspektif ekonomi syariah.&#13;
+Penelitian ini merupakan penelitian kualitatif dengan pendekatan fenomenologi. Subjek dalam penelitian ini meliputi pemilik warung sate Cak Amir Kelurahan Pangeranan Kecamatan Bangkalan Kabupaten Bangkalan. Teknik pengumpulan data dilakukan melalui observasi,&#13;
+wawancara, dan dokumentasi.&#13;
+Pemanfaatan aplikasi GrabFood dan GoFood oleh Sate Cak Amir di Kelurahan Pangeranan Kecamatan Bangkalan Kabupaten Bangkalan, membantu meningkatkan penjualan&#13;
+melalui perluasan jangkauan pasar dan kemudahan akses konsumen. Fitur seperti katalog menu, ulasan pelanggan, dan transparansi harga membuat konsumen merasa nyaman dan percaya, sehingga mendorong loyalitas dan frekuensi pembelian.Usaha ini telah menerapkan prinsip ekonomi syari'ah, terutama halalan thayyiban, keadilan, dan transparansi. Usaha dijalankan secara jujur, bersih, dan bertanggung jawab, mencerminkan etika bisnis Islami dalam pengelolaan usaha mikro berbasis digital.</abstract>
+  <date>2025-06-13</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <pages>97</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1- Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

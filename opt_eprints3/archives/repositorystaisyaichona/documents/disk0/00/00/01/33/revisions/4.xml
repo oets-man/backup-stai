@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/133">
+  <eprintid>133</eprintid>
+  <rev_number>4</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2714">
+      <docid>2714</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3882">
+          <fileid>3882</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2714</objectid>
+          <filename>busro_HPI_PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ece1221ce8281939aa305b6caf86c5ff</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1381623</filesize>
+          <mtime>2025-06-10 11:30:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/133/1/busro_HPI_PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>133</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>busro_HPI_PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2715">
+      <docid>2715</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3884">
+          <fileid>3884</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2715</objectid>
+          <filename>busro_HPI_BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cda3574f591fccbe6a6718c8122cd902</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>193306</filesize>
+          <mtime>2025-06-10 11:30:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/133/2/busro_HPI_BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>133</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>busro_HPI_BAB I.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>49</userid>
+  <dir>disk0/00/00/01/33</dir>
+  <lastmod>2025-06-10 11:30:11</lastmod>
+  <status_changed>2025-06-10 11:11:51</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/133/1/busro_HPI_PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/133/2/busro_HPI_BAB%20I.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

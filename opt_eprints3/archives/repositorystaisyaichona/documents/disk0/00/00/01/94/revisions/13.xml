@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/194">
+  <eprintid>194</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4619">
+      <docid>4619</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6618">
+          <fileid>6618</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4619</objectid>
+          <filename>abstrak.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ffa8e062bff9d0e1fd9ea8649c6c8bbe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1430543</filesize>
+          <mtime>2025-06-13 10:46:20</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/1/abstrak.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>abstrak.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4620">
+      <docid>4620</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6620">
+          <fileid>6620</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4620</objectid>
+          <filename>BAB I cd_removed.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cbf5dd7518972655c51cedf6cd6e2e80</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>144404</filesize>
+          <mtime>2025-06-13 10:46:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/2/BAB%20I%20cd_removed.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I cd_removed.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4621">
+      <docid>4621</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6622">
+          <fileid>6622</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4621</objectid>
+          <filename>bab ii.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>60960d8900c73daa097eb9ed91c5d381</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>243283</filesize>
+          <mtime>2025-06-13 10:46:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/3/bab%20ii.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab ii.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4628">
+      <docid>4628</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6630">
+          <fileid>6630</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4628</objectid>
+          <filename>BAB III cd.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>54be2f8993cabc81affb5b61515dfc15</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>96026</filesize>
+          <mtime>2025-06-13 10:46:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/4/BAB%20III%20cd.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III cd.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4629">
+      <docid>4629</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6632">
+          <fileid>6632</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4629</objectid>
+          <filename>BAB IV cd.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>99474ad175ddf96c83b0b4fae96dabc0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>327271</filesize>
+          <mtime>2025-06-13 10:46:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/5/BAB%20IV%20cd.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV cd.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/4630">
+      <docid>4630</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/6634">
+          <fileid>6634</fileid>
+          <datasetid>document</datasetid>
+          <objectid>4630</objectid>
+          <filename>BAB V cd.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>95b3df189e430bfca3ef763a54dcdaed</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>91585</filesize>
+          <mtime>2025-06-13 10:47:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/194/6/BAB%20V%20cd.pdf</url>
+        </file>
+      </files>
+      <eprintid>194</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V cd.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>64</userid>
+  <dir>disk0/00/00/01/94</dir>
+  <lastmod>2025-06-14 05:47:07</lastmod>
+  <status_changed>2025-06-14 05:47:07</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/194/1/abstrak.pdf|/style/images/fileicons/text.png;/id/eprint/194/2/BAB%20I%20cd_removed.pdf|/style/images/fileicons/text.png;/id/eprint/194/3/bab%20ii.pdf|/style/images/fileicons/text.png;/id/eprint/194/4/BAB%20III%20cd.pdf|/style/images/fileicons/text.png;/id/eprint/194/5/BAB%20IV%20cd.pdf|/style/images/fileicons/text.png;/id/eprint/194/6/BAB%20V%20cd.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Moh</family>
+        <given>Tdofir</given>
+      </name>
+      <id>tdofirdoang@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahma</family>
+        <given>Vicky</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Shohib</family>
+        <given>Mubti</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Ahmad</family>
+        <given>Ahmad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Dr.VICKY IZZA EL RAHMA, M.Th.I (2101048901)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PENGEDARAN UANG PALSU PERSPETIF PASAL 26 UURI NO. 7 TAHUN 2011 TENTANG MATA UANG DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+    <item>HB</item>
+  </subjects>
+  <keywords>Uang Palsu, Pasal 26, Undang-Undang Mata Uang, Hukum Pidana Islam, Analisis Yuridis.</keywords>
+  <abstract>ABSTRAK&#13;
+&#13;
+Moh Tdofir. 2025. 11636210021. Analisis Yuridis Pengedaran Uang Palsu Perspetif Pasal 26 UURI Tentang Mata Uang  Dan Hukum Pidana Islam Program Studi Hukum Pidana Islam IAI Syaichona Moh. Cholil Bangkalan Madura. Pembimbing: Dr. vicky Izza El Rahma M.Th.I&#13;
+&#13;
+Peredaran uang palsu merupakan tindak pidana yang mengganggu stabilitas ekonomi dan merugikan Masyarakat secara luas.Metode penelitian yang digunakan adalah pendekatan normatif yuridis dengan studi kepustakaan sebagai teknik pengumpulan data utama. Hasil penelitian untuk menganalisis secara yuridis bagaimna ketentuan hukum positif di Indonesia dan menunjukkan bahwa Pasal 26 UURI tentang Mata Uang mengatur sanksi pidana yang cukup tegas bagi pelaku pemalsuan uang. Sementara itu, dalam Hukum Pidana Islam, peredaran uang palsu dikategorikan sebagai tindak kejahatan berat (jarimah) yang dapat dikenakan hukuman ta'zir sesuai dengan tingkat kerugian yang ditimbulkan. Kedua sistem hukum tersebut memiliki kesamaan dalam memandang peredaran uang palsu sebagai tindakan yang merugikan negara dan masyarakat serta diberikan sanksi tegas demi menjaga keadilan dan kestabilan ekonomi. Dengan demikian, penerapan aturan atau sanksi pada kasus perdaran uang palsu dalam perspektif pasal 26 UURI Tentang Mata Uang dan hukum pidana islam dapat menjadi jalan alternatif penyelesaian yang lebih baik dan berkeadilan, namun harus tetap mempertimbangkan hak hak korban serta prinsip-prinsip keadilan dan kepastian hukum</abstract>
+  <date>2025-06-24</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>62</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>DAFTAR BACAAN&#13;
+Zainuddin Ali, Hukum Pidana Islam, (Jakarta : Sinar Grafika, 2007).&#13;
+Yusuf Qaradawi, Halal dan Haram, (Bandung : Jabal, 2007).&#13;
+W.A Bonger, Pengantar Tentang Kriminologi, ditejemahkan oleh RA Koesnoen, cetakan keempat, Pustaka Sarjana, Jakarta, 1977.&#13;
+&#13;
+Naufal Adam, Cara Membedakan Uang Asli dan Palsu dengan Mudah, Kenali Ciri-cirinya, 20 Juli, 2024.&#13;
+&#13;
+Dede Rosyada, 1992, Hukum Islam dan Pranata Sosial, Lembaga Studi Islam dan Kemasyarakatan, Jakarta.&#13;
+&#13;
+Fathurahman Jamil, Filsafat Hukum Islam, (Jakarta: Logos Waca Ilmu, 1999).&#13;
+Fuat Thohari, Hadis Ahkam: Kajian Hadis-Hadis Hukum Pidana Islam (Hudud, Qishash, Ta’zir), (Yogyakarta: Deepublish, 2018).&#13;
+&#13;
+Islamul Haq, Fiqh Jinayah, (Sulawesi Selatan: IAIN Parepare Nusantara Press, 2020).&#13;
+&#13;
+Abdul Al-Qodir Audah, At-Tasyri’ Al-Jinairy Al-Islamy (dari Al-Kitab Al-Arabi’, 2013).&#13;
+&#13;
+Rosidin, Pendidikan Agama Islam, (malang: CV Media Sutra Ataga, 2020).&#13;
+Adami Chazawi, Kejahatan Mengenai Pemalsuan, (Jakarta: PT Raja Grafindo Persada, 2002).&#13;
+&#13;
+Ibnu, Apa itu Gharar? Ini Pengertian dan 8 Contoh Sederhananya, Sep 26, 2023.&#13;
+Darsi Darsi, Halil Husairi, Ta'zir dalam Perspektif Fiqh Jinayat, AL-QISTHU Jurnal, Vol.16, No.2, 2019.&#13;
+Al-Mawardi, Al-Ahkam As-Sulthaniyyah, Beirut: Dar al-Fikr.&#13;
+&#13;
+Ibn Qayyim al-Jauziyyah, At-Turuq al-Hukmiyyah fi al-Siyasah al-Syar’iyyah, Beirut: Dar al-Kutub al-‘Ilmiyyah.&#13;
+Al-Kasani, Bada’i as-Sana’i’ fi Tartib as-Syara’i’, Beirut: Dar al-Kutub al-‘Ilmiyyah, Juz 7.&#13;
+Wahbah Az-Zuhaili, Al-Fiqh al-Islami wa Adillatuhu, Damaskus: Dar al-Fikr, Juz 4.&#13;
+Kamali, Mohammad Hashim, Principles of Islamic Jurisprudence. Kuala Lumpur: Ilmiah Publishers, 2003.&#13;
+&#13;
+Ibn Taymiyyah. Al-Siyasah al-Shar‘iyyah fi Islah al-Ra‘i wa al-Ra‘iyyah. Kaherah: Dar al-Madani, 1998.&#13;
+Wahbah az-Zuhaili, al-Fiqh al-Islami wa Adillatuh, Jilid 6, hlm. 5763</referencetext>
+</eprint>

@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/122">
+  <eprintid>122</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2320">
+      <docid>2320</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3353">
+          <fileid>3353</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2320</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>6a57555fd804de11ff426ea20bf095d7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2129892</filesize>
+          <mtime>2025-06-10 07:33:31</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2321">
+      <docid>2321</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3356">
+          <fileid>3356</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2321</objectid>
+          <filename>BAB 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9d181e4469ad59df8af0daee66160fc7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>277964</filesize>
+          <mtime>2025-06-10 07:33:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/2/BAB%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2322">
+      <docid>2322</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3359">
+          <fileid>3359</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2322</objectid>
+          <filename>BAB 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>63c6244e4cbb38345aecb5b1d525c6f9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>371498</filesize>
+          <mtime>2025-06-10 07:36:22</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/3/BAB%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2323">
+      <docid>2323</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3361">
+          <fileid>3361</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2323</objectid>
+          <filename>BAB 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2bfaad5b9aa88fb3f12fd1c650bd8350</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>389267</filesize>
+          <mtime>2025-06-10 07:36:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/4/BAB%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2324">
+      <docid>2324</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3363">
+          <fileid>3363</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2324</objectid>
+          <filename>BAB 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d868a3ec48556d7013cbaeedae229572</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>420908</filesize>
+          <mtime>2025-06-10 07:36:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/5/BAB%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2325">
+      <docid>2325</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3365">
+          <fileid>3365</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2325</objectid>
+          <filename>BAB 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>389d625558a95f62e31ce4e874d5dfa1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>209284</filesize>
+          <mtime>2025-06-10 07:36:56</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/6/BAB%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/2336">
+      <docid>2336</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/3393">
+          <fileid>3393</fileid>
+          <datasetid>document</datasetid>
+          <objectid>2336</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e68d3fade4cd50a847b5ad4675f07041</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>637574</filesize>
+          <mtime>2025-06-10 07:45:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/122/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>122</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>31</userid>
+  <dir>disk0/00/00/01/22</dir>
+  <lastmod>2025-06-10 09:01:28</lastmod>
+  <status_changed>2025-06-10 09:01:28</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/122/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/122/2/BAB%201.pdf|/style/images/fileicons/text.png;/id/eprint/122/3/BAB%202.pdf|/style/images/fileicons/text.png;/id/eprint/122/4/BAB%203.pdf|/style/images/fileicons/text.png;/id/eprint/122/5/BAB%204.pdf|/style/images/fileicons/text.png;/id/eprint/122/6/BAB%205.pdf|/style/images/fileicons/text.png;/id/eprint/122/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Mardiyah</family>
+        <given>Mardiyahh</given>
+      </name>
+      <id>diaserean@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>buhari</family>
+        <given>taufiq</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>ihsan</family>
+        <given>ihsan</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>kuswadi</family>
+        <given>mohammad</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Kuswadi (2108098402 )</item>
+  </corp_creators>
+  <title>PENGARUH UANG SAKU TERHADAP PERILAKU KONSUMTIF DALAM PERSPEKTIF EKONOMI ISLAM PADA SANTRI AL-GHOZALI KELAS XII IPA SMA AL-GHAZALI DESA PASEREAN KECAMATAN AROSBAYA KABUPATEN BANGKALAN TAHUN PELAJARAN 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HD</item>
+  </subjects>
+  <abstract>Perilaku konsumtif yang marak terjadi dikalangan para pelajar yang mana tergolong sebagai usia remaja, selain itu stabilitas diri yang belum stabil menyebabkan mereka sulit mengendalikan diri dalam menggunakan uang saku. Terutama pada kelas XII yakni Tingkat tertinggi di sekolah menengah keatas karna mereka berada di masa transisi antara masa remaja dan dewasa, Dimana otonomi finansial yang lebih besar namun belum sepenuhnya mandiri secara finansial. Dan juga kemampuan berpikir yang lebih kompleks, serta pengalaman belajar yang lebih luas. Tujuan penelitian ini adalah untuk menjelaskan seberapa besar pengaruh uang saku terhadap perilaku konsumtif perspektif ekonomi islam. &#13;
+Penggunaan pendekatan kuantitatif digunakan dalam penelitian ini dengan pola penelitian korelasi kausalitas (pengaruh) menganalisis pengaruh antara 2 variabel. Subjek penelitian adalah santri Al-Ghozali kelas XII IPA SMA Al-Ghozali Paserean Kecamatan Arosbaya Kabupaten Bangkalan. Metode pengumpulan datanya melalui kuisioner. Populasi dalam penelitian ini adalah 32 yang keseluruhannya dijadikan sampel. Alat analisis data yang digunakan adalah metode asumsi klasik dengan uji normalitas, analisis regresi linier sederhana, uji korelasi, uji t, koefisien determinasi. &#13;
+Hasil penelitian ini menunjukkan bahwa identifikasi pemahaman tentang uang saku (X) dari 32 responden 100,00% yang mengetahui apa itu uang saku, 0,00% (0 siswa) yang tidak tahu tentang uang saku, Identifikasi pemahaman tentang perilaku konsumtif (Y) diketahui 23 responden (71,88%) dari 32 responden mengetahui tentang perilaku konsumtif, 9 responden (29,13%) tidak begitu paham tentang perilaku konsumtif, uang saku berpengaruh positif dan siginifikan terhadap perilaku konsumtif santri Al-Ghozali kelas XII IPA SMA Al-Ghozali Paserean Kecamatan Arosbaya Kabupaten Bangkalan, ditunjukkan dengan Nilai koefisien variabel uang saku (X) bernilai positif yaitu sebesar 0,973, hasil uji t nilai t hitung sebesar 6,746 &gt; t tabel (2,042) dan nilai signifikan yang diperoleh sebesar 0,000 &lt; 0,05 berarti berpengaruh positif dan signifikan terhadap perilaku konsumtif. Diperoleh nilai koefisien determinasi sebesar 0,603 yang artinya bahwa besar pengaruh atau kontribusi uang saku terhadap perilaku konsumtif adalah sebesar 60,3%. Sedangkan sisanya sebesar 39,7% variasi pada perilaku konsumtif dipengaruhi oleh variabel lain diluar model pada penelitian ini.</abstract>
+  <date>2025-06-10</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <pages>75</pages>
+  <institution>Institut Agama Islam Syachona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

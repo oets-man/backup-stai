@@ -1,0 +1,247 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/334">
+  <eprintid>334</eprintid>
+  <rev_number>24</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7983">
+      <docid>7983</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11680">
+          <fileid>11680</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7983</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3eff185a0dbfa17d516655a269a27ee2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>453819</filesize>
+          <mtime>2025-07-10 09:51:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7984">
+      <docid>7984</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11682">
+          <fileid>11682</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7984</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c67a3f92bfaf0779bb828ef82e408ddb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>524027</filesize>
+          <mtime>2025-07-10 09:51:59</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>3</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7985">
+      <docid>7985</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11684">
+          <fileid>11684</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7985</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>31c673dd2492beef94d8c90ff8fe09b0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>460125</filesize>
+          <mtime>2025-07-10 09:52:09</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>4</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7986">
+      <docid>7986</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11686">
+          <fileid>11686</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7986</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ef36a1e70f557c3adeb3883990c649e4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>605816</filesize>
+          <mtime>2025-07-10 09:52:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>5</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7987">
+      <docid>7987</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11688">
+          <fileid>11688</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7987</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fc2f43546cdb5174b715298e65d6f22a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>368124</filesize>
+          <mtime>2025-07-10 09:52:27</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7988">
+      <docid>7988</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11690">
+          <fileid>11690</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7988</objectid>
+          <filename>Lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>025d358564d7243957157fb4a23a194a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1340658</filesize>
+          <mtime>2025-07-10 09:52:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/7/Lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>7</pos>
+      <placement>43</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8756">
+      <docid>8756</docid>
+      <rev_number>5</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12733">
+          <fileid>12733</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8756</objectid>
+          <filename>Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5e299d1f864746200c8f79b5faee5c5b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>827988</filesize>
+          <mtime>2025-07-11 08:09:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/334/43/Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>334</eprintid>
+      <pos>43</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>110</userid>
+  <dir>disk0/00/00/03/34</dir>
+  <lastmod>2025-07-11 08:09:45</lastmod>
+  <status_changed>2025-07-10 23:07:57</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/334/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/334/43/Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/334/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/334/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/334/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/334/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/334/7/Lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Wahyudi</family>
+        <given>Wandi</given>
+      </name>
+      <id>syariefalhady@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Humaidi</family>
+        <given>Humaidi</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fauzi</family>
+        <given>Nur</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>djakfar</family>
+        <given>Fera Adriani</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Humaidi (2104099004)</item>
+  </corp_creators>
+  <title>Efektivitas penggunaan metode storytelling untuk meningkatkan keterampilan berbicara siswa kelas VIII di Madrasah Tsanawiyah Negeri Bangkalan Tahun Ajaran 2024-2025</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>storytelling, maharah kalam, kemampuan berbicara, pembelajaran bahasa Arab</keywords>
+  <abstract>Penelitian ini bertujuan untuk mengetahui efektivitas penggunaan metode storytelling dalam meningkatkan kemampuan berbicara (maharah kalam) siswa kelas VIII di Madrasah Tsanawiyah Negeri Bangkalan dalam pembelajaran bahasa Arab. Permasalahan utama dalam pembelajaran bahasa Arab adalah rendahnya kemampuan berbicara siswa yang disebabkan oleh penggunaan metode pembelajaran yang kurang variatif dan kurang melibatkan siswa secara aktif. Penelitian ini menggunakan pendekatan kuantitatif dengan desain One Group Pretest-Posttest. Sampel penelitian ini adalah siswa kelas VIII MTs Negeri Bangkalan yang berjumlah 32 siswa. Instrumen pengumpulan data berupa tes lisan (pretest dan posttest) serta angket. Hasil analisis data menggunakan uji paired sample t-test menunjukkan bahwa terdapat peningkatan yang signifikan antara nilai pretest dan posttest, dengan nilai signifikansi sebesar 0,000 &lt; 0,05. Dengan demikian, metode storytelling terbukti efektif dalam meningkatkan kemampuan berbicara (maharah kalam) siswa. Penelitian ini merekomendasikan penggunaan metode storytelling sebagai alternatif dalam pengajaran bahasa Arab yang komunikatif dan menyenangkan.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

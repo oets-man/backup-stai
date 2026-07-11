@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/256">
+  <eprintid>256</eprintid>
+  <rev_number>29</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/5999">
+      <docid>5999</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8667">
+          <fileid>8667</fileid>
+          <datasetid>document</datasetid>
+          <objectid>5999</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>711b000aac363888d3d3d92a291c7968</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>295893</filesize>
+          <mtime>2025-07-03 13:55:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>2</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6000">
+      <docid>6000</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8669">
+          <fileid>8669</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6000</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>749c0b0d30325701b11b7fd427c615ba</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>389288</filesize>
+          <mtime>2025-07-03 13:55:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>3</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6001">
+      <docid>6001</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8671">
+          <fileid>8671</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6001</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>39cb165dd56858f0275ec153828ecd47</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>312192</filesize>
+          <mtime>2025-07-03 13:56:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>4</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6002">
+      <docid>6002</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8673">
+          <fileid>8673</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6002</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fd54fca78860047314c70dfc5bff50a0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>421392</filesize>
+          <mtime>2025-07-03 13:56:10</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>5</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6003">
+      <docid>6003</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8675">
+          <fileid>8675</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6003</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8f0174a80dd9d1eb6efc8c09b3cd27ce</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>264169</filesize>
+          <mtime>2025-07-03 13:56:17</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>6</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6004">
+      <docid>6004</docid>
+      <rev_number>2</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8677">
+          <fileid>8677</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6004</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2f12926624ee93d4c00b993d91ab16aa</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1359153</filesize>
+          <mtime>2025-07-03 13:56:26</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>7</pos>
+      <placement>8</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6005">
+      <docid>6005</docid>
+      <rev_number>7</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8680">
+          <fileid>8680</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6005</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ecde50c0fe280374364949e7dc3d2ae8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1819747</filesize>
+          <mtime>2025-07-03 13:57:48</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/256/8/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>256</eprintid>
+      <pos>8</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>86</userid>
+  <dir>disk0/00/00/02/56</dir>
+  <datestamp>2025-07-04 04:40:24</datestamp>
+  <lastmod>2025-07-04 04:40:24</lastmod>
+  <status_changed>2025-07-04 04:40:24</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/256/8/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/256/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/256/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/256/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/256/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/256/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/256/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>muna</family>
+        <given>muna</given>
+      </name>
+      <id>maimunavalencia@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>H.Ihsan(2101077201)</item>
+  </corp_creators>
+  <title>Strategi Menggunakan Analisis SWOT Dalam Menghadapi Persaingan Toko 24 Perspektif Ekonomi Islam Pada Toko Mellak Malem Demangan Bangkalan</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HM</item>
+  </subjects>
+  <abstract>ABSTRAK&#13;
+&#13;
+Maimuna. 2025. NIM 11926210056. Strategi Menggunakan Analisis SWOT Dalam Menghadapi Persaingan Toko Mellak Malem Perspektif Ekonomi Islam Demangan Bangkalan. Program Studi Ekonomi Syari’ah Fakultas Hukum Syari’ah Institut Agama Islam Syaichona Moh Cholil (INSYA) Bangkalan Madura. Pembimbing: H. Ihsan. M. Th, I&#13;
+&#13;
+Kata kunci: strategi analisis SWOT, persaingan toko, perspektif ekonomi islam&#13;
+&#13;
+Toko Mellak Malem merupakan toko yang sudah lumayan lama menjual peralatan rumah tangga dan sembako. Di kota Bangkalan ada beberapa bisnis toko kelontong yang artinya ada bentuk persaingan yang terjadi dari beberapa pemilik usaha sembako di kota Bangkalan. Penelitian ini menganalisis Strategi analisis SWOT dalam menghadapi persaingan toko Mellak Malem perspektif ekonomi islam demangan bangkalan dengan tujuan penelitian untuk menganalisis bagaimana strategi dalam menghadapi persaingan toko Mellak Malem di kota bangkalan, menganalisis faktor pendukung dan penghambat strategi dalam menghadapi persaingan toko Mellak Malem di kota bangkalan. &#13;
+Jenis penelitian ini adalah penelitian kualitatif pendekatan fenomenologi, Pengumpulan data dalam penelitian ini adalah observasi, wawancara, dan dokumentasi yang berhubungan dengan fokus penelitian toko Mellak Malem. Adapun teknik dalam penelitian ini menggunakan data di analisis dengan cara memeriksa keabsahan data, dan penarikan kesimpulan. Uji keabsahan data yang digunakan dalam penelitian ini yaitu triangulasi sumber, triangulasi teknik, tringulasi waktu.&#13;
+Hasil penelitian menunjukkan bahwa toko Mellak Malem memiliki kekuatan berupa layanan yang lebih lengkap dibandingkan toko 24 jam lainnya, seperti fasilitas transfer dana, top-up, OVO, dan penjualan kebutuhan santri pada malam hari. Strategi diferensiasi produk yang tidak dijual oleh toko pesaing juga menjadi nilai tambah tersendiri. Namun demikian, toko ini memiliki beberapa kelemahan, di antaranya skala bisnis yang kecil, keterbatasan sumber daya manusia, dan belum maksimalnya pemanfaatan teknologi digital. Peluang yang dapat dimanfaatkan meliputi lokasi yang strategis di dekat lingkungan pesantren dan permintaan konsumen yang stabil, terutama dari kalangan santri dan masyarakat sekitar. Adapun ancaman yang dihadapi meliputi persaingan harga dari toko modern, pertumbuhan e-commerce, perubahan tren konsumen, serta meningkatnya biaya operasional. Meskipun demikian, toko Mellak Malem tetap optimis dan berupaya bertahan melalui ketekunan dan inovasi pelayanan yang berkelanjutan. persaingan usaha harus dijalankan secara jujur, adil, dan tidak merugikan pihak lain, dengan meneladani akhlak Nabi Muhammad SAW dalam berdagang.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

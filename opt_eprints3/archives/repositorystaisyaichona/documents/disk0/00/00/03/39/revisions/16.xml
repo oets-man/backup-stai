@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/339">
+  <eprintid>339</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8143">
+      <docid>8143</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11883">
+          <fileid>11883</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8143</objectid>
+          <filename>pendahuluan 1-12_merged.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a7c5a1511bcf8f31d491d74559820eb1</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1919814</filesize>
+          <mtime>2025-07-10 15:32:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/1/pendahuluan%201-12_merged.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan 1-12_merged.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8144">
+      <docid>8144</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11885">
+          <fileid>11885</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8144</objectid>
+          <filename>BAB I .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2da0d532c32146f04e6f12799a77d468</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>697415</filesize>
+          <mtime>2025-07-10 15:33:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/2/BAB%20I%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8145">
+      <docid>8145</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11887">
+          <fileid>11887</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8145</objectid>
+          <filename>bab 2.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e62f9c8f71fb1cf8391a59bed6b8195f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>813234</filesize>
+          <mtime>2025-07-10 15:33:54</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/3/bab%202.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8146">
+      <docid>8146</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11889">
+          <fileid>11889</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8146</objectid>
+          <filename>bab 3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>83c85864d86144600eb71160f083f993</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>594577</filesize>
+          <mtime>2025-07-10 15:34:02</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/4/bab%203.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8147">
+      <docid>8147</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11891">
+          <fileid>11891</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8147</objectid>
+          <filename>bab 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a26a2e926a58fd0d4b5d0d01ecbe5ce5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>623215</filesize>
+          <mtime>2025-07-10 15:34:13</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/5/bab%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8148">
+      <docid>8148</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11893">
+          <fileid>11893</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8148</objectid>
+          <filename>bab 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>022898a38d972d2d87d461f7f066b24e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>448089</filesize>
+          <mtime>2025-07-10 15:34:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/6/bab%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8149">
+      <docid>8149</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/11895">
+          <fileid>11895</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8149</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5c0c328720bc0933a7e6349a300c8417</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1310247</filesize>
+          <mtime>2025-07-10 15:34:50</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/339/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>339</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>archive</eprint_status>
+  <userid>121</userid>
+  <dir>disk0/00/00/03/39</dir>
+  <datestamp>2025-07-10 23:22:33</datestamp>
+  <lastmod>2025-07-10 23:22:33</lastmod>
+  <status_changed>2025-07-10 23:22:33</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/339/1/pendahuluan%201-12_merged.pdf|/style/images/fileicons/text.png;/id/eprint/339/2/BAB%20I%20.pdf|/style/images/fileicons/text.png;/id/eprint/339/3/bab%202.pdf|/style/images/fileicons/text.png;/id/eprint/339/4/bab%203.pdf|/style/images/fileicons/text.png;/id/eprint/339/5/bab%204.pdf|/style/images/fileicons/text.png;/id/eprint/339/6/bab%205.pdf|/style/images/fileicons/text.png;/id/eprint/339/7/lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Islamiyah</family>
+        <given>Fahriatul</given>
+      </name>
+      <id>fahriatulislamiyah469@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Mutmainah</family>
+        <given>Mutmainah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Hanifah</family>
+        <given>Hanifah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Buhari</family>
+        <given>A. Taufiq</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mutmainah (2131127802)</item>
+  </corp_creators>
+  <title>Peran Masyarakat dalam Mengembangkan Produk Perspektif Ekonomi Syari'ah di UMKM Pemuda Desa Lerpak kecamatan Geger Kabupaten Bangkalan</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HB</item>
+    <item>HC</item>
+    <item>HD</item>
+    <item>HD28</item>
+  </subjects>
+  <keywords>Peran masyarakat, UMKM, ekonomi syariah, pengembangan produk, Desa Lerpak.</keywords>
+  <abstract>Peran masyarakat dalam mengembangkan produk pada UMKM Pemuda di Desa Lerpak merupakan faktor kunci dalam keberhasilan usaha mikro yang berbasis komunitas. Penelitian ini bertujuan untuk mengetahui peran masyarakat dalam mendukung dan mengembangkan produk Usaha Mikro, Kecil, dan Menengah (UMKM) Pemuda di Desa Lerpak, Kecamatan Geger, Kabupaten Bangkalan, khususnya dalam perspektif ekonomi syari’ah. Latar belakang penelitian ini adalah pentingnya kolaborasi antara pemuda dan masyarakat desa dalam menciptakan kemandirian ekonomi berbasis nilai-nilai Islam seperti keadilan, tolong-menolong (ta’awun), dan keberkahan usaha. serta menganalisis peran tersebut berdasarkan perspektif ekonomi syari’ah.</abstract>
+  <date>2025-07-10</date>
+  <date_type>completed</date_type>
+  <contact_email>repostory.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>public</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

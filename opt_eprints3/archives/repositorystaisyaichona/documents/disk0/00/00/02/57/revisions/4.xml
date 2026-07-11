@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/257">
+  <eprintid>257</eprintid>
+  <rev_number>4</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6006">
+      <docid>6006</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8696">
+          <fileid>8696</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6006</objectid>
+          <filename>pendahuluan hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>21c57541bbdfbecae9b2eb3ea3592166</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2456592</filesize>
+          <mtime>2025-07-03 14:05:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/1/pendahuluan%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan hamizah.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6007">
+      <docid>6007</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/8698">
+          <fileid>8698</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6007</objectid>
+          <filename>bab I hamizah.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7038e0e863104ab92161641cbf3eb17f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>592647</filesize>
+          <mtime>2025-07-03 14:06:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/257/2/bab%20I%20hamizah.pdf</url>
+        </file>
+      </files>
+      <eprintid>257</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab I hamizah.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>101</userid>
+  <dir>disk0/00/00/02/57</dir>
+  <lastmod>2025-07-03 14:06:23</lastmod>
+  <status_changed>2025-07-03 13:58:13</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/257/1/pendahuluan%20hamizah.pdf|/style/images/fileicons/text.png;/id/eprint/257/2/bab%20I%20hamizah.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

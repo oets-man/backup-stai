@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/157">
+  <eprintid>157</eprintid>
+  <rev_number>5</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3447">
+      <docid>3447</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4927">
+          <fileid>4927</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3447</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>150138d4010879fec38b03d832b679a2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1797891</filesize>
+          <mtime>2025-06-11 06:28:45</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/157/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>157</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3448">
+      <docid>3448</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4929">
+          <fileid>4929</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3448</objectid>
+          <filename>SKRIPSI BAB I-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>269b54ec8c1beb7140d34179ee70b59a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>579593</filesize>
+          <mtime>2025-06-11 06:29:18</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/157/2/SKRIPSI%20BAB%20I-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>157</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB I-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3449">
+      <docid>3449</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/4931">
+          <fileid>4931</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3449</objectid>
+          <filename>SKRIPSI BAB II-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>662a9da3af96d5762859776b628292cb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1380293</filesize>
+          <mtime>2025-06-11 06:29:38</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/157/3/SKRIPSI%20BAB%20II-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>157</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB II-1.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>39</userid>
+  <dir>disk0/00/00/01/57</dir>
+  <lastmod>2025-06-11 06:29:38</lastmod>
+  <status_changed>2025-06-11 06:27:55</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/157/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/157/2/SKRIPSI%20BAB%20I-1.pdf|/style/images/fileicons/text.png;/id/eprint/157/3/SKRIPSI%20BAB%20II-1.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

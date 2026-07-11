@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/318">
+  <eprintid>318</eprintid>
+  <rev_number>13</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7303">
+      <docid>7303</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10622">
+          <fileid>10622</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7303</objectid>
+          <filename>pendahuluan repisitory.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c161a20decef7ee60e0f3c57319909f7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>650068</filesize>
+          <mtime>2025-07-08 17:24:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/1/pendahuluan%20repisitory.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendahuluan repisitory.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7305">
+      <docid>7305</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10627">
+          <fileid>10627</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7305</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-12-19.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2f218e4a09cb3ae4428dba61e4ccd4cb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>285619</filesize>
+          <mtime>2025-07-08 17:26:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/2/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-12-19.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-12-19.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7306">
+      <docid>7306</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10629">
+          <fileid>10629</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7306</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-20-50.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a1e56f9c49f745d12f781954bc66d923</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>473229</filesize>
+          <mtime>2025-07-08 17:26:40</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/3/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-20-50.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-20-50.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7307">
+      <docid>7307</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10631">
+          <fileid>10631</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7307</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-51-60.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e797bed1c4d8b7c9212607a07f190d6d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>320462</filesize>
+          <mtime>2025-07-08 17:26:51</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/4/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-51-60.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-51-60.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7308">
+      <docid>7308</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10633">
+          <fileid>10633</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7308</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-61-96.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>cd8146b9ebd96dbe68fbb37ae339fd12</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>389827</filesize>
+          <mtime>2025-07-08 17:27:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/5/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-61-96.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-61-96.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7309">
+      <docid>7309</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10635">
+          <fileid>10635</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7309</objectid>
+          <filename>SKRIPSI FIKS BEKRUT FIKS pdf-97-98.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>67372937b1c6eed7533b3eafa12df144</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>243328</filesize>
+          <mtime>2025-07-08 17:27:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/6/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-97-98.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI FIKS BEKRUT FIKS pdf-97-98.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/7310">
+      <docid>7310</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/10637">
+          <fileid>10637</fileid>
+          <datasetid>document</datasetid>
+          <objectid>7310</objectid>
+          <filename>lampiran lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b37a2473d7f55b67b99f51aa975d31bf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>520810</filesize>
+          <mtime>2025-07-08 17:27:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/318/7/lampiran%20lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>318</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>92</userid>
+  <dir>disk0/00/00/03/18</dir>
+  <lastmod>2025-07-08 17:51:51</lastmod>
+  <status_changed>2025-07-08 17:20:54</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/318/1/pendahuluan%20repisitory.pdf|/style/images/fileicons/text.png;/id/eprint/318/2/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-12-19.pdf|/style/images/fileicons/text.png;/id/eprint/318/3/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-20-50.pdf|/style/images/fileicons/text.png;/id/eprint/318/4/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-51-60.pdf|/style/images/fileicons/text.png;/id/eprint/318/5/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-61-96.pdf|/style/images/fileicons/text.png;/id/eprint/318/6/SKRIPSI%20FIKS%20BEKRUT%20FIKS%20pdf-97-98.pdf|/style/images/fileicons/text.png;/id/eprint/318/7/lampiran%20lampiran.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>BA'RUT</family>
+        <given>BA'RUT</given>
+      </name>
+      <id>enkok@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>mutmainah</family>
+        <given>mutmainah</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>pathori</family>
+        <given>pathori</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>buhari</family>
+        <given>taufiq</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>A. TAUFIQ BUHARI</item>
+  </corp_creators>
+  <title>IMPLEMENTASI PENGELOLAAN ZAKAT PRODUKTIF DALAM PEMBERDAYAAN UMKM DI LAZISMU BANGKALAN</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HJ</item>
+  </subjects>
+  <keywords>Pengelolaan, UMKM, Zakat Produktif.</keywords>
+  <abstract>Kata kunci: Pengelolaan, UMKM, Zakat Produktif. &#13;
+Zakat sebagai rukun Islam ketiga, memiliki peran penting dalam membentuk kesalehan sosial umat Islam. Meskipun pemahaman tentang kewajiban shalat telah merata di kalangan Muslim, kesadaran akan pentingnya zakat sebagai instrumen pemberdayaan sosial masih perlu ditingkatkan. zakat tidak hanya berfungsi sebagai ibadah individu, tetapi juga sebagai mekanisme distribusi kekayaan yang bertujuan untuk mengurangi kesenjangan sosial dan membantu mereka yang membutuhkan. Dengan memahami dan melaksanakan zakat secara benar, umat islam dapat mewujudkan keseimbangan antara kesalehan pribadi dan tanggung jawab sosial dalam kehidupan bermasyarakat.untuk mengetahui pengelolaan zakat produktif dapat perberdayaan UMKM di LAZISMU Bangkalan. Untuk mengetahui strategi pengelolaan zakat produktif dalam perberdayaan UMKM di LAZISMU Bangakalan &#13;
+Jenis penelitian yang digunakan yaitu kualitatif. Sumber data yang digunakan  dalam penelitian ini yaitu sumber data primer dan sumber data sekunder. Metode pengumpulan data yang digunakna dalam penelitian yaitu observasi, wawancara dan dokumentasi. Teknik keabsahan data dalam penelitian ini yaitu triangulasi sumber. Teknik analisis data yang digunakan dalam penelitian ini yaitu reduksi data, penjamin data dan penarikan kesimpulan.&#13;
+Zakat produktif adalah pemanfaatan dana zakat dalam bentuk modal usaha bagi mustahik untuk mendorong kemandirian ekonomi dan mengurangi ketergantungan secara terus-menerus pada bantuan zakat atau pihak lain. Di LAZISMU Bangkalan, pengelolaan zakat produktif dilakukan secara terstruktur mulai dari perencanaan, seleksi mustahik, penyaluran, hingga evaluasi. Perencanaan disusun dalam RKAT dan melibatkan pelaksana program, sementara seleksi calon penerima dilakukan dengan mempertimbangkan kondisi ekonomi, potensi usaha, dan komitmen menjalankan usaha. Penyaluran zakat disertai pendampingan rutin serta pengawasan, baik secara langsung maupun daring. Program ini memfokuskan bantuan kepada fakir, miskin, dan gharim. Kendala seperti rendahnya keterampilan usaha seringkali menjadi penghambat, sehingga pendampingan berkelanjutan menjadi kunci keberhasilan. Jika bantuan tidak dimanfaatkan dengan baik, aset akan dialihkan kepada mustahik yang lebih siap. Dengan monitoring dan evaluasi berkala, zakat produktif diarahkan sebagai instrumen pemberdayaan ekonomi menuju kemandirian dan kesejahteraan mustahik secara berkelanjutan.</abstract>
+  <date>2025-06-12</date>
+  <date_type>published</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1-Ekonomi Syariah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Agus Thayib Affi dan Ika Sabira, Kekuatan zakat (Yogyakarta: Pustaka Alban, 2010),&#13;
+&#13;
+Anwar Ahmad Thoharul, Zakat Produktif Untuk Pemberdayaan Ekonomi Umat, Jurnal ZISWAF, Vol. 5, No. 1, 2018.&#13;
+&#13;
+Ahmadi H. Abu. Jurnal "Manajemen dan Pengelolaan" Vol. 1, No. 1.&#13;
+&#13;
+Faris, Iqbal fasa &amp; suharto. Peran UMKM (Usaha Mikro Kecil Menengah) dalam Meningkatkan Kesejahteraan Masyarakat. Jurnal Dinamika Ekonomi Syariah, 2022.&#13;
+&#13;
+al-jaziri Abdurrahman, Fiqih Empat Mazhab, trj. Ali yafie, cet. I, (Jakarta: Darul Ulum pres, 1996).&#13;
+&#13;
+Ambok Pangiuk, Pengelolaan Zakat di Indonesia, (Praya NTB: Forum Pemuda Aswaja, 2020).&#13;
+&#13;
+Aziz Abdul Muhammad Azzam dan Abdul Wahhab Sayyed Hawwas, Fiqh Ibadah, Terj. Kamran As‟ad Irsyady, dkk, Jakarta: PT Kalola Printing, Cet. IV, 2015.&#13;
+&#13;
+Barkah Qodaririah, Fiqih Zakat, Sedekah, Dan Waqaf. (Qodawi, 2007). &#13;
+&#13;
+Daut Muhammad ali, Sistem Ekonomi Islam Zakat dan Waqaf (Jakarta: UI Pres, 1998). &#13;
+&#13;
+Dedi, Mulyana, Metodologi Penelitian Kualitatif, (Bandung: Rosda. 2006).&#13;
+&#13;
+Depertemen Agama R.I, Pedoman Zakat, (Jakarta: Badan Proyek Peningkatan Zakat dan Waqaf, 2002).&#13;
+&#13;
+Edward Deddy, Ciri-Ciri Usaha UMKM, Pengertian dan Ciri-Ciri UMKM, 2008, &lt;http://usaha- umkm. blog.com. &#13;
+&#13;
+Fajar Mukti, Usaha Mikro Kecil dan Menengah (UMKM) di Indonesia, (Yogyakarta: Pustaka Pelajar, Maret 2016), &#13;
+&#13;
+Fatoni Abdurrahman, Metodologi Penelitian dan Tehnik Penyusunan Skripsi, (Jakarta: PT. Rinekha Cipta, 2006).&#13;
+&#13;
+Fitri Maltuf, Pengelolaan zakat Produktif sebagai Instrumen Peningkatan Kesejahteraan Umat, Jurnal Ekonomi Islam, Vol. 8 No. 1, 2017.&#13;
+&#13;
+ &#13;
+Hidayat Rian El-Bantany, Kamus Pengetahuan Islam Lengkap, Depok: Mutiara Allamah Utama, 2014, &#13;
+&#13;
+Julian Pascallino Suawa, Novie R Pioh, dan Welly Waworundeng, Manajemen Pengelolaan Dana Revitalisasi Danau Tonando Oleh Pemerintah Kabupaten Minahasa, Jurnal Governance, Vol. 1 No. 2, 2021.&#13;
+&#13;
+&#13;
+Mahendrawati Nanih dan Ahmad Agus Safei, Pengembangan Masyarakat Islam, (Bandung: Rsda Karya, 2001), cet. Ke-1.&#13;
+&#13;
+Mahmudah Latifatul, Analisis Pengelolaan Dana ZAKAT Produktif Dalam Memberdayakan UMKM Pada LAZIS Muhammadiyah (LAZISMU) Kabupaten Lamonga, Jurnal Ekonomika dan Bisnis Islam, Vol. 5 No. 2, 2022.&#13;
+&#13;
+Marzuki Usman, Kiat Sukses Pengusaha Kecil, (Jakarta: Jurnal Keuangan dan Moneter dan Institut Banker Indonesia, 1998).&#13;
+&#13;
+Mursyidi, Akuntansi Zakat Kontemporer, Bandung: PT Remaja Rosdakarya, Cet. III, 2006, &#13;
+&#13;
+Muwarti Sri dan Muhammad Sholahuddin, peran Keuangan Lembaga Mikro Syariah Untuk Usaha Mikro di Wonogiri, Proceeding Seminar Nasional dan Call For Papers Sancall, (Surakarta: 23 Maret 2013).&#13;
+&#13;
+Nurdin Muhd Ali, Zakat Sebagai Instrument Dalam Kebijakan Fiskal, (Jakarta : Raja Grafindo Persada, 2006).&#13;
+&#13;
+Oktaviani Reni dan Syamsul Efri Bahri, Zakat Produktif Sebagai Modal Kerja Usaha Mikro, Perisai, Vol 2 (2), October 2018, 102&#13;
+&#13;
+Riduwan Komariyah (ed.). Metodologi Penelitian. (Perpustakaan Universitas Airlangga, Surabaya 2017).&#13;
+&#13;
+Ridwan, Statistika Untuk Lembaga dan Instansi Pemerintah/Swasta, (Bandung: Alfabeta, 2004). 137&#13;
+Rudito Bambang, Akses Peran serta Masyarakat: Lebih Jauh Memahami Community Development (Jakarta:ICDS, 2003).&#13;
+&#13;
+Soetrisno Noer, peranan Perbankan Sebagai Sumber Pembiayaan Usaha Golongan Ekonomi Lemah dan Koperasi, (Jakarta: Badan Pembinaan Hukum Nasional Departemen Kehakiman, Oktober 1998).&#13;
+&#13;
+Sudewo Eri, Manajemen Zakat Tinggalkan 15 tradisi 8 Terapkan 4 Prinsip Dasar, (Jakarta: Institut Manajemen ZAKAT, 2004), Cet.ke-1.&#13;
+&#13;
+Sugiyono. Metode Penelitian Kantitatif, Kualitatif dan R &amp; D. Bandung (Alfabeta, 2019). &#13;
+&#13;
+Suharto Edi, Membangun Masyarakat Memberdayakan Rakyat, Kajian Strategis Kesejahteraan Sosial dan Pekerjaan Sosial. (Bandung: PT.Refika Adiatama,2005).&#13;
+&#13;
+Sumaryadi L.Nyoman, Perencanaan Pembangunan Daerah Otonom dan Pemberdayaan Masyarakat (Jakarta: Citra Utama 2005).&#13;
+&#13;
+Sumodiningrat Gunawan, dkk, Menuju Ekonomi Berdikari (Pemberdayaan UMKMdengan Konsep OPOP,OVOP-OVOC),(Yogyakarta: Media Pressindo,2015), cet.ke-1, &#13;
+&#13;
+Supardi, Metodologi Penelian Ekonomi Dan Bisnis, (Yogyakarta: UII Press, 2005). &#13;
+&#13;
+Syafnidawanty, Penelitian Kualitatif  (Tanggerang: Universitas Raharja, 2020), &#13;
+&#13;
+Syaltut, Mahmud Al-Fatwa Dirasrah Li Musykilat Al-Muslim Al-Mu’ashirah Fi Hayatihi Al-Ammah, (Mesir: Darul Qolam, tt).&#13;
+&#13;
+Syaodih Nana Sukmadinata. Metode Penelitian Pendidikan (Bandung: PT Remaja Rosdakarya, 2017).&#13;
+&#13;
+Syaukani, nailul autar, juz IV (mesir: Mustafa al-baby al-halaby, 1990). &#13;
+&#13;
+Tanzeh Ahmad dan Suyitno, Dasar-Dasar Penelitian,( Surabaya: Elkaf, 2006). &#13;
+&#13;
+Taqyudin Abu Bakar Al-hasani, kifayatul akhyar, (Surabaya: CV. Bina Iman, 2003).&#13;
+&#13;
+Warson A. Munawwir, Kamus al-Munawwir Arab Indonesia, Surabaya: Pustaka Progresif, 1997, &#13;
+&#13;
+Zain Badudu, Kamus Umum Bahasa Indonesia (Jakarta:Pustaka sinar harapan,2001). &#13;
+&#13;
+Zainuddin bin Muhammad Al – Ghazali Al - Malibari, Fath Al - Mu’in, (Bairut : Darul Al – Fikri,tt).&#13;
+&#13;
+Zubaedi, Pengembangan Masyarakat: Wacana dan Praktik, Cetakan ke-1 (Rawamangun, Jakarta: Kencana, 2013).&#13;
+&#13;
+Zuhailiy Wahbah, Al - Fiqhu al - Islami wa - Adalatuhu, (Damaskus: Dar al - Fikr, 1409), Juz II.</referencetext>
+</eprint>

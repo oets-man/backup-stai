@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/387">
+  <eprintid>387</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9629">
+      <docid>9629</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14246">
+          <fileid>14246</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9629</objectid>
+          <filename>Pendahuluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8ff8dbe0b3ab9a89cd575f8ebf993119</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>939162</filesize>
+          <mtime>2025-07-15 10:13:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/1/Pendahuluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Pendahuluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9630">
+      <docid>9630</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14248">
+          <fileid>14248</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9630</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>3e55fcfdaad72923731dde1c5fd9a0bb</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>455305</filesize>
+          <mtime>2025-07-15 10:20:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9631">
+      <docid>9631</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14250">
+          <fileid>14250</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9631</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8fe3ddcf292a72dcf7889dbdc6aefbf5</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>521219</filesize>
+          <mtime>2025-07-15 10:21:11</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9632">
+      <docid>9632</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14252">
+          <fileid>14252</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9632</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>65079748a27c38d78d508bfe88fede96</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>349400</filesize>
+          <mtime>2025-07-15 10:21:25</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9633">
+      <docid>9633</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14254">
+          <fileid>14254</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9633</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d6b7c3692cb05700add7c5ae674922c4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>798711</filesize>
+          <mtime>2025-07-15 10:21:43</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9634">
+      <docid>9634</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14256">
+          <fileid>14256</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9634</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>e8b89df60bcb925204e57c57b9ecdcea</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>320969</filesize>
+          <mtime>2025-07-15 10:21:55</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9635">
+      <docid>9635</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/14258">
+          <fileid>14258</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9635</objectid>
+          <filename>lampiran.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a6c619b33c2838e495e4b6d1ce3c6923</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>449787</filesize>
+          <mtime>2025-07-15 10:22:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/387/7/lampiran.pdf</url>
+        </file>
+      </files>
+      <eprintid>387</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>lampiran.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>128</userid>
+  <dir>disk0/00/00/03/87</dir>
+  <lastmod>2025-07-15 10:22:06</lastmod>
+  <status_changed>2025-07-15 10:13:17</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/387/1/Pendahuluan.pdf|/style/images/fileicons/text.png;/id/eprint/387/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/387/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/387/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/387/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/387/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/387/7/lampiran.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

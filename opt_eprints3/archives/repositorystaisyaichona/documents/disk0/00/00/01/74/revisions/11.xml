@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/174">
+  <eprintid>174</eprintid>
+  <rev_number>11</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3912">
+      <docid>3912</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5569">
+          <fileid>5569</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3912</objectid>
+          <filename>PENDAHULUAN-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f02e4304fcbca91281d87a5978def868</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>664380</filesize>
+          <mtime>2025-06-11 08:29:33</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/1/PENDAHULUAN-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN-1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3913">
+      <docid>3913</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5571">
+          <fileid>5571</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3913</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>24482e3ad00aff0aa93c9f0efc8b4359</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>584071</filesize>
+          <mtime>2025-06-11 08:29:49</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3914">
+      <docid>3914</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5573">
+          <fileid>5573</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3914</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7c9d81cddc7f504861317a2bc8dd5de0</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>367773</filesize>
+          <mtime>2025-06-11 08:30:03</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3915">
+      <docid>3915</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5575">
+          <fileid>5575</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3915</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>2a913d38018066597ed5ad184987c020</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>196372</filesize>
+          <mtime>2025-06-11 08:30:19</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3916">
+      <docid>3916</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5577">
+          <fileid>5577</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3916</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>52b41b30c042979b0a4547c207466013</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>557814</filesize>
+          <mtime>2025-06-11 08:30:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3917">
+      <docid>3917</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5579">
+          <fileid>5579</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3917</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>bd2a6a3b44656f30c7c0e52109993a3e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>176901</filesize>
+          <mtime>2025-06-11 08:31:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/3918">
+      <docid>3918</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/5582">
+          <fileid>5582</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3918</objectid>
+          <filename>LAMPIRAN-1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ec1663a06337dc864b2d590610010b94</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1511234</filesize>
+          <mtime>2025-06-11 08:31:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/174/7/LAMPIRAN-1.pdf</url>
+        </file>
+      </files>
+      <eprintid>174</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN-1.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>63</userid>
+  <dir>disk0/00/00/01/74</dir>
+  <lastmod>2025-06-11 08:36:36</lastmod>
+  <status_changed>2025-06-11 08:28:41</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/174/1/PENDAHULUAN-1.pdf|/style/images/fileicons/text.png;/id/eprint/174/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/174/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/174/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/174/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/174/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/174/7/LAMPIRAN-1.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Nanda</family>
+        <given>Nilafa</given>
+      </name>
+      <id>nilafanahdaeriza@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Hidayah</family>
+        <given>Nur</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Mulyohadi</family>
+        <given>Arif</given>
+      </name>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Arif mulyohadi (2105096601)</item>
+  </corp_creators>
+  <title>ANALISIS KASUS CAROK BERBASIS TRADISI DI TANJUNG BUMI: STUDI KOMPARASI HUKUM POSITIF DAN HUKUM PIDANA ISLAM&#13;
+(STUDI KASUS PUTUSAN NOMOR 97/PID.B/2024/PN/ Bkl dan 98/PID.B/2024/PN/ Bkl )</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>JQ</item>
+  </subjects>
+  <abstract>ABSTRAK&#13;
+Penelitian ini bertujuan untuk menganalisis praktik carok sebagai bentuk&#13;
+kekerasan berbasis tradisi di Madura, khususnya dalam perspektif hukum positif&#13;
+Indonesia dan hukum pidana Islam. Studi ini difokuskan pada Putusan Nomor&#13;
+97/Pid.B/2022/PN Bkl yang memuat kasus carok di Bangkalan, untuk mengkaji&#13;
+bagaimana peradilan umum menilai dan menjatuhkan putusan terhadap tindak&#13;
+pidana pembunuhan berlatar belakang budaya. Metode penelitian yang digunakan&#13;
+adalah pendekatan yuridis normatif dan yuridis empiris dengan teknik analisis&#13;
+deskriptif-kualitatif. Hasil penelitian menunjukkan bahwa dalam hukum positif,&#13;
+pelaku carok dikenai sanksi pidana sesuai Pasal 338 dan/atau 340 KUHP tanpa&#13;
+mempertimbangkan aspek budaya sebagai faktor pemaaf. Sementara dalam&#13;
+perspektif hukum pidana Islam, tindakan carok dapat dikategorikan sebagai qatl&#13;
+al-„amd (pembunuhan sengaja) dengan sanksi qisas atau diyat, namun faktor niat,&#13;
+motif, dan adat istiadat dapat memengaruhi keputusan hakim. Penelitian ini&#13;
+menyimpulkan bahwa terdapat perbedaan mendasar antara hukum positif dan&#13;
+hukum pidana Islam dalam memaknai dan menangani tindak pidana yang berlatar&#13;
+belakang budaya lokal. Kajian ini diharapkan dapat memberikan kontribusi&#13;
+terhadap upaya harmonisasi hukum nasional dengan nilai-nilai lokal dan keadilan&#13;
+substantif.&#13;
+Kata kunci: Carok, Hukum Positif, Hukum Pidana Islam, Pembunuhan,&#13;
+Madura, Budaya, Putusan Hakim</abstract>
+  <date>2025-06-11</date>
+  <date_type>completed</date_type>
+  <full_text_status>restricted</full_text_status>
+  <pages>73</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 Hukum pidana islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+</eprint>

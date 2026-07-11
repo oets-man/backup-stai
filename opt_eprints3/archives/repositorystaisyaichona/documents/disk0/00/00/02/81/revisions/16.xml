@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/281">
+  <eprintid>281</eprintid>
+  <rev_number>16</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6517">
+      <docid>6517</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9412">
+          <fileid>9412</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6517</objectid>
+          <filename>PENDAHULUAN SKRIPSI UMMI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>19543f667cd9fe701bafce6ae8561420</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1166403</filesize>
+          <mtime>2025-07-04 12:20:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/1/PENDAHULUAN%20SKRIPSI%20UMMI.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN SKRIPSI UMMI.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6518">
+      <docid>6518</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9414">
+          <fileid>9414</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6518</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5e531dfa394302b754e3cd1fa9bc22d2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>267093</filesize>
+          <mtime>2025-07-04 12:20:57</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6519">
+      <docid>6519</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9416">
+          <fileid>9416</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6519</objectid>
+          <filename>SKRIPSI BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>295d7c2d922140e2de3a90397e4aa092</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>342385</filesize>
+          <mtime>2025-07-04 12:21:28</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/3/SKRIPSI%20BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6520">
+      <docid>6520</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9418">
+          <fileid>9418</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6520</objectid>
+          <filename>SKRIPSI BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8bc27d5bddcecb78c375bce1cf1b3a07</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>341905</filesize>
+          <mtime>2025-07-04 12:21:47</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/4/SKRIPSI%20BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6528">
+      <docid>6528</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9427">
+          <fileid>9427</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6528</objectid>
+          <filename>SKRIPSI BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c3a8e3fcb189c43f3bc97c61acd97798</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>324449</filesize>
+          <mtime>2025-07-04 12:22:05</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/5/SKRIPSI%20BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6529">
+      <docid>6529</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9429">
+          <fileid>9429</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6529</objectid>
+          <filename>SKRIPSI BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f15e5ad2081f624adb5075447a489b46</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>146031</filesize>
+          <mtime>2025-07-04 12:22:29</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/6/SKRIPSI%20BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>SKRIPSI BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/6537">
+      <docid>6537</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/9438">
+          <fileid>9438</fileid>
+          <datasetid>document</datasetid>
+          <objectid>6537</objectid>
+          <filename>LAMPIRAN UMMI.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>f36da96605e179bef4dec42b4882dcee</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1286874</filesize>
+          <mtime>2025-07-04 12:22:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/281/7/LAMPIRAN%20UMMI.pdf</url>
+        </file>
+      </files>
+      <eprintid>281</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN UMMI.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>buffer</eprint_status>
+  <userid>90</userid>
+  <dir>disk0/00/00/02/81</dir>
+  <lastmod>2025-07-04 13:03:15</lastmod>
+  <status_changed>2025-07-04 13:03:15</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/281/1/PENDAHULUAN%20SKRIPSI%20UMMI.pdf|/style/images/fileicons/text.png;/id/eprint/281/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/281/3/SKRIPSI%20BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/281/4/SKRIPSI%20BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/281/5/SKRIPSI%20BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/281/6/SKRIPSI%20BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/281/7/LAMPIRAN%20UMMI.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Kulsum</family>
+        <given>Ummi</given>
+      </name>
+      <id>Ummi4492@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Rahmat</family>
+        <given>-</given>
+      </name>
+      <id>rahmatullah.albaweany@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Paramitha</family>
+        <given>Indri</given>
+      </name>
+      <id>indrimith4@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Kuswadi</family>
+        <given>Mohammad</given>
+      </name>
+      <id>-</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Mohammad Kuswadi (8877601019)</item>
+  </corp_creators>
+  <title>PENGARUH PEMBIAYAAN PERMODALAN &#13;
+MASYARAKAT MADANI (PNM) MEKAR SYARI’AH &#13;
+TERHADAP KESEJAHTERAAN NASABAH&#13;
+Di Dusun Jaddih Barat Desa Jaddih &#13;
+Kecamatan Socah Kabupaten Bangkalan</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>PNM Mekar Syari’ah, Pembiayaan Syari’ah, Kesejahteraan Nasabah, Ekonomi Mikro, Murabahah, Pemberdayaan perempuan</keywords>
+  <abstract>Penelitian ini bertujuan untuk menganalisis pengaruh pembiayaan mikro berbasis Syari’ah yang disalurkan melalui program PNM Mekar Syari’ah terhadap kesejahteraan nasabah, khususnya perempuan prasejahtera pelaku usaha ultra mikro di Dusun Jaddih Barat, Kecamatan Socah, Kabupaten Bangkalan. Layanan pembiayaan yang digunakan dalam program ini berlandaskan akad murabahah dan mengedepankan prinsip-prinsip keadilan serta kemaslahatan sesuai syariat Islam. Penelitian ini penting karena mengkaji sejauh mana skema pembiayaan ini benar-benar mampu meningkatkan kondisi sosial ekonomi penerima manfaat.&#13;
+Metode yang digunakan adalah pendekatan kuantitatif deskriptif, dengan teknik pengumpulan data melalui kuesioner terhadap 35 orang responden yang seluruhnya merupakan nasabah aktif. Teknik analisis data yang digunakan adalah regresi linier sederhana, uji t, uji korelasi Pearson Product Moment, dan uji determinasi menggunakan bantuan perangkat lunak SPSS versi 27. Penelitian ini juga telah melalui uji validitas dan reliabilitas, yang menunjukkan bahwa seluruh instrumen penelitian valid dan sangat reliabel, dengan nilai Cronbach Alpha 0,772 untuk pembiayaan dan 0,905 untuk kesejahteraan.&#13;
+Hasil analisis menunjukkan bahwa pembiayaan PNM Mekar Syari’ah memiliki pengaruh yang positif dan signifikan terhadap peningkatan kesejahteraan nasabah. Berdasarkan uji t, diperoleh nilai t hitung sebesar 4,931 &gt; t tabel 2,0345 dengan signifikansi 0,000 &lt; 0,05, yang berarti hipotesis alternatif (Ha) diterima. Hasil uji regresi linier sederhana menghasilkan persamaan Y = 16,679 + 0,542X, yang menunjukkan bahwa setiap peningkatan pembiayaan akan meningkatkan kesejahteraan sebesar 0,542 poin. Sementara itu, nilai koefisien determinasi (R²) sebesar 0,325 menandakan bahwa 32,5% perubahan kesejahteraan nasabah dipengaruhi oleh pembiayaan PNM Mekar Syari’ah, sedangkan sisanya 67,5% dipengaruhi oleh faktor lain di luar variabel yang diteliti.&#13;
+Secara umum, aspek-aspek kesejahteraan seperti peningkatan pendapatan, rasa aman dalam menjalankan usaha, kebebasan dalam mengambil keputusan ekonomi, serta penguatan identitas sosial nasabah mengalami perbaikan setelah menerima pembiayaan. Temuan ini menunjukkan bahwa program PNM Mekar Syari’ah tidak hanya berperan sebagai lembaga pemberi modal, tetapi juga sebagai instrumen pemberdayaan perempuan yang efektif di tingkat akar rumput.</abstract>
+  <date>2025-06-09</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Ekonomi Syari'ah</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Ahmad, Ali Nur dan Siti Nurrohmah. Pengaruh pembiayaan murabahah terhadap kesejahteraan nasabah. Jurnal Ekonomi Syari’ah Pelita Bangsa. Vol.3, No.2. 2020. https://doi.org/10.37366/jespb.v5i01.83&#13;
+Ahmadiono. Manajemen pembiayaan bank Syari’ah. Jember: IAIN Jember Press. 2021.&#13;
+Al Farisi, Salman., Muhammad Iqbal Fasa dan Suharto. Peran UMKM (Usaha Mikro Kecil Menengah) dalam meningkatkan kesejahteraan masyarakat: Jurnal Dinamika Ekonomi Syari’ah. Vol.9, No.1. 2022.&#13;
+Al-arif, M. Nur Rianto. Dasar-dasar pemasaran bank Syari’ah. Bandung: Alfabeta. 2012.&#13;
+Al-Khaliq, Abd Rahman bin Abd. Al-wishoya al- ‘ashr lil amilin bi al-da’wah ilallah Subhanahu wa a’ala.  Kuwait: Jam’iyah Ihya Turats Al-Islami. 1998.&#13;
+Al-Qur'an. (n.d.). Al-Baqarah (2): 245.&#13;
+Al-Qur'an. (n.d.). An-Nahl (16): 97.&#13;
+Al-Qur'an. (n.d.). An-Nisa (4): 29.&#13;
+Amalia, Riska. Pembiayaan Tanggung Renteng PNM Mekaar Perspektif Hukum Islam. Jember: UIN KHAS Jember, 2024.&#13;
+Aslamiyah, Siti. Peran PT Permodalan Nasional Madani (PNM) Mekar Dalam Mendorong Inklusi Keuangan UMKM Melalui Pembiayaan Syari’ah, 4(1). Jakarta: Jurnal SIBATIK, 2025.&#13;
+Djafar, Resti, Radia Hafid, Boby Rantow Payu, Usman Moonti, &amp; Abdurahim Maruwae. Pengaruh program permodalan nasional madani Mekaar Syari’ah terhadap kesejahteraan pelaku usaha ultra mikro di Desa Molombulahe, Kabupaten Boalemo, Provinsi Gorontalo. INNOVATIVE: Journal of Social Science Research. Vol.3, No.6. 2023.&#13;
+Fatikha, Nurul. Strategi Pemberdayaan PT PNM Mekar Syari’ah untuk Pengembangan Usaha Mikro Kuliner di Desa Dukuh Tengah Margasari Tegal Perspektif Ekonomi Islam. Purwokerto: UIN Saizu, 2023.&#13;
+Ghozali, I.Wulansari, Andhita Dessy. Penelitian pendidikan: Suatu pendekatan praktek dengan menggunakan SPSS. Ponorogo: STAIN Po PRESS. 2012.&#13;
+Hasanah, Umi, dan Syahrin, M. Arif. Analisis Efektivitas dan Tantangan Sistem Pembiayaan Tanggung Renteng pada PNM Mekaar: Perspektif Ekonomi Syari’ah dan Dampak Sosial Ekonomi, 5(1). Palembang: Jurnal Asy-Syarikah, 2025.&#13;
+Hindayani, Sirna, dan Mourris Sagara. Analisis peranan usaha mikro, kecil, dan menengah (UMKM) dalam meningkatkan perekonomian masyarakat. Jurnal SIKAP (Solusi Ilmiah Kebijakan dan Administrasi Publik), Vol. 8, No. 2. 2022.&#13;
+Indrawan,dkk. Metodologi penelitian: Kuantitatif, kualitatif dan campuran untuk manajemen, pembangunan dan pendidikan. Bandung: PT. Refika Aditama. 2016.&#13;
+Iswanda, Reza. Pengaruh pembiayaan terhadap kesejahteraan nasabah pada PNM Mekaar Syari’ah Kantor Cabang Darussalam (Skripsi, UIN Ar-Raniry, Banda Aceh). 2022.&#13;
+Kasmir. Bank dan lembaga keuangan lainnya. Jakarta: PT. Raja Grafindo Persada. 2022.&#13;
+Koestoer, Riadi Mendo, dkk. Dimensi keuangan kota: Teori dan kasus (Cet. 1). Jakarta: Universitas Indonesia.2010.&#13;
+Kuswadi, HM, Humaidi, Arief Mulyo, &amp; Mutmainnah. Pedoman penulisan skripsi INSTITUT AGAMA ISLAM SYAICHONA MOHAMMAD CHOLIL Prodi Ekonomi Syari’ah. Bangkalan: Lembaga Penelitian Pengabdian Masyarakat (LP2M) INSTITUT AGAMA ISLAM SYAICHONA MOHAMMAD CHOLIL. 2024.&#13;
+Lubis, Haniah. Lembaga keuangan Syari’ah. Pekalongan: PT. Nasya Expanding Management.2021.&#13;
+Muhammad. Manajemen pembiayaan bank Syari’ah. Yogyakarta: UPP. AMN YKPN. 2002.&#13;
+Munira, Alya. Penyelesaian Pembiayaan Bermasalah pada Pembiayaan Murābaḥah di PNM Mekar Cabang Sigli. Banda Aceh: UIN Ar-Raniry, 2024.&#13;
+Nasution, Ardiany Sepyanty Putri dan Fadhila Putri Kaban. Analisis ekonomi Syari’ah terhadap praktik pembiayaan PNM. IJM: Indonesian Journal of Multidisciplinary. Vol.1, No.3. 2023.&#13;
+Nurhayati. Pengaruh pembiayaan permodalan nasional madani (PNM) Mekaar Syari’ah terhadap pengembangan usaha mikro, kecil, dan menengah (UMKM) di Desa Kotabaru, Kecamatan Keritang, Kabupaten Indragiri Hilir (Skripsi, UIN Sultan Syarif Kasim, Riau). 2024.&#13;
+Nurnasrina, &amp; P Adiyes Putra. Manajemen pembiayaan bank Syari’ah. Pekanbaru: Cahaya Firdaus. 2018.&#13;
+Reihan, Muhammad. Peran PT PNM Mekaar dalam Meningkatkan Perekonomian Masyarakat. Lhokseumawe: Universitas Malikussaleh, 2024.&#13;
+Saputra, J., Analisis Hubungan Financial Well Being Pelaku UMKM dengan Pembiayaan PT PNM Mekaar Syari’ah di Kelurahan Amassangan. Skripsi. Makassar. Universitas Islam Negeri Alauddin Makassar, 2022.&#13;
+Saputri, Desi. Peran PT Permodalan Nasional Madani Mekaar Syari’ah dalam Pemberdayaan dan Kesejahteraan Perempuan. Purwokerto: UIN Saizu, 2022.&#13;
+Sugiyono. Metode penelitian kuantitatif, kualitatif, dan R&amp;D. Bandung: Alfabeta. 2018.&#13;
+Sugiyono. Metode penelitian kuantitatif, kualitatif, dan R&amp;D. Bandung: Alfabeta. 2019.&#13;
+Sugiyono. Statistika untuk penelitian. Bandung: Alfabeta. 2017.&#13;
+Supriyadi, Amar Sani, Setiawan dan Ikrar Putra Setiawan. Integrasi nilai karakter dalam pembelajaran keterampilan menulis siswa. YUME: Journal of Management. Vol.3, No.3. 2020.&#13;
+Undang-Undang Republik Indonesia Nomor 10 Tahun 1998 tentang Perbankan. (1998). Mengubah Undang-Undang Republik Indonesia Nomor 7 Tahun 1992 tentang Perbankan. Jakarta: Pemerintah Republik Indonesia.&#13;
+Undang-Undang Republik Indonesia Nomor 10 Tahun 1998 tentang Perbankan. (1998). Jakarta: Pemerintah Republik Indonesia.&#13;
+Undang-Undang Republik Indonesia Nomor 21 Tahun 2008 tentang Perbankan Syari’ah. (2008). Revisi dari Undang-Undang Republik Indonesia Nomor 10 Tahun 1998. Jakarta: Pemerintah Republik Indonesia.&#13;
+Wahyuni, Novy dan Fadilla &amp; Meriyanti. Analisis ekonomi Syari’ah terhadap praktik pembiayaan sistem tanggung renteng (studi kasus PNM Mekaar cabang Talang Kelapa Palembang): Jurnal Ilmiah Mahasiswa Perbankan Syari’ah (JIMPA). Vol.2, No.2. 2022.&#13;
+Wekke, Ismail Suardi, dkk. Metode penelitian sosial. Yogyakarta: Gawe Buku. 2019.&#13;
+Zahara, A. E., dan Saputra, J., Pengaruh Program Pinjaman Modal terhadap Kesejahteraan Nasabah PNM Mekaar Syari’ah di Desa Sungai Ruan, 2024.</referencetext>
+</eprint>

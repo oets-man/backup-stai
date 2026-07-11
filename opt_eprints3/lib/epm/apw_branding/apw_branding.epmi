@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<epm xmlns='http://eprints.org/ep2/data/2.0' id='http://repository.staisyaichona.ac.id/id/epm/apw_branding'>
+  <epmid>apw_branding</epmid>
+  <eprintid>1195</eprintid>
+  <uri>http://bazaar.eprints.org/id/epm/apw_branding</uri>
+  <documents>
+    <document id='http://repository.staisyaichona.ac.id/id/document/3589'>
+      <docid>3589</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20485'>
+          <fileid>20485</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>epm/apw_branding/cfg/cfg.d/x_apw_branding.pl</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>d848f039069909595f96b920f71bd688</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>28</filesize>
+          <mtime>2021-08-10 14:29:22</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20486'>
+          <fileid>20486</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>epm/apw_branding/cfg/static/images/jatayu-logo-repos.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>5ae2f87529e0655c2216f0536cde0c1e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>8957</filesize>
+          <mtime>2021-08-10 14:29:22</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20487'>
+          <fileid>20487</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>epm/apw_branding/cfg/templates/default.xml</filename>
+          <mime_type>text/xml</mime_type>
+          <hash>bdcab0035e9265bf593a055d8b2be415</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>6884</filesize>
+          <mtime>2021-08-10 14:29:22</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20488'>
+          <fileid>20488</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>lang/en/phrases/zz_apw_template.xml</filename>
+          <mime_type>text/xml</mime_type>
+          <hash>6e33a8b93f33599fcad17e8b3b2ae303</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1011</filesize>
+          <mtime>2021-08-10 14:29:22</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20489'>
+          <fileid>20489</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>static/images/epm/iconn.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>0d264266102ce4e38c411c45236ebb6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>14185</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20490'>
+          <fileid>20490</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/FontAwesome.otf</filename>
+          <mime_type>application/vnd.ms-opentype</mime_type>
+          <hash>0d2717cd5d853e5c765ca032dfd41a4d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>134808</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20491'>
+          <fileid>20491</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/fontawesome-webfont.eot</filename>
+          <mime_type>application/vnd.ms-fontobject</mime_type>
+          <hash>674f50d287a8c48dc19ba404d20fe713</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>165742</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20492'>
+          <fileid>20492</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/fontawesome-webfont.svg</filename>
+          <mime_type>image/svg+xml</mime_type>
+          <hash>912ec66d7572ff821749319396470bde</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>444379</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20493'>
+          <fileid>20493</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/fontawesome-webfont.ttf</filename>
+          <mime_type>application/font-sfnt</mime_type>
+          <hash>b06871f281fee6b241d60582ae9369b9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>165548</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20494'>
+          <fileid>20494</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/fontawesome-webfont.woff</filename>
+          <mime_type>application/font-woff</mime_type>
+          <hash>fee66e712a8a08eef5805a46892932ad</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>98024</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20495'>
+          <fileid>20495</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/fonts/fontawesome-webfont.woff2</filename>
+          <mime_type>application/octet-stream</mime_type>
+          <hash>af7ae505a9eed503f8b8e6982036873e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>77160</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20496'>
+          <fileid>20496</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/images/favicon.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>a2b67c17f48a2a29284cabf62743ea5b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>9779</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20497'>
+          <fileid>20497</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/scripts/main.js</filename>
+          <mime_type>text/html</mime_type>
+          <hash>3bbbc8c386a38161cfd8b09b3b4c7df9</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>6388</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20498'>
+          <fileid>20498</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/scripts/skel.min.js</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>93140e29fa68bab55ce6eae874ae674d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>9085</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20499'>
+          <fileid>20499</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/scripts/util.js</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>fd2716a7b68ce7748c9676787b61db43</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>12433</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20500'>
+          <fileid>20500</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/styles/apw_main.css</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>60591be2bed02956f6b9e378347ccdf4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>17428</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20501'>
+          <fileid>20501</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/styles/base.css</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>ee6ca623edcac691ff43ec6cb2ff1f53</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>154</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20502'>
+          <fileid>20502</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/styles/font-awesome.min.css</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>269550530cc127b6aa5a35925a7de6ce</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>31000</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20503'>
+          <fileid>20503</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/static/apw_template/styles/site.css</filename>
+          <mime_type>text/plain</mime_type>
+          <hash>66b52fb8ca49a63536a89e6e86327c2e</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>10775</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20504'>
+          <fileid>20504</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3589</objectid>
+          <filename>themes/apw_themes/templates/default.xml</filename>
+          <mime_type>text/xml</mime_type>
+          <hash>279b28ecf9833323bc3793e62abf3bba</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>6543</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+      </files>
+      <eprintid>1195</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>text/xml</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>themes/apw_themes/templates/default.xml</main>
+      <content>install</content>
+    </document>
+    <document id='http://repository.staisyaichona.ac.id/id/document/3590'>
+      <docid>3590</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id='http://repository.staisyaichona.ac.id/id/file/20505'>
+          <fileid>20505</fileid>
+          <datasetid>document</datasetid>
+          <objectid>3590</objectid>
+          <filename>static/images/epm/iconn.png</filename>
+          <mime_type>image/png</mime_type>
+          <hash>0d264266102ce4e38c411c45236ebb6b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>14185</filesize>
+          <mtime>2021-08-10 14:29:23</mtime>
+        </file>
+      </files>
+      <eprintid>1195</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>image/png</mime_type>
+      <format>image</format>
+      <language>en</language>
+      <security>public</security>
+      <main>static/images/epm/iconn.png</main>
+      <content>coverimage</content>
+    </document>
+  </documents>
+  <version>1.0</version>
+  <creators>
+    <item>
+      <name>
+        <family>Wibowo</family>
+        <given>Agung Prasetyo</given>
+      </name>
+      <id>prazetyo@gmail.com</id>
+    </item>
+  </creators>
+  <datestamp>2021-08-10 14:29:22</datestamp>
+  <title>APW theme for EPrints Branding - Jatayu (Free)</title>
+  <description>This is my first theme. Theme is based on two columns. It features a responsive design, great typography, and a full-width template. This theme brands your repository to get more attractive. You can use this theme for testing repository, development repository, or public repository and change the theme as you like. In exchange, just give https://agungprasetyo.net/ credit for the design. #####  NEW VERSION ##### Y0u can change template from archive/ARCHIVE_ID/cfg/templates/default.xml and change logo with upload your images to archive/ARCHIVE_ID/cfg/static/images/.</description>
+  <home_page>https://agungprasetyo.net/</home_page>
+  <icon>images/epm/iconn.png</icon>
+</epm>

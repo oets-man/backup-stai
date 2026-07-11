@@ -1,0 +1,2 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2026-07-06T11:42:20Z","abdul hamid","","182.8.89.8","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36","http://repository.iaisyaichona.ac.id/cgi/users/home","success","143","a543ca63c27e8e0b3ea6cf4bc45d21ee"

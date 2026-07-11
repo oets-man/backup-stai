@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.staisyaichona.ac.id/id/eprint/5">
+  <eprintid>5</eprintid>
+  <rev_number>5</rev_number>
+  <documents>
+    <document id="http://repository.staisyaichona.ac.id/id/document/1">
+      <docid>1</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.staisyaichona.ac.id/id/file/8">
+          <fileid>8</fileid>
+          <datasetid>document</datasetid>
+          <objectid>1</objectid>
+          <filename>101-Article Text-459-1-10-20240906.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>c7a81bd709e1ad0c2129b571ae72b5cf</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>245562</filesize>
+          <mtime>2025-01-21 12:15:53</mtime>
+          <url>http://repository.staisyaichona.ac.id/id/eprint/5/1/101-Article%20Text-459-1-10-20240906.pdf</url>
+        </file>
+      </files>
+      <eprintid>5</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>101-Article Text-459-1-10-20240906.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>1</userid>
+  <dir>disk0/00/00/00/05</dir>
+  <lastmod>2025-01-21 12:27:52</lastmod>
+  <status_changed>2025-01-21 12:15:32</status_changed>
+  <type>article</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/5/1/101-Article%20Text-459-1-10-20240906.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Indri Paramithasari</family>
+      </name>
+      <id>indrimith4@gmail.com</id>
+    </item>
+    <item>
+      <name>
+        <family>Khodijah</family>
+      </name>
+      <id>khodijah123@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Indri Paramithasari</item>
+  </corp_creators>
+  <title>Analisis Optimalisasi Produksi Dalam Meningkatkan Jumlah&#13;
+Penjualan Pedagang Kaki Lima Perspektif Bisnis Islam</title>
+  <ispublished>pub</ispublished>
+  <abstract>Optimalisasi produksi merupakan cara bagaimana melakukan produksi agar&#13;
+mneggunakan faktor-faktor produksi se efesien mungkin. Yakni bagaimana cara penerapan&#13;
+pedagang kaki pada proses produksinya agar produksinya tetap optimal dalam meningkatkan&#13;
+jumlah penjualannya nemun tidak merugikan orang lain karena optimalisasi produksi bukanlah&#13;
+bentuk kecurangan produksi tetapi pemakaian bahan produksi secara koefisien. Tujuan&#13;
+penelitian ini untuk mendeskripsikan optimalisasi produksi yang dilakukan oleh pedagang kaki&#13;
+lima Stadion Gelora Bangkalan dalam meningkatkan jumlah penjualannya baik secara&#13;
+perekonomian maupun perspektif bisnis Islam. Penelitian ini kualitatif, subjek penelitian ini&#13;
+adalah pedagang kaki lima stadion gelora Bangkalan. Metode pengumpulan data dengan&#13;
+melakukan wawancara,observasi dan dokumentasi.&#13;
+Hasil penelitian menunjukkan pertama optimalisasi produksi dalam meningkatkan&#13;
+penjualan pedagang kaki lima dengan menghemat bahan dan menekan yang dipakai dalam&#13;
+produksi hal ini banyak diterapkan oleh pedagang kaki lima dalam proses produksinya tanpa&#13;
+merugikan pihak kedua yaitu pihak pembeli. Kedua, optimalisasi produksi dalam meningkatkan&#13;
+jumlah penjualan pedagang kaki lima sudah ada yang sesuai dengan bisnis Islam. Dimulai dari&#13;
+bahan dan biaya produksi yang halal, pemasaran penjualan pemasaran pedagang kaki lima&#13;
+menurut perilaku produksi dalam Islam. Tetapi ada pula pedagang kaki lima yang kurang tepat&#13;
+dalam menerapkan optimalisasi produksi perspektif bisnis Islam.</abstract>
+  <date>2024-09-06</date>
+  <date_type>published</date_type>
+  <official_url>https://e-journal.stai-almaliki.ac.id/index.php/ekonomisyariah/article/view/101</official_url>
+  <full_text_status>restricted</full_text_status>
+  <publication>AT TIRMIDZI : Jurnal Ekonomi dan Bisnis Islam</publication>
+  <volume>1</volume>
+  <number>1</number>
+  <pagerange>11-24</pagerange>
+  <refereed>FALSE</refereed>
+</eprint>

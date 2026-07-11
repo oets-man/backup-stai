@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/377">
+  <eprintid>377</eprintid>
+  <rev_number>14</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9144">
+      <docid>9144</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13448">
+          <fileid>13448</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9144</objectid>
+          <filename>pendauluan.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d1da59c92d36c553f393afb73fd0aa7f</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4351481</filesize>
+          <mtime>2025-07-11 15:06:58</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/1/pendauluan.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>pendauluan.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9145">
+      <docid>9145</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13450">
+          <fileid>13450</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9145</objectid>
+          <filename>bab 1.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5fba6392022c134c99a96ee34b75a9ea</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1787142</filesize>
+          <mtime>2025-07-11 15:07:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/2/bab%201.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 1.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9146">
+      <docid>9146</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13452">
+          <fileid>13452</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9146</objectid>
+          <filename>bab 2 .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>41ac4894cd14c5b669923924e12d1aa2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3666470</filesize>
+          <mtime>2025-07-11 15:08:07</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/3/bab%202%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 2 .pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9148">
+      <docid>9148</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13457">
+          <fileid>13457</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9148</objectid>
+          <filename>bab3.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>7afb0ef3dbc1fb8fa0d6c9a2dfa41462</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4757421</filesize>
+          <mtime>2025-07-11 15:11:37</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/4/bab3.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab3.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9149">
+      <docid>9149</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13459">
+          <fileid>13459</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9149</objectid>
+          <filename>bab 4.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b8e093eabf5200ce66bc2ad492316f17</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>5293365</filesize>
+          <mtime>2025-07-11 15:12:01</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/5/bab%204.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 4.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9150">
+      <docid>9150</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13461">
+          <fileid>13461</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9150</objectid>
+          <filename>bab 5.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>4fe229bba9ebf3c27bc005837c62e384</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>865920</filesize>
+          <mtime>2025-07-11 15:12:21</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/6/bab%205.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>bab 5.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9151">
+      <docid>9151</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13463">
+          <fileid>13463</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9151</objectid>
+          <filename>Lampiran  .pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b4b3ade22c3803f84ec67a77eb8121cd</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>3425958</filesize>
+          <mtime>2025-07-11 15:12:44</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/377/7/Lampiran%20%20.pdf</url>
+        </file>
+      </files>
+      <eprintid>377</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Lampiran  .pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>131</userid>
+  <dir>disk0/00/00/03/77</dir>
+  <lastmod>2025-07-11 15:29:02</lastmod>
+  <status_changed>2025-07-11 15:02:25</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/377/1/pendauluan.pdf|/style/images/fileicons/text.png;/id/eprint/377/2/bab%201.pdf|/style/images/fileicons/text.png;/id/eprint/377/3/bab%202%20.pdf|/style/images/fileicons/text.png;/id/eprint/377/4/bab3.pdf|/style/images/fileicons/text.png;/id/eprint/377/5/bab%204.pdf|/style/images/fileicons/text.png;/id/eprint/377/6/bab%205.pdf|/style/images/fileicons/text.png;/id/eprint/377/7/Lampiran%20%20.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>syanita</family>
+        <given>syanita</given>
+      </name>
+      <id>jtunnisya@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <name>
+        <family>Rofi'i</family>
+        <given>Moh</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>Mutmainnah</family>
+        <given>Mutmainnah</given>
+      </name>
+    </item>
+    <item>
+      <name>
+        <family>ghafir</family>
+        <given>Muhammad</given>
+      </name>
+      <id>mohalighafir757@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>muhammad ali ghafir (2104027201)</item>
+  </corp_creators>
+  <title>تأثير الألعاب التعليمية "سوفر ديل" في تعلم القواعد النحوية&#13;
+ لدى الطلاب الصف الأول في المدرسة العالية ألعلي تاناه ميراه بنكلان &#13;
+سنة الدراسة ٢٠٢٤-٢٠٢٥</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>HA</item>
+  </subjects>
+  <keywords>الكلمة الأساسية: ألألعاب ألتعليمية، سوفر ديل، القواعد النحوية</keywords>
+  <abstract>شنيتا: تأثير الألعاب التعليمية "سوفر ديل" في تعلم القواعد النحوية لدى الطلاب الصف الأول في المدرسة العالية ألعلي تاناه ميراه بنكلان سنة الدراسة ٢٠٢٤-٢٠٢٥&#13;
+المشرف: محمّد علي غافر&#13;
+الكلمة الأساسية: ألألعاب ألتعليمية، سوفر ديل، القواعد النحوية   		&#13;
+يهدف هذا البحث إلى معرفة تاثير استخدام اللعبة التعليمية سوبر ديل في تعليم قواعد النحو في المدرسة العالية ألعلي تاناه ميراه بنكلان. استندت خلفية البحث إلى ضعف اهتمام الطلاب وانخفاض نتائجهم في مادة النحو، بسبب اعتماد المعلمين على الأساليب التقليدية التي تفتقر إلى التفاعل والتجديد. اعتمد الباحثة على المنهج الكمي باستخدام التصميم شبه التجريبي   مع نموذج المجموعة الضابطة غير المكافئة تلقّت تعليماً باستخدام لعبة سوفر ديل تكونت عينة البحث من مجموعتين: المجموعة التجريبية (9 والمجموعة الضابطة9 طلاب) تلقّت تعليماً بالطريقة التقليدية. أداة البحث كانت اختباراً تحريرياً قبلياً وبعدياً. أظهرت النتائج تحسناً كبيراً في متوسط درجات طلاب المجموعة التجريبية من (65.44) إلى (86.56)، في حين لم يظهر تحسن في نتائج المجموعة الضابطة حيث بقي المتوسط (52.00). كما أظهر اختبار T أن قيمة t المحسوبة كانت أكبر من t الجدولية، مما يدل على وجود تأثير ذي دلالة إحصائية لاستخدام لعبة سوبر ديل على نتائج تعلم الطلاب.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>59</pages>
+  <institution>Institut  Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 – Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Ahmad, Z. (2018). Metode Inovatif dalam Pembelajaran Bahasa Arab. Jakarta: Pustaka Ilmu.&#13;
+Ananda Nova Saraswati dan Muassomah, "Implementasi Permainan 'Super Deal'  dalam Pembelajaran Nahwu (Bab Tawabi’) di PP. Al-Hikmah Al- Fathimiyyah Merjosari, Lowokwaru Malang," Shaut al Arabiyyah, vol. 12, no. 1, 2024.&#13;
+Ali Abdul Wahid Wafi, An-Nahwu al-Wafi, Jilid 1 (Kairo: Dar al-Ma’arif, 2006), hlm. 5&#13;
+Ahmad, R. "Pengaruh Permainan Edukatif terhadap Hasil Belajar Bahasa Arab", Jurnal Pendidikan Bahasa Arab, Vol. 6, No. 2, 2023, hlm. 130.&#13;
+Ahmad, Z. (2018). “Pengaruh Metode permainan terhadap motivasi belajar.”jurnal pendidikan islam, 10(2).&#13;
+Al-Jurjani, A. (2005). Asrar al-Balaghah. Beirut: Dar al-Kutub.&#13;
+Creswell, J. W., Research Design: Qualitative, Quantitative, and Mixed Methods Approaches (London: Sage Publications, 2012).&#13;
+Fadhil al-Samarrai, Ma'ani an-Nahw, (Beirut: Dar Ibn Katsir, 1997), hlm. 12.&#13;
+Hidayat, M. (2020). "Pengaruh Permainan Edukatif terhadap Hasil Belajar Siswa." Jurnal Pendidikan Islam, 9(3), 23-32.&#13;
+Hidayat, M. (2018). "Efektivitas Metode Ceramah dalam Pembelajaran Nahwu." Jurnal Pendidikan Bahasa Arab, 5(2), 135-140.&#13;
+Jannah, R., "Evaluasi Pembelajaran Bahasa Arab dengan Pendekatan Kontekstual," Jurnal Pendidikan Islam, 19(1), 2019, 25-40&#13;
+Jalaluddin As-Suyuthi, Al-Itqan fi ‘Ulum al-Qur’an (Beirut: Dar al-Fikr, 2001), hlm. 25.&#13;
+Lestari, S. &amp; Hidayat, A., Media dan Strategi Pembelajaran Bahasa Arab, Bandung: Alfabeta, 2020, hlm. 97.&#13;
+Muhammad, Ahmad. "Peran Bahasa Arab dalam Pendidikan Islam dan Penguasaan Ilmu Nahwu di Madrasah Diniyah," Jurnal Pendidikan Bahasa Arab dan Islam, vol. 12, no. 3, 2023, hlm. 45-46.&#13;
+Moleong, analisis deskriptif digunakan untuk memahami fenomena tertentu dengan cara menggambarkan data yang diperoleh dari hasil penelitian. (Moleong, 2014, hlm. 217).&#13;
+Nur Lailatul Afifah, Asep Sunarko, dan Ashief El Qorny, "Implementasi Permainan Edukatif Berburu Gramatika untuk Meningkatkan Pemahaman Nahwu Siswa Kelas VIII MTs Nurul Khosyi’in Gabus Pati," Jurnal Al-Kalam, 2022.https://jurnal.stitdarussaliminnw.ac.id/index.php/AL-KALAM/article/view/24&#13;
+Nurdin, A. (2021). "Inovasi Permainan Edukatif dalam Pembelajaran Tata Bahasa Arab." Jurnal Edukasi Islam, 10(4), 67-75.&#13;
+Nur Lailatul Afifah, Asep Sunarko, dan Ashief El Qorny, "Implementasi Permainan Edukatif Berburu Gramatika untuk Meningkatkan Pemahaman Nahwu Siswa Kelas VIII MTs Nurul Khosyi’in Gabus Pati," Jurnal Al-Kalam, 2022.https://jurnal.stitdarussaliminnw.ac.id/index.php/AL-KALAM/article/view/24&#13;
+Pratama, Budi. "Penerapan Metode Super Deal dalam Pembelajaran Interaktif: Modifikasi untuk Meningkatkan Keterlibatan Siswa," Jurnal Inovasi Pembelajaran dan Psikologi Pendidikan, vol. 10, no. 1, 2024, hlm. 102-104.&#13;
+Piaget, J. (1952). The Origins of Intelligence in Children. New York: International Universities Press.&#13;
+Patton, triangulasi adalah proses verifikasi data dengan cara membandingkan berbagai teknik dan sumber data untuk mendapatkan hasil yang lebih valid. (Patton, 1990, hlm. 467).&#13;
+Rahman, A. (2020). "Motivasi Belajar Bahasa Arab di Madrasah Diniyah." Jurnal Ilmu Pendidikan Islam, 8(1), 25-30.&#13;
+Rofiah, Siti. Media Pembelajaran Inovatif untuk Bahasa Arab, Yogyakarta: Pustaka Pelajar, 2020, hlm. 88.&#13;
+Rahman, A. (2020). "Efektivitas Permainan Edukatif dalam Meningkatkan Motivasi Belajar." Jurnal Pendidikan Islam, 8(1), 45-54.&#13;
+Refiyana Yolanda, Muassomah, dan Sri Mulya Radhiani, "Permainan Rangking Satu untuk Pembelajaran Nahwu di Pondok Pesantren," Jurnal Bahasa Arab , vol. 21 no. 2 universitas Negeri Jakarta 2023 https://journal.unj.ac.id/unj/index.php/jba/article/view/36523&#13;
+Syamsuddin, S. (2017). "Penerapan Permainan Edukatif untuk Meningkatkan Motivasi Belajar Siswa." Jurnal Inovasi Pendidikan Islam, 4(3), 56-60.&#13;
+Sari, Indah. "Penerapan Metode Super Deal dalam Meningkatkan Motivasi dan Pemahaman Siswa di Kelas," Jurnal Pendidikan dan Pengajaran Interaktif, vol. 18, no. 2, 2024, hlm. 78-80.&#13;
+Syamsuddin, S. (2019). "Penggunaan Permainan Interaktif dalam Pembelajaran Bahasa." Jurnal Ilmu Pendidikan, 10(2), 67-76.&#13;
+Syamsuddin, S. (2018). "Penerapan Permainan Edukatif dalam Pembelajaran Bahasa Arab." Jurnal Inovasi Pendidikan Islam, 7(3), 56-67.&#13;
+Sugiyono, Metode Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan R&amp;D (Bandung: Alfabeta, 2016), 112.&#13;
+Sugianto, Metodologi Penelitian Pendidikan: Pendekatan Kuantitatif, Kualitatif, dan Pengembangan (Bandung: Alfabeta, 2016), 150.&#13;
+Sugiyono, analisis statistik kuantitatif digunakan untuk mengolah data numerik agar dapat memberikan kesimpulan yang valid tentang hubungan atau pengaruh antar variabel. (Sugiyono, 2018, hlm. 232).&#13;
+Trianto, LKS adalah salah satu media pembelajaran yang dapat digunakan untuk menilai pemahaman siswa secara mandiri sekaligus mendorong mereka untuk terlibat aktif dalam proses belajar. (Trianto, 2011, hlm. 102).&#13;
+Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological Processes. Cambridge: Harvard University Press</referencetext>
+</eprint>

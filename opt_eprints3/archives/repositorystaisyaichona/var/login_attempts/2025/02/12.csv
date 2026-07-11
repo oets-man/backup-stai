@@ -1,0 +1,2 @@
+timestamp,username,password_length,ip,user_agent,target,status,userid,securecode
+"2025-02-12T06:41:41Z","admin","","125.163.202.168","Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:135.0) Gecko/20100101 Firefox/135.0","http://repository.staisyaichona.ac.id/cgi/users/home","success","1","9bdc73294d3ecaee2c43ffa19b35d44e"

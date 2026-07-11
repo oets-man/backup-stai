@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/379">
+  <eprintid>379</eprintid>
+  <rev_number>15</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9231">
+      <docid>9231</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13563">
+          <fileid>13563</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9231</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5c15d6994076353414199783f71d23f7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>340330</filesize>
+          <mtime>2025-07-12 06:39:30</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/379/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>379</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9232">
+      <docid>9232</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13565">
+          <fileid>13565</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9232</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b009bb46be819035443e58b36b458a86</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>211812</filesize>
+          <mtime>2025-07-12 06:39:36</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/379/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>379</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9233">
+      <docid>9233</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13567">
+          <fileid>13567</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9233</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>9ad119b657c496686feb60a7e9e6e37c</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>311078</filesize>
+          <mtime>2025-07-12 06:39:41</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/379/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>379</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9234">
+      <docid>9234</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13569">
+          <fileid>13569</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9234</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>b01978ee61f503313af410d7f6b9b9c4</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>148801</filesize>
+          <mtime>2025-07-12 06:39:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/379/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>379</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/9235">
+      <docid>9235</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/13571">
+          <fileid>13571</fileid>
+          <datasetid>document</datasetid>
+          <objectid>9235</objectid>
+          <filename>LAMPIRAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>8407e5caca460aeedf9b80a3ce5b38d2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>793213</filesize>
+          <mtime>2025-07-12 06:39:52</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/379/7/LAMPIRAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>379</eprintid>
+      <pos>7</pos>
+      <placement>7</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>LAMPIRAN.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>134</userid>
+  <dir>disk0/00/00/03/79</dir>
+  <lastmod>2025-07-12 09:38:02</lastmod>
+  <status_changed>2025-07-12 08:11:11</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/379/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/379/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/379/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/379/6/BAB%20V.pdf|/style/images/fileicons/text.png;/id/eprint/379/7/LAMPIRAN.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>GHAFUR</family>
+        <given>ABD.</given>
+      </name>
+      <id>furmuninkstyf@gmail.com</id>
+    </item>
+  </creators>
+  <corp_creators>
+    <item>Nur Fauzi (2106078704)</item>
+  </corp_creators>
+  <title>استخدام كتاب نبذة البيان بحفظ المفردات في تعليم مهارة القراءة &#13;
+بمعهد المجيدية فمكاسان</title>
+  <ispublished>unpub</ispublished>
+  <subjects>
+    <item>L1</item>
+  </subjects>
+  <keywords>نبذة البيان، حفظ المفردات، مهارة القراءة، معهد المجيدية، تدريس اللغة العربية</keywords>
+  <abstract>الملخص البحث&#13;
+عبد الغفور 2025: استخدام كتاب نبذة البيان بحفظ المفردات في تعليم مهارة القراءة بمعهد المجيدية&#13;
+الكلمات الأساسية: نبذة البيان، حفظ المفردات، مهارة القراءة، معهد المجيدية، تدريس اللغة العربية&#13;
+يهدف هذا البحث إلى تحليل استخدام كتاب نبذة البيان في حفظ المفردات وتدريس مهارة القراءة في معهد المجيدية. وينطلق هذا البحث من سؤاليْن رئيسييْن، وهما: كيف استخدام كتاب نبذة البيان بحفظ المفردات في تعليم مهارة القراءة بمعهد المجيدية؟ وما هي الطرق التي تستخدم كتاب نبذة البيان بحفظ المفردات في تعليم مهارة القراءة بمعهد المجيدية؟&#13;
+استخدم البحث منهجية وصفية تحليلية من خلال دراسة حالة، مع جمع البيانات عبر الملاحظة، المقابلات، وتوثيق الأنشطة التعليمية، وتحليلها باستخدام نموذج مايلز وهوبيرمان. أظهرت النتائج أن نبذة البيان أداة فعالة في حفظ المفردات، لاحتوائه على آيات قرآنية مع شرح الكلمات، وتطبيق أسلوب الحفظ السياقي الذي يساعد الطلاب على فهم المعاني واستخدام المفردات في سياقات متعددة. يشمل التدريس أنشطة مثل الاختبار القبلي، عرض المادة، حفظ الأدلة، والاختبار البعدي. أما في تعليم مهارة القراءة، فيعتمد المعلمون على القراءة المتكررة، الأسئلة، والمناقشات لتوظيف المفردات المكتسبة في الحوار.&#13;
+خلص البحث إلى أن استخدام نبذة البيان يُسهم بشكل إيجابي في تحسين المفردات وتعزيز مهارة القراءة، وأوصت باستمرار هذه الطريقة وتوسيع تطبيقها مع مراعاة السياق الثقافي والديني للمعهد. وتُعد هذه الدراسة مرجعًا أوليًا لفهم العلاقة بين حفظ المفردات وتعليم مهارات اللغة، وتفتح المجال أمام الباحثين لتطوير نماذج تعليمية مستندة إلى النصوص الدينية بما يتماشى مع بيئة التعليم الإسلامي المعاصر.</abstract>
+  <date>2025-06-14</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>71</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S-1 Pendidikan Bahasa Arab</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>المراجع &#13;
+&#13;
+الطعيمة رشدي ١٤٠٢هـ المراجع في تعليم اللغة العربية لغير الناطقين باللغات الأخرى مكة المكرمة، جامعة أم القرى.&#13;
+الخلي، محمد علي ۱۹۸۹ أساليب تدريس اللغة العربية، رياض دار العلوم.&#13;
+عبد الخالق، محمد ١٤١٧ اختيارات اللغة جامعة المالك السعود.&#13;
+المراجع الأجنبية&#13;
+Bahri, Syaiful 2014, Strategi Belajar Mengajar. Rineka Cipta Cetakan 1 &#13;
+Bangin, Burhan 2007 Penelitian Kualitatif Jakarta: Kencana.&#13;
+Hardiyanti, Putri. "Mafhum Maharah Qiraah dan Maharah Kitabah." Islamic Education 2, no. 2 (2022): 1–5.&#13;
+Hasibuan, Otto. 2007 Hak Cipta Di Indonesia Tinjauan Khusus Hak Cipta Lagu, Neighboring Rights Dan Collecting Society. Bandung: PT Alumni.&#13;
+Jurnal Pendidikan Usia Dini volume 9. Edisi 1 April. 2015.&#13;
+Kholis, Nor. 2006. Metode Praktis Nubdztul Bayan. Pamekasan: Palduding.&#13;
+Malibary, Akrom. Pedoman Pengajaran Bahasa Arab Pada Perguruan Tinggi Jakarta PS DA Depag.&#13;
+Mier, Dava. 2004. The Accelerated Learing Hang Book Panduan Kreatif Dan Efektif (Merancang Program Pendidikan dan Pelatihan). Bandung: PT Mizan.&#13;
+Muhbib, Abdul Wahab. 2004. Teknik dan Model Penyajian Materi Bhasa Arab Jakarta: Depak RI.&#13;
+Musthofa, Saiful. 2010. Strategi Pembelajaran Mufrodat. UIN MALANG.&#13;
+Suruji, Suroto. 2005. Metode Praktis Nubdzatul Bayan. Pamekasan: Palduding.</referencetext>
+</eprint>

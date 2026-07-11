@@ -1,0 +1,121 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/360">
+  <eprintid>360</eprintid>
+  <rev_number>6</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8625">
+      <docid>8625</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12551">
+          <fileid>12551</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8625</objectid>
+          <filename>PENDAHULUAN FAIQ (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5620783d56d48b1918bd96d39d5ffbff</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4432099</filesize>
+          <mtime>2025-07-11 07:08:04</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/360/1/PENDAHULUAN%20FAIQ%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>360</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN FAIQ (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8626">
+      <docid>8626</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12553">
+          <fileid>12553</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8626</objectid>
+          <filename>Bab 1 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>56f02bc16a74162a6f8810ffef3d2c5d</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2344325</filesize>
+          <mtime>2025-07-11 07:08:23</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/360/2/Bab%201%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>360</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 1 (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8627">
+      <docid>8627</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12555">
+          <fileid>12555</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8627</objectid>
+          <filename>PENDAHULUAN FAIQ (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>5620783d56d48b1918bd96d39d5ffbff</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>4432099</filesize>
+          <mtime>2025-07-11 07:08:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/360/3/PENDAHULUAN%20FAIQ%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>360</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN FAIQ (1).pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/8628">
+      <docid>8628</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/12557">
+          <fileid>12557</fileid>
+          <datasetid>document</datasetid>
+          <objectid>8628</objectid>
+          <filename>Bab 2 (1).pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>027f51efcb5e8cf42e897742d4fa02b8</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>2633239</filesize>
+          <mtime>2025-07-11 07:12:16</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/360/4/Bab%202%20%281%29.pdf</url>
+        </file>
+      </files>
+      <eprintid>360</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>Bab 2 (1).pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>133</userid>
+  <dir>disk0/00/00/03/60</dir>
+  <lastmod>2025-07-11 07:12:16</lastmod>
+  <status_changed>2025-07-11 07:03:04</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/360/1/PENDAHULUAN%20FAIQ%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/360/2/Bab%201%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/360/3/PENDAHULUAN%20FAIQ%20%281%29.pdf|/style/images/fileicons/text.png;/id/eprint/360/4/Bab%202%20%281%29.pdf</fileinfo>
+  <ispublished>unpub</ispublished>
+  <full_text_status>restricted</full_text_status>
+</eprint>

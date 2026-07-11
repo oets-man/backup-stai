@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<eprint xmlns="http://eprints.org/ep2/data/2.0" id="http://repository.iaisyaichona.ac.id/id/eprint/452">
+  <eprintid>452</eprintid>
+  <rev_number>9</rev_number>
+  <documents>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10697">
+      <docid>10697</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15910">
+          <fileid>15910</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10697</objectid>
+          <filename>PENDAHULUAN.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>ba9bd7fbcc8e2b6d7ec33411ef7f76b2</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1175937</filesize>
+          <mtime>2026-07-05 13:53:35</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/1/PENDAHULUAN.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>1</pos>
+      <placement>1</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>PENDAHULUAN.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10698">
+      <docid>10698</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15912">
+          <fileid>15912</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10698</objectid>
+          <filename>BAB I.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>53f3a96af06cb046c925ce83e81dcbb7</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>456901</filesize>
+          <mtime>2026-07-05 13:53:46</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/2/BAB%20I.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>2</pos>
+      <placement>2</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB I.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10699">
+      <docid>10699</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15914">
+          <fileid>15914</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10699</objectid>
+          <filename>BAB II.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>787d07563752f61d53297ab4a7346bfe</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>1650140</filesize>
+          <mtime>2026-07-05 13:53:53</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/3/BAB%20II.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>3</pos>
+      <placement>3</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB II.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10700">
+      <docid>10700</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15916">
+          <fileid>15916</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10700</objectid>
+          <filename>BAB III.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>fbdc20c5ed4a1ca561c58fd436cd4d0b</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>385274</filesize>
+          <mtime>2026-07-05 13:54:00</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/4/BAB%20III.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>4</pos>
+      <placement>4</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB III.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10701">
+      <docid>10701</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15918">
+          <fileid>15918</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10701</objectid>
+          <filename>BAB IV.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>a272a50650a7f9609456dc5349671e80</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>583237</filesize>
+          <mtime>2026-07-05 13:54:06</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/5/BAB%20IV.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>5</pos>
+      <placement>5</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB IV.pdf</main>
+    </document>
+    <document id="http://repository.iaisyaichona.ac.id/id/document/10702">
+      <docid>10702</docid>
+      <rev_number>1</rev_number>
+      <files>
+        <file id="http://repository.iaisyaichona.ac.id/id/file/15920">
+          <fileid>15920</fileid>
+          <datasetid>document</datasetid>
+          <objectid>10702</objectid>
+          <filename>BAB V.pdf</filename>
+          <mime_type>application/pdf</mime_type>
+          <hash>d5525b7aa1c4e8f932dc2fb7848a910a</hash>
+          <hash_type>MD5</hash_type>
+          <filesize>262069</filesize>
+          <mtime>2026-07-05 13:54:12</mtime>
+          <url>http://repository.iaisyaichona.ac.id/id/eprint/452/6/BAB%20V.pdf</url>
+        </file>
+      </files>
+      <eprintid>452</eprintid>
+      <pos>6</pos>
+      <placement>6</placement>
+      <mime_type>application/pdf</mime_type>
+      <format>text</format>
+      <language>en</language>
+      <security>public</security>
+      <main>BAB V.pdf</main>
+    </document>
+  </documents>
+  <eprint_status>inbox</eprint_status>
+  <userid>160</userid>
+  <dir>disk0/00/00/04/52</dir>
+  <lastmod>2026-07-05 14:27:02</lastmod>
+  <status_changed>2026-07-05 13:52:47</status_changed>
+  <type>thesis</type>
+  <metadata_visibility>show</metadata_visibility>
+  <fileinfo>/style/images/fileicons/text.png;/id/eprint/452/1/PENDAHULUAN.pdf|/style/images/fileicons/text.png;/id/eprint/452/2/BAB%20I.pdf|/style/images/fileicons/text.png;/id/eprint/452/3/BAB%20II.pdf|/style/images/fileicons/text.png;/id/eprint/452/4/BAB%20III.pdf|/style/images/fileicons/text.png;/id/eprint/452/5/BAB%20IV.pdf|/style/images/fileicons/text.png;/id/eprint/452/6/BAB%20V.pdf</fileinfo>
+  <creators>
+    <item>
+      <name>
+        <family>Putra</family>
+        <given>Rendra Aditya</given>
+      </name>
+      <id>rendrabbc@gmail.com</id>
+    </item>
+  </creators>
+  <contributors>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Munali</family>
+        <given>Munali</given>
+      </name>
+      <id>munalimh07@gmail.com</id>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Fitria</family>
+        <given>Nurul</given>
+      </name>
+    </item>
+    <item>
+      <type>http://www.loc.gov/loc.terms/relators/THS</type>
+      <name>
+        <family>Nurhidayah</family>
+        <given>Nurhidayah</given>
+      </name>
+      <id>nurhidayah.insya@gmail.com</id>
+    </item>
+  </contributors>
+  <corp_creators>
+    <item>Nurhidayah (2938769670230372)</item>
+    <item>Vicky Izza El Rahma (2101048901)</item>
+  </corp_creators>
+  <title>ANALISIS YURIDIS PEREDARAN ILEGAL ANABOLIK STEROID PERSPEKTIF UU NO 17 TAHUN 2023 TENTANG KESEHATAN DAN HUKUM PIDANA ISLAM</title>
+  <ispublished>unpub</ispublished>
+  <keywords>anabolic steroids, illegal distribution, health law, Islamic criminal law, ta‘zīr.&#13;
+&#13;
+</keywords>
+  <abstract>Rendra Aditya putra, 2026, 11636220017. ANALISIS YURIDIS PEREDARAN ILEGAL ANABOLIK STEROID PERSPEKTIF UU NO 17 TAHUN 2023 TENTANG KESEHATAN DAN HUKUM PIDANA ISLAM. Program Studi Hukum Pidana Islam Fakultas Hukum dan Syariah Institut Agama Islam Syaichona Mohammad Cholil Bangkalan Madura.&#13;
+Pembimbing: Nurhidayah, S. Sos., M.H.&#13;
+Fenomena peredaran ilegal anabolik steroid di Indonesia dilatarbelakangi oleh meningkatnya kebutuhan masyarakat dalam meningkatkan performa fisik, terutama di kalangan atlet dan pengguna gym. Penyalahgunaan steroid anabolik yang seharusnya digunakan di bawah pengawasan medis ini menimbulkan berbagai dampak negatif bagi kesehatan, seperti gangguan jantung, kerusakan hati, dan gangguan psikologis, serta berpotensi melanggar ketentuan hukum yang berlaku.&#13;
+Penelitian ini menggunakan metode penelitian hukum normatif dengan pendekatan perundang-undangan, pendekatan konseptual dan pendekatan deduktif. Data diperoleh melalui studi kepustakaan yang bersumber dari bahan hukum primer, sekunder, dan tersier, kemudian dianalisis secara kualitatif untuk memperoleh kesimpulan hukum.&#13;
+Hasil penelitian menunjukkan bahwa peredaran ilegal anabolik steroid menurut Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan merupakan pelanggaran terhadap ketentuan sediaan farmasi yang dapat dikenakan sanksi pidana berupa penjara dan denda, serta juga melanggar ketentuan perlindungan konsumen. Dalam perspektif hukum pidana Islam, peredaran tersebut dikategorikan sebagai jarīmah ta‘zīr karena mengandung unsur bahaya (ḍarar) dan bertentangan dengan maqāṣid al-sharī‘ah, khususnya dalam menjaga jiwa (ḥifẓ al-nafs) dan akal (ḥifẓ al-‘aql).&#13;
+Kesimpulan penelitian ini menunjukkan bahwa baik hukum positif Indonesia maupun hukum pidana Islam sama-sama melarang peredaran ilegal anabolik steroid karena membahayakan individu dan masyarakat, sehingga diperlukan penegakan hukum yang tegas, pengawasan yang ketat, serta peningkatan kesadaran masyarakat untuk mencegah penyalahgunaan zat tersebut.&#13;
+</abstract>
+  <date>2026-06-04</date>
+  <date_type>completed</date_type>
+  <contact_email>repository.iaisyaichona@gmail.com</contact_email>
+  <full_text_status>restricted</full_text_status>
+  <pages>78</pages>
+  <institution>Institut Agama Islam Syaichona Mohammad Cholil</institution>
+  <department>S1 - Hukum Pidana Islam</department>
+  <thesis_type>other</thesis_type>
+  <thesis_name>other</thesis_name>
+  <referencetext>Abdullah, R. H. (2015). Urgensi Hukum Adat Dalam Pembaharuan Hukum Pidana Nasional. Fiat Justisia: Jurnal Ilmu Hukum, 9(2).&#13;
+admin. (2021, March 16). Mutiara Hadits - Edisi 03: Niat dan Ikhlas. Kementerian Agama Kabupaten Purbalingga. https://purbalingga.kemenag.go.id/mutiara-hadits-edisi-03-niat-dan-ikhlas/&#13;
+Ali, M. (2022). Dasar-Dasar Hukum Pidana. Sinar Grafika.&#13;
+almanhaj. (2009, September 10). Kaidah ke 15. https://almanhaj.or.id/2515-kaidah-ke-15-tidak-boleh-melakukan-sesuatu-yang-membahayakan.html&#13;
+Al-Qaraḍāwi, Y. (1994). Madkhal li Dirāsah al-Sharī’ah al-Islāmiyyah. Beirut: Muassasah al-Risālah.&#13;
+Amir Ilyas, SH., MH. (2012). Asas -Asas Hukum Pidana Memahami Tindak Pidana Dan Pertanggungjawaban Pidana Sebagai Syarat Pemidanaan. Rangkang Education Yogyakarta &amp; PuKAP-Indonesia.&#13;
+Andiana, O. (2012). Hormon Anabolik Pada Olahrawan. Mediko, 9(1), 1–7.&#13;
+Antonopoulos, G. A., &amp; Hall, A. (2016). ‘Gain with no pain’: Anabolic-androgenic steroids trafficking in the UK. European Journal of Criminology, 13(6), 696–713.&#13;
+Ariawan, G. K. (2013). Metode penelitian hukum normatif. Kertha Widya, Vol. 1  No. 1, 1–30.&#13;
+Arief, B. N., &amp; Muladi, T. (1992). Kebijakan Pidana. Alumni, Bandung.&#13;
+Arseto, D. D. (2022). KEDUDUKAN ISTIHSAN DAN ISTISHAB. Ushul Fiqih Dan Kaedah Ekonomi Syariah, 101.&#13;
+Asrowi, A. (2018). Ijma dan Qiyas dalam Hukum Islam. Aksioma Al-Musaqoh, 1(1).&#13;
+Az-Zuhaili,  wahbah. (2010). Fiqih Islam Wa Adillatuhu.&#13;
+Baggish, A. L., Weiner, R. B., Kanayama, G., Hudson, J. I., Picard, M. H., Hutter Jr, A. M., &amp; Pope Jr, H. G. (2010). Long-term anabolic-androgenic steroid use is associated with left ventricular dysfunction. Circulation: Heart Failure, 3(4), 472–476.&#13;
+Barda Nawawi Arief, S. (2016). Bunga rampai kebijakan hukum pidana. Prenada Media.&#13;
+Basaria, S. (2010). Androgen abuse in athletes: Detection and consequences. The Journal of Clinical Endocrinology &amp; Metabolism, 95(4), 1533–1543.&#13;
+Bishop, P. A., Jones, E., &amp; Woods, A. K. (2008). Recovery from training: A brief review: Brief review. The Journal of Strength &amp; Conditioning Research, 22(3), 1015–1024.&#13;
+Creswell, J. W., &amp; Creswell, J. D. (2017). Research design: Qualitative, quantitative, and mixed methods approaches. Sage publications.&#13;
+Denham, B. E. (2019). Anabolic steroid cases in United States district courts (2013–2017): Defendant characteristics, geographical dispersion, and substance origins. Contemporary Drug Problems, 46(1), 41–57.&#13;
+Dera, R. A. (2019). PERLINDUNGAN HUKUM BAGI KONSUMEN TERHADAP PEREDARAN PRODUK KOSMETIK BERBAHAYA. LEX PRIVATUM, 7(1).&#13;
+Dermawan, B., &amp; Harisudin, M. N. (2020). Transformasi Pemikiran Hukum Pidana Islam Terhadap Hukum Pidana Nasional (Analisis Implementatif Jarimah Hudud, Qishash dan Ta’zir). Rechtenstudent, 1(3), 251–263.&#13;
+Disemadi, H. S. (2022). Lenses of Legal Research: A Descriptive Essay on Legal Research Methodologies. Journal of Judicial Review, 24(2), 289–304. https://doi.org/10.37253/jjr.v24i2.7280&#13;
+Dunn, M., Mulrooney, K. J., Biddau, D., McKay, F. H., &amp; Henshaw, R. (2022). ‘Bali over the counter’: Exploring the overseas use and acquisition of anabolic-androgenic steroids. Deviant Behavior, 43(4), 447–460.&#13;
+Gultom, M. (2012). Perlindungan hukum terhadap anak dan perempuan: Kumpulan makalah-makalah seminar. PT. Refika Aditama.&#13;
+H. Mu’ammal Hamidy. (1993). HALAL DAN HARAM DALAM ISLAM OLEH SYEKH MUHAMMAD YUSUF QARDHAWI. PT. Bina Ilmu, 1993.&#13;
+Hakim, L. (2020). Asas-asas hukum pidana buku ajar bagi mahasiswa. Deepublish.&#13;
+Hamzah, A. (2008). Asas-asas hukum pidana edisi revisi.&#13;
+Hanafi, A. (1967). Asas-asas hukum pidana Islam.&#13;
+Handelsman, D. J. (2015). Performance enhancing hormone doping in sport.&#13;
+Hartgens, F., &amp; Kuipers, H. (2004). Effects of androgenic-anabolic steroids in athletes. Sports Medicine, 34(8), 513–554.&#13;
+Herlitz, L. C., Markowitz, G. S., Farris, A. B., Schwimmer, J. A., Stokes, M. B., Kunis, C., Colvin, R. B., &amp; D’Agati, V. D. (2010). Development of focal segmental glomerulosclerosis after anabolic steroid abuse. Journal of the American Society of Nephrology, 21(1), 163–172.&#13;
+Hidayatullah, S. (2018). Maslahah Mursalah Menurut Al-Ghazali. Al-Mizan: Jurnal Hukum Dan Ekonomi Islam, 2(1), 115–163.&#13;
+Irawan, B. (2017). TINJAUAN YURIDIS TERHADAP TINDAK PIDANA MENGEDARKAN SEDIAAN FARMASI TANPA MEMILIKI IZIN EDAR (Studi Kasus Putusan Nomor: 111/Pid.B/2013/PN.Mtr) [Skripsi]. Universitas Mataram.&#13;
+Islam, R. F. (1982). modernity: Transformation of an intellectual tradition.&#13;
+Jaziri, A. al. (2003). Al-Fiqh ‘ala al-Mazahib al-Arba’ah. Beirut: Dar al-Fikr, Tt.&#13;
+Kamali, M. H. (2003). Principles of Islamic jurisprudence. Cambridge, United Kingdom : The Islamic Texts Society.&#13;
+Kanayama, G., Brower, K. J., Wood, R. I., Hudson, J. I., &amp; Pope, H. G. (2009). Anabolic-androgenic steroid dependence: An emerging disorder. Addiction (Abingdon, England), 104(12), 1966–1978.&#13;
+Kanayama, G., Hudson, J. I., &amp; Pope Jr, H. G. (2008). Long-term psychiatric and medical consequences of anabolic–androgenic steroid abuse: A looming public health concern? Drug and Alcohol Dependence, 98(1–2), 1–12.&#13;
+Kicman, A. T. (2008). Pharmacology of anabolic steroids. British Journal of Pharmacology, 154(3), 502–521.&#13;
+Lamintang, P., &amp; Indonesia, D.-D. H. P. (1997). Citra Aditya Bakti.&#13;
+Lestari, W. (2024). Ta’zir Crimes in Islamic Criminal Law: Definition Legal Basis Types and Punishments. Al-Qanun: Jurnal Kajian Sosial Dan Hukum Islam, 5(1), 22–32.&#13;
+Magnolini, R., Falcato, L., Cremonesi, A., Schori, D., &amp; Bruggmann, P. (2022). Fake anabolic androgenic steroids on the black market – a systematic review and meta-analysis on qualitative and quantitative analytical results found within the literature. BMC Public Health, 22(1), 1371.&#13;
+Marzuki, P. M. (2017). Penelitian Hukum, Jakarta, Kencana 2009. Dalam Penerapan Teori Hukum Pada Penelitian Tesis Dan Disertasi, Salim HS, Erlies Septiana Nurbani, Rajawali Pers.&#13;
+Muchtar, M. I., Asmaret, D., Mansur, R., Rahim, A., Natsir, I., Bawa, D. L., Hasan, H. A., Al Anshori, M. Z., Ridwan, M., &amp; Stiawan, T. (2025). ISLAMIC LAW IN A GLOBAL CONTEXT: DIPLOMACY, HUMAN RIGHTS, ECONOMY, AND THE ENVIRONMENT. Mind Power Publishing.&#13;
+Muhaimin. (2020). Metode Penelitian Hukum. Mataram University Press.&#13;
+Muladi, D. (2023). Pertanggungjawaban pidana korporasi (Corporate criminal responsibility). Penerbit Alumni.&#13;
+Munir, A. A. (2020). HIKMAT AL-TASYRĪ’HUKUM PERKAWINAN MENURUT SAYYID SABIQ DALAM KITAB FIQH AL-SUNNAH.&#13;
+Muslikin, J. I. (2022). Tinjauan Umum Pidana Mati Bagi Sistem Penegakan Hukum Pidana Di Indonesia Melalui Perspektif Hak Asasi Manusia. Lex Privatum, 10(5).&#13;
+Muslimin, E. (2019). Qiyas Sebagai Sumber Hukum Islam. Mamba’ul’Ulum, 242–250.&#13;
+Nasution, A. (1999). Hukum Perlindungan Konsumen: Suatu pengantar. Daya Widya. (Jakarta).&#13;
+Nawawi, M. Y. bin S. (2007). Hadits Arba’in nawawiyah. Maktabah Dakwah Dan Bimbingan Jaliyat Rabwah.&#13;
+Nieschlag, E., Behre, H. M., &amp; Nieschlag, S. (2012). Testosterone: Action, deficiency, substitution. Cambridge University Press.&#13;
+NU Online. (n.d.-a). Surat Al-Baqarah Ayat 178: Arab, Latin, Terjemah dan Tafsir Lengkap | Quran NU Online. Retrieved January 14, 2026, from https://quran.nu.or.id/al-baqarah/178&#13;
+NU Online. (n.d.-b). Surat Al-Ma’idah Ayat 38: Arab, Latin, Terjemah dan Tafsir Lengkap | Quran NU Online. Retrieved January 15, 2026, from https://quran.nu.or.id/al-maidah/38&#13;
+Nurhadi, N. (2023). Sanksi Dalam Perspektif Hukum Pidana Islam Dalam Al Qur’an. Mandalika: Jurnal Ilmu Pendidikan Dan Bahasa, 1(1), 8–20.&#13;
+Parkinson, A. B., &amp; Evans, N. A. (2006). Anabolic androgenic steroids: A survey of 500 users. Medicine &amp; Science in Sports &amp; Exercise, 38(4), 644–651.&#13;
+Peraturan BPOM. (2019). Peraturan Badan Pengawas Obat dan Makanan Nomor 10 Tahun 2019 tentang Pedoman Pengelolaan Obat-obat Tertentu yang Sering Disalahgunakan.&#13;
+Peraturan BPOM. (2023). Peraturan badan pengawas obat dan makanan nomor 28 tahun 2023 tentang perubahan atas peraturan badan pengawas obat dan makanan nomor 27 tahun 2022 tentang pengawasan pemasukan obat dan makanan ke dalam wilayah indonesia.&#13;
+Peraturan Pemerintah RI. (1999). Undang-undang (UU) Nomor 8 Tahun 1999 tentang Perlindungan Konsumen.&#13;
+Peraturan Pemerintah RI. (2023). Undang-undang (UU) Nomor 17 Tahun 2023 tentang Kesehatan.&#13;
+Pope Jr, H. G., Wood, R. I., Rogol, A., Nyberg, F., Bowers, L., &amp; Bhasin, S. (2014a). Adverse health consequences of performance-enhancing drugs: An Endocrine Society scientific statement. Endocrine Reviews, 35(3), 341–375.&#13;
+Pope Jr, H. G., Wood, R. I., Rogol, A., Nyberg, F., Bowers, L., &amp; Bhasin, S. (2014b). Adverse health consequences of performance-enhancing drugs: An Endocrine Society scientific statement. Endocrine Reviews, 35(3), 341–375.&#13;
+Rahnema, C. D., Lipshultz, L. I., Crosnoe, L. E., Kovac, J. R., &amp; Kim, E. D. (2014). Anabolic steroid–induced hypogonadism: Diagnosis and treatment. Fertility and Sterility, 101(5), 1271–1279.&#13;
+Ravitch, S. M., &amp; Riggan, M. (2016). Reason &amp; rigor: How conceptual frameworks guide research. Sage publications.&#13;
+Safitri, A. D., &amp; Zuhriyah, K. (2025). PENGERTIAN TINDAK PIDANA DAN UNSUR-UNSUR TINDAK PIDANA. Jurnal Hukum Dan Keadilan, 34–47.&#13;
+Sagoe, D., Molde, H., Andreassen, C. S., Torsheim, T., &amp; Pallesen, S. (2014). The global epidemiology of anabolic-androgenic steroid use: A meta-analysis and meta-regression analysis. Annals of Epidemiology, 24(5), 383–398.&#13;
+Sari, P. M., &amp; Widarto, B. (2024). PERTANGGUNGJAWABAN PIDANA TERHADAP PRODUSEN DAN PEDAGANG YANG MELAKUKAN TINDAK PIDANA MENGEDARKAN SEDIAAN FARMASI YANG TIDAK MEMILIKI IZIN EDAR. LEX PROGRESSIUM : Jurnal Kajian Hukum Dan Perkembangan Hukum, 1(1), 120–135.&#13;
+Sari, S. M. (2023). Fiqih Jinayah (Pengantar Memahami Hukum Pidana Islam). PT. Sonpedia Publishing Indonesia.&#13;
+Sekaran, U., &amp; Bougie, R. (2016). Research methods for business: A skill building approach. john wiley &amp; sons.&#13;
+Socas, L., Zumbado, M., Perez-Luzardo, O., Ramos, A., Pérez, C., Hernández, J., &amp; Boada, L. (2005). Hepatocellular adenomas associated with anabolic androgenic steroid abuse in bodybuilders: A report of two cases and a review of the literature. British Journal of Sports Medicine, 39(5), e27–e27.&#13;
+Soekanto, S. (2006). Pengantar penelitian hukum.&#13;
+Store, D. (2023, June 4). Validasi Data Penelitian: Pengertian, Jenis dan Contoh. Deepublish Store. https://deepublishstore.com/blog/validasi-data-penelitian/&#13;
+Sudarto. (1983). Hukum pidana dan perkembangan masyarakat: Kajian terhadap pembaharuan hukum pidana. Sinar Baru.&#13;
+Sugiarto, T., Susilo, W., &amp; Purwanto, P. (2022). Studi Komparatif Konsep Tindak Pidana Dalam Hukum Pidana Indonesia Dan Hukum Pidana Islam. Al-Qanun: Jurnal Pemikiran Dan Pembaharuan Hukum Islam, 25(2), 219–232.&#13;
+Syabilal, R. m. (2022). Penegakan Hukum Pidana Terhadap Pengedaran Anabolic Steroid Tanpa Izin Edar Badan Pengawas Obat Dan Makanan Di Kota Palembang [Skripsi]. universitas sriwijaya.&#13;
+Syathibi. (2004). Al muwafaqat fi ushul asy Syari’ah (1st ed.). Dar Al Kotob Al-Ilmiyah. (Beirut-Lebanon).&#13;
+Van de Ven, K. (2016). ‘Blurred lines’: Anti-doping, national policies, and the performance and image enhancing drug (PIED) market in Belgium and the Netherlands. Performance Enhancement &amp; Health, 4(3–4), 94–102.&#13;
+WADA. (2024). World Anti-Doping Code International Standard Prohibited List.&#13;
+Wahyuni, W. (2022). Objek Penelitian Hukum Normatif untuk Tugas Akhir. hukumonline.com. https://www.hukumonline.com/berita/a/objek-penelitian-hukum-normatif-untuk-tugas-akhir-lt63a46376c6f72/&#13;
+Yesalis, C. E., &amp; Bahrke, M. S. (1995). Anabolic-androgenic steroids: Current issues. Sports Medicine, 19(5), 326–340.&#13;
+Yustihasana Untoro, U., F Puspita, S., Dewi, I., Chrisbiantoro, C., Bernadete, N., Rinaldi Agusta, F., Tarmudi, T., &amp; Puguh Aji, H. S. (2025). PENGANTAR HUKUM INDONESIA.&#13;
+&#13;
+</referencetext>
+</eprint>

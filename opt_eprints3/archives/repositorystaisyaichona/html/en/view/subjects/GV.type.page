@@ -1,0 +1,31 @@
+<div class="no_link_decor"><a alt="[up]" href="./"><img alt="[up]" src="/style/images/multi_up.png"> Up a level</img></a></div><form action="/cgi/exportview" accept-charset="utf-8" method="get">
+<div>
+  <div class="ep_export_bar">
+    <div><label for="export-format">Export as</label> <select id="export-format" name="format"><option value="Text">ASCII Citation</option><option value="BibTeX">BibTeX</option><option value="DC">Dublin Core</option><option value="EndNote">EndNote</option><option value="HTML">HTML Citation</option><option value="METS">METS</option><option value="Ids">Object IDs</option><option value="ContextObject">OpenURL ContextObject</option><option value="Refer">Refer</option><option value="RIS">Reference Manager</option></select><input role="button" value="Export" type="submit" name="_action_export_redir" class="ep_form_action_button" /><input id="view" value="subjects" type="hidden" name="view" /><input id="values" value="GV" type="hidden" name="values" /></div>
+    <div> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/GV/Atom/GV.xml"><img alt="[Atom feed]" border="0" src="/style/images/feed-icon-14x14.png" /> Atom</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/GV/RSS/GV.rss"><img alt="[RSS feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 1.0</a></span> <span class="ep_search_feed"><a href="/cgi/exportview/subjects/GV/RSS2/GV.xml"><img alt="[RSS2 feed]" border="0" src="/style/images/feed-icon-14x14.png" /> RSS 2.0</a></span></div>
+  </div>
+  <div>
+    <span>
+      
+    </span>
+  </div>
+</div>
+
+</form><div class="ep_toolbox"><div class="ep_toolbox_content"><ul><li><a href="subjects.html">Library of Congress Subject Areas</a> (131)<ul><li><a href="G.html">G Geography. Anthropology. Recreation</a> (1)<ul><li><strong>GV Recreation Leisure</strong> (1)</li></ul></li></ul></li></ul></div></div><div class="ep_view_page ep_view_page_view_subjects"><div class="ep_view_group_by">Group by: <a href="GV.html">Creators</a> | <span class="ep_view_group_by_current">Item Type</span></div><div class="ep_view_jump ep_view_subjects_type_jump"><div class="ep_view_jump_to">Jump to: <a href="#group_thesis">Thesis</a></div></div><div class="ep_view_blurb">Number of items at this level: <strong>1</strong>.</div><a name="group_thesis"></a><h2>Thesis</h2><p>
+
+
+    <span class="person_name">Mumtaz, Zaki</span>
+  
+
+(2025)
+
+<a href="http://repository.iaisyaichona.ac.id/id/eprint/221/"><em>PERAN MUI DALAM MENCEGAH TINDAK PIDANA &#13;
+Studi Kasus Penerapan Orientasi dan Peran MUI dalam Muqoddimah PO PD PRT MUI Nomor:Kep-02/Munas-X/2020 tentang Perubahan/Penyempurnaan Wawasan PO PD MUI Terhadap Pencegahan Pencurian Sepeda Motor Di Desa Tlagah Kecamatan Banyuates Kabupaten Sampang.</em></a>
+
+
+    Other thesis, Insitut Agama Islam Syaichona Mohammad Cholil.
+  
+
+
+
+</p><div class="ep_view_timestamp">This list was generated on <strong>Fri Jul 10 16:14:23 2026 WIB</strong>.</div></div>
